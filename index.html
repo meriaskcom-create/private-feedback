@@ -5,12 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Expense Tracker - Day 1 Feedback</title>
+<title>Neinar Screw Jam - Day 1 Feedback</title>
 
 <style>
 
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -142,6 +146,81 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    margin: 0 0 14px;
+    color: #fbbf24;
+}
+
+.nav-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 8px;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.2s;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.nav-button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+.nav-button:active {
+    transform: scale(0.96);
+}
+
+.nav-button span {
+    font-size: 12px;
+    font-weight: normal;
+    color: #ffffff;
+    margin-top: 3px;
+}
+
+.nav-first {
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+}
+
+.nav-second {
+    background: linear-gradient(135deg,#059669,#047857);
+}
+
+.nav-third {
+    background: linear-gradient(135deg,#d97706,#b45309);
+}
+
+.nav-fourth {
+    background: linear-gradient(135deg,#9333ea,#7e22ce);
+}
+
+.group-heading {
+    scroll-margin-top: 25px;
+}
+
+/* END QUICK NAVIGATION */
+
 footer {
     text-align: center;
     padding: 25px;
@@ -163,21 +242,30 @@ footer {
         font-size: 26px;
     }
 
+    .nav-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-button {
+        padding: 13px 8px;
+    }
+
 }
 
 </style>
-
 </head>
 
 <body>
 
 <header>
 
-<h1>EXPENSE TRACKER</h1>
+<h1>NEINAR SCREW JAM</h1>
+
+<p>Nuts & Bolts Puzzle</p>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>First Impression, Installation & UI</h2>
+<h2>First Impression & UI</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -188,18 +276,54 @@ footer {
 <div class="notice">
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
-Report any issues you encounter during testing.
+results before submitting private feedback. Include any
+problems or improvement suggestions you genuinely observed.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+href="https://play.google.com/store/apps/details?id=com.neinar.screwjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Expense Tracker on Google Play
+Open Neinar Screw Jam on Google Play
 
 </a>
+
+
+<!-- QUICK NAVIGATION -->
+
+<nav class="quick-navigation" aria-label="Feedback navigation">
+
+<h3>Quick Feedback Navigation</h3>
+
+<div class="nav-grid">
+
+<a href="#first" class="nav-button nav-first">
+    FIRST
+    <span>Feedback 1–4</span>
+</a>
+
+<a href="#second" class="nav-button nav-second">
+    SECOND
+    <span>Feedback 5–7</span>
+</a>
+
+<a href="#third" class="nav-button nav-third">
+    THIRD
+    <span>Feedback 8–10</span>
+</a>
+
+<a href="#fourth" class="nav-button nav-fourth">
+    FOURTH
+    <span>Feedback 11–13</span>
+</a>
+
+</div>
+
+</nav>
+
+<!-- END QUICK NAVIGATION -->
+
 
 <div id="feedback"></div>
 
@@ -207,81 +331,81 @@ Open Expense Tracker on Google Play
 
 <footer>
 
-Expense Tracker | Closed Testing Day 1 | MeriAsk
+Neinar Screw Jam | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+"https://play.google.com/store/apps/details?id=com.neinar.screwjam";
 
 const groups = [
 
 {
+    id: "first",
 
-name: "FIRST — English",
+    name: "FIRST — Installation & First Impression",
 
-drafts: [
+    drafts: [
 
-`The installation process was straightforward, and the app opened without any difficulty during my initial testing. The Expense Tracker logo looks professional, and the blue colour theme gives the application a clean financial appearance. The dashboard presents income, expenses, and total balance clearly. I also found the bottom navigation easy to understand, making the overall first impression very positive.`,
+`The installation process of Neinar Screw Jam was simple and smooth. The colorful app icon immediately caught my attention, and the splash screen created a welcoming first impression. The wooden theme gives the game a unique appearance. The home screen is well organized, and the Play button is easy to locate. Overall, the initial experience feels enjoyable and user-friendly.`,
 
-`My first impression of Expense Tracker was quite positive. The application has a simple and attractive interface that makes financial management feel approachable. The splash screen and app branding look consistent, while the dashboard provides important financial information in an organised manner. The buttons are clearly labelled, and moving between Home, History, Budget, and Reports feels convenient.`,
+`I really liked the creative app icon and colorful Neinar Screw Jam logo. The combination of wooden textures and colorful screws represents the puzzle concept nicely. The splash screen matches the overall branding, making the game feel consistent. The home screen has a pleasant appearance, and the main options are easy to understand without any confusion.`,
 
-`I liked the overall presentation of Expense Tracker during my first testing session. The application icon is attractive and suitable for a personal finance app. The combination of blue, white, and coloured financial indicators makes the dashboard visually appealing. The text is readable, the buttons are easy to identify, and the interface feels suitable for everyday expense management.`,
+`The opening experience of Neinar Screw Jam feels pleasant and welcoming. I liked the splash screen design and how the game introduces its colorful branding before displaying the home menu. The warm wooden background creates a relaxing atmosphere. The main buttons are clearly visible, and starting the game is straightforward. It provides a good first impression for new players.`,
 
-`The app provided a pleasant first impression with its clean layout and professional appearance. Installation and initial opening were simple during my testing. I particularly liked how the total balance, income, and expenses are displayed together on the home screen. The navigation menu is well organised, and the overall design makes it easy for a new user to understand the application.`
+`The home screen of Neinar Screw Jam has an attractive and well-organized layout. I particularly liked the wooden background, colorful logo, and clearly arranged buttons. The different options are easy to identify, which makes navigation convenient. The interface does not feel unnecessarily complicated. It is a pleasant design that encourages players to explore the game and start solving puzzles.`
 
-]
-
+    ]
 },
 
 {
+    id: "second",
 
-name: "SECOND — English",
+    name: "SECOND — Controls, Navigation & Settings",
 
-drafts: [
+    drafts: [
 
-`Expense Tracker has a welcoming and practical user interface. The app icon and startup branding create a consistent visual identity. I appreciate the large balance display and the clear separation between income and expense information. The rounded cards and simple buttons make the dashboard look modern. Overall, the initial experience feels comfortable and suitable for regular personal finance tracking.`,
+`I found the main interface of Neinar Screw Jam easy to understand. The Play button stands out nicely and makes starting a puzzle convenient. The button sizes are comfortable, and the text labels are readable. I also liked the consistent wooden theme throughout the menu. The simple arrangement of options makes the game approachable for first-time players.`,
 
-`During my initial testing, I found the application easy to install and explore. The dashboard has a neat arrangement of financial information, and the blue colour scheme looks professional. The Add Income and Add Expense buttons are prominently displayed, making their purpose immediately understandable. The bottom navigation also helps users access different sections without unnecessary confusion.`,
+`Navigating through Neinar Screw Jam was a pleasant experience. The home screen provides clear access to the main game features, and moving between different sections feels straightforward. I appreciated the simple arrangement of buttons and readable labels. The colorful design adds personality without making the interface confusing. Overall, the navigation is suitable for casual puzzle game players.`,
 
-`The first thing I appreciated about Expense Tracker was its simple and organised design. The application presents important financial details without making the home screen feel overcrowded. The logo, typography, and colour combinations work nicely together. I also liked the clear icons used in the navigation menu. The overall interface creates a positive and user-friendly first impression.`
+`I liked the settings interface in Neinar Screw Jam because it presents useful options in a simple and understandable way. The sound, haptic feedback, and color symbol controls are clearly labeled. The popup design matches the wooden theme of the game nicely. Having these options easily accessible from the main interface makes the overall experience more convenient and comfortable.`
 
-]
-
+    ]
 },
 
 {
+    id: "third",
 
-name: "THIRD — English",
+    name: "THIRD — Visual Design & Readability",
 
-drafts: [
+    drafts: [
 
-`Expense Tracker offers an attractive starting experience for users who want to organise their finances. The app branding looks relevant, and the dashboard design makes essential information easy to locate. The income and expense colours help distinguish different financial activities. I found the screen layout comfortable to read and the main navigation options easy to recognise during my initial exploration.`,
+`The text and menu labels in Neinar Screw Jam are clear and easy to read. I liked how the buttons use noticeable colors that help distinguish different options. The wooden panels provide a pleasant background for the interface. The overall layout feels organized, and the important controls are easy to find. It creates a comfortable experience when exploring the game.`,
 
-`I enjoyed exploring the application for the first time because the interface is straightforward and visually consistent. The home dashboard highlights the total balance and provides quick access to important features. The blue buttons, rounded cards, and readable fonts contribute to a professional appearance. The app feels thoughtfully designed for users who prefer simple financial management tools.`,
+`Neinar Screw Jam has a cheerful visual style that makes a positive first impression. The colorful screws, golden accents, and warm wooden backgrounds work nicely together. I especially liked the logo and the appearance of the main menu. The interface has a friendly puzzle game atmosphere, and the clearly visible buttons make it easy to begin exploring the available features.`,
 
-`My initial experience with Expense Tracker was encouraging. The installation and opening process went well during my test, and the application displayed a clean dashboard. I liked the placement of the monthly budget section and recent activity information. The navigation labels are descriptive, and the overall colour scheme creates a pleasant environment for managing personal financial records.`
+`As a new player, I found Neinar Screw Jam easy to understand from the beginning. The home screen clearly presents the main options, and the Play button is simple to locate. The interface uses familiar icons and readable text, which helps with navigation. I also enjoyed the colorful branding and wooden design. The game feels welcoming for casual puzzle players.`
 
-]
-
+    ]
 },
 
 {
+    id: "fourth",
 
-name: "FOURTH — English",
+    name: "FOURTH — Overall UI Experience",
 
-drafts: [
+    drafts: [
 
-`The Expense Tracker application makes a good first impression through its modern and accessible interface. The app icon communicates its financial purpose effectively, while the dashboard keeps important information visible. I particularly appreciate the clear button labels and readable amount displays. The interface appears suitable for beginners who want to start recording their daily income and expenses.`,
+`The menu design of Neinar Screw Jam is visually appealing and practical. I liked the colorful buttons, rounded panels, and wooden background style. The main options are arranged logically, making it easy to access gameplay and settings. The button labels are understandable, and the overall interface feels consistent. It provides an enjoyable introduction to the nuts and bolts puzzle concept.`,
 
-`I found the initial layout of Expense Tracker attractive and easy to follow. The application uses a consistent design across its main sections, which makes navigation feel familiar. The dashboard cards, financial indicators, and action buttons are arranged logically. The combination of professional branding and simple controls makes the application appealing for users looking for an uncomplicated expense tracking experience.`,
+`I appreciated the consistent visual theme used throughout Neinar Screw Jam. The app icon, splash screen, home menu, and settings interface share a similar design style. The wooden textures and colorful elements give the game its own personality. The navigation is easy to understand, and the menu options are presented clearly. Overall, the interface creates a pleasant first-time experience.`,
 
-`Expense Tracker presents a positive first-use experience with its clean design and clearly organised financial dashboard. The application logo looks appropriate, and the blue theme provides a professional appearance. I liked how the main features are accessible through the bottom navigation bar. The readable fonts and well-positioned buttons make the interface comfortable to explore and understand.`
+`My first impression of Neinar Screw Jam was positive. The installation experience, colorful logo, welcoming splash screen, and organized home menu made the game interesting to explore. I liked the readable text, accessible Play button, and simple settings layout. The wooden puzzle theme looks attractive and suits the game concept. I am looking forward to exploring more puzzles and features.`
 
-]
-
+    ]
 }
 
 ];
@@ -352,7 +476,7 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS NUMBERING FROM 1 TO 13
+// Continuous numbering from 1 to 13
 
 let feedbackNumber = 0;
 
@@ -361,6 +485,12 @@ groups.forEach((group) => {
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
+
+    // Navigation target
+
+    heading.id = group.id;
+
+    heading.className = "group-heading";
 
     root.appendChild(heading);
 
@@ -382,19 +512,24 @@ groups.forEach((group) => {
 
         area.value = draft.trim();
 
+        area.setAttribute(
+            "aria-label",
+            "Feedback " + feedbackNumber
+        );
+
 
         const counter = document.createElement("small");
 
 
-        // CHECKBOX DEFAULT ON
+        // TESTER CONFIRMATION
 
         const confirm = document.createElement("input");
 
         confirm.type = "checkbox";
 
-        confirm.checked = true;
+        confirm.checked = false;
 
-        confirm.defaultChecked = true;
+        confirm.defaultChecked = false;
 
 
         const label = document.createElement("label");
@@ -405,7 +540,7 @@ groups.forEach((group) => {
 
             document.createTextNode(
 
-                " I have reviewed the reminder to submit only my actual testing experience."
+                " I have reviewed and edited this draft to reflect my actual testing experience."
 
             )
 
@@ -426,6 +561,8 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
+        // UPDATE WORD COUNTER
+
         function update() {
 
             const value = area.value.trim();
@@ -438,17 +575,18 @@ groups.forEach((group) => {
 
             counter.textContent = words + " words";
 
-            button.disabled = !value;
+            button.disabled = !value || !confirm.checked;
 
         }
 
 
-        // CHECKBOX WILL NOT RESET AFTER EDITING
+        // RESET CONFIRMATION WHEN FEEDBACK IS EDITED
 
         area.addEventListener("input", () => {
 
-            button.textContent =
+            confirm.checked = false;
 
+            button.textContent =
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -474,7 +612,6 @@ groups.forEach((group) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -487,8 +624,7 @@ groups.forEach((group) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
-                    "Please review the testing feedback reminder.";
+                    "Please confirm your actual testing experience.";
 
                 return;
 
@@ -516,7 +652,6 @@ groups.forEach((group) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -524,7 +659,6 @@ groups.forEach((group) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -537,13 +671,11 @@ groups.forEach((group) => {
                 button.disabled = false;
 
                 button.textContent =
-
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -582,5 +714,4 @@ groups.forEach((group) => {
 </script>
 
 </body>
-
 </html>
