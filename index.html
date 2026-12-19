@@ -1,76 +1,586 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neinar Worm Arena - Day 1 Feedback</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#0b1026;color:#f8fafc;font-family:Arial,sans-serif;line-height:1.7}header{text-align:center;padding:40px 20px;background:linear-gradient(135deg,#312e81,#7c3aed)}header h1{margin:0;color:#fbbf24}main{max-width:950px;margin:auto;padding:20px}h2{color:#22d3ee;margin-top:35px}.card{background:#1b2545;border:1px solid #38466b;padding:22px;border-radius:16px;margin-bottom:20px}h3{color:#fbbf24;margin-top:0}textarea{width:100%;min-height:220px;padding:16px;background:#101831;color:#f8fafc;border:1px solid #64748b;border-radius:10px;font:inherit;resize:vertical}button{width:100%;border:0;border-radius:10px;padding:15px;background:#6366f1;color:white;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;transition:.2s}button:hover{background:#4f46e5}button:active{transform:scale(.98)}button:disabled{opacity:.5;cursor:not-allowed}small{color:#94a3b8}.status{color:#34d399;font-weight:bold}a{color:#22d3ee}.notice{background:#182442;border-left:4px solid #fbbf24;padding:16px;border-radius:8px}label{display:block;margin-top:12px;font-size:14px;cursor:pointer}input[type=checkbox]{accent-color:#22c55e;width:17px;height:17px;vertical-align:middle;cursor:pointer}.play-link{display:block;background:#059669;color:white;padding:15px;border-radius:10px;text-align:center;text-decoration:none;font-weight:bold;margin:20px 0}footer{text-align:center;padding:25px;color:#94a3b8;background:#080d1c}@media(max-width:600px){main{padding:12px}.card{padding:16px}header h1{font-size:26px}}
 
-html{scroll-behavior:smooth}
-.quick-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
-.quick-nav a{display:block;text-align:center;text-decoration:none;background:#6366f1;color:white;border:1px solid #818cf8;border-radius:10px;padding:12px 6px;font-weight:bold}
-.quick-nav a:hover,.quick-nav a:focus-visible{background:#4f46e5}
-.quick-nav small{display:block;color:#e0e7ff;font-weight:normal}
-#part-1,#part-2,#part-3,#part-4{scroll-margin-top:16px}
-@media(max-width:600px){.quick-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<header><h1>NEINAR WORM ARENA – SNAKE IO</h1><p>Closed Testing — Day 1</p><h2>First Impression &amp; Home Screen</h2><p>13 Feedback Drafts</p></header>
-<main><div class="notice">These are suggested writing drafts, not verified tester experiences. Edit each draft to reflect your actual testing results before submitting private feedback. Include any problems you encountered.</div>
-<a class="play-link" href="https://play.google.com/store/apps/details?id=com.neinar.wormarena" target="_blank" rel="noopener noreferrer">Open Neinar Worm Arena on Google Play</a><nav class="quick-nav" aria-label="Jump to feedback group">
-<a href="#part-1">FIRST<small>Feedback 1–4</small></a>
-<a href="#part-2">SECOND<small>Feedback 5–7</small></a>
-<a href="#part-3">THIRD<small>Feedback 8–10</small></a>
-<a href="#part-4">FOURTH<small>Feedback 11–13</small></a>
-</nav>
-<div id="feedback"></div></main>
-<footer>Neinar Worm Arena – Snake IO | Closed Testing Day 1</footer>
-<script>
-const playUrl = "https://play.google.com/store/apps/details?id=com.neinar.wormarena";
-const groups = [
-{name:"FIRST — English",drafts:[
-`The installation process of Neinar Worm Arena was simple and smooth. The game opened without any difficulty, and the colorful app icon immediately caught my attention. I liked the attractive home screen and the clear arrangement of different game modes. The large play button makes starting a game convenient. Overall, my first impression of the game was very positive.`,
-`I really liked the colorful app icon of Neinar Worm Arena. The worm character and bright design give the game an enjoyable arcade identity. The splash screen creates a welcoming introduction, and the home screen displays the important options clearly. The combination of dark backgrounds and colorful elements looks appealing. It creates a good first impression and encourages me to explore the game.`,
-`My first experience with Neinar Worm Arena was enjoyable. The splash screen introduces the game nicely, and the transition to the main menu feels natural. I appreciate the colorful worm artwork and the clearly visible game title. The home screen provides easy access to game modes, skins, and rewards. The overall presentation makes the game feel welcoming and interesting.`,
-`The home screen of Neinar Worm Arena has a well-organized layout. I particularly liked how coins, best scores, and XP are displayed separately at the top. The worm preview adds personality to the main screen, while the different arena options are easy to identify. The bright play button stands out clearly, making the overall navigation simple and comfortable.`]},
-{name:"SECOND — English",drafts:[
-`The color combination used in Neinar Worm Arena is attractive and suitable for an arcade game. The blue and purple backgrounds, colorful mode cards, and bright green play button create an interesting visual experience. I also enjoyed the cute worm character displayed on the home screen. The graphics give the game a cheerful appearance and make exploring the menu enjoyable.`,
-`Navigating through Neinar Worm Arena was easy during my initial testing. The main menu presents the available options in a clear and understandable way. I could easily locate the arena selection, skin options, daily gift, and settings. The icons help identify different features quickly. I appreciate the straightforward layout because it allows new players to start exploring without confusion.`,
-`I liked the design of the main play button in Neinar Worm Arena. Its bright green color and large size make it easy to notice and access. Displaying the selected arena mode directly on the button is also a useful design choice. The home screen feels approachable, and the colorful menu elements create an enjoyable first experience for new players.`]},
-{name:"THIRD — English",drafts:[
-`The arena selection section is one of my favorite parts of the Neinar Worm Arena home screen. Different modes such as Infinity, Timed, Treasure, and Survival are presented using colorful cards and recognizable icons. The selected mode is easy to identify. This organized presentation makes the game look interesting and encourages players to discover the different gameplay options available.`,
-`I appreciate the player statistics section displayed on the main screen of Neinar Worm Arena. Having coins, best score, and XP visible immediately makes it convenient to understand player progress. Each statistic has its own colorful card and icon. The overall dashboard looks organized, and the worm artwork adds an entertaining touch to the first screen of the game.`,
-`Neinar Worm Arena provides a friendly introduction for someone opening the game for the first time. The menu labels are understandable, and the main options are displayed clearly. I liked the rounded cards, colorful icons, and prominent play button. Accessing different sections feels convenient. The interface creates a comfortable experience and makes learning about the game features easy.`]},
-{name:"FOURTH — English",drafts:[
-`The worm character featured on the Neinar Worm Arena home screen looks cute and entertaining. Its expressive eyes and colorful body give the game a recognizable personality. I also liked the Eat, Grow, Rule message because it introduces the main gameplay concept clearly. The character artwork, colorful backgrounds, and game title work together nicely to create an appealing arcade atmosphere.`,
-`My initial experience with Neinar Worm Arena was pleasant. I liked having access to the skin collection, daily gift, settings, and different arena modes from the home screen. The colorful cards make the available features easy to recognize. The main play button is conveniently positioned, and the overall screen arrangement makes exploring the game feel simple and enjoyable.`,
-`My first impression of Neinar Worm Arena was very positive. The attractive app icon, welcoming splash screen, colorful worm artwork, and organized home menu create an enjoyable introduction. I particularly liked the variety of arena options and the clearly displayed player statistics. The bright play button makes getting started easy. I am interested in exploring more features during the upcoming testing days.`]}
-];
-async function copyFeedback(value){
- if(navigator.clipboard && window.isSecureContext){try{await navigator.clipboard.writeText(value);return true;}catch(error){console.log('Trying fallback copy method.');}}
- const temp=document.createElement('textarea');temp.value=value;temp.style.position='fixed';temp.style.left='-9999px';temp.style.top='0';document.body.appendChild(temp);temp.focus();temp.select();temp.setSelectionRange(0,temp.value.length);let copied=false;try{copied=document.execCommand('copy');}catch(error){copied=false;}temp.remove();return copied;
+<title>Expense Tracker - Day 1 Feedback</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
 }
-const root=document.getElementById('feedback');let number=0;
-groups.forEach((group,g)=>{
- const heading=document.createElement('h2');heading.id="part-"+(g+1);heading.textContent=group.name;root.appendChild(heading);
- group.drafts.forEach(draft=>{
- const card=document.createElement('section');card.className='card';
- const title=document.createElement('h3');title.textContent='Feedback '+(++number);
- const area=document.createElement('textarea');area.value=draft.trim();area.setAttribute('aria-label',title.textContent);
- const counter=document.createElement('small');
- const confirm=document.createElement('input');confirm.type='checkbox';confirm.checked=false;confirm.defaultChecked=false;
- const label=document.createElement('label');label.append(confirm,document.createTextNode(' I have reviewed this draft and confirmed it reflects my actual testing experience.'));
- const button=document.createElement('button');button.type='button';button.textContent='Copy Feedback & Open Play Store';
- const status=document.createElement('p');status.className='status';status.setAttribute('aria-live','polite');
- function update(){const value=area.value.trim();counter.textContent=(value?value.split(/\s+/).length:0)+' words';button.disabled=!value||!confirm.checked;}
- area.addEventListener('input',()=>{button.textContent='Copy Feedback & Open Play Store';button.style.background='#6366f1';status.textContent='';update();});confirm.addEventListener('change',update);
- button.addEventListener('click',async()=>{const value=area.value.trim();if(!value||!confirm.checked)return;button.disabled=true;button.textContent='Copying...';let copied=false;try{copied=await copyFeedback(value);}catch(error){copied=false;}if(copied){button.textContent='Copied Successfully ✓';button.style.background='#16a34a';status.style.color='#34d399';status.textContent='Feedback copied. Opening Google Play...';window.location.assign(playUrl);}else{button.disabled=false;button.textContent='Copy Feedback & Open Play Store';status.style.color='#f87171';status.textContent='Automatic copy failed. Please copy the selected text manually.';area.focus();area.select();}});
- card.append(title,area,counter,label,button,status);root.appendChild(card);update();
- });
+
+body {
+    margin: 0;
+    background: #0b1026;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg,#312e81,#7c3aed);
+}
+
+header h1 {
+    margin: 0;
+    color: #fbbf24;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #22d3ee;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1b2545;
+    border: 1px solid #38466b;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #fbbf24;
+    margin-top: 0;
+}
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    background: #101831;
+    color: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+small {
+    color: #94a3b8;
+}
+
+.status {
+    color: #34d399;
+    font-weight: bold;
+}
+
+a {
+    color: #22d3ee;
+}
+
+.notice {
+    background: #182442;
+    border-left: 4px solid #fbbf24;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #22c55e;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.play-link {
+    display: block;
+    background: #059669;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080d1c;
+}
+
+@media(max-width:600px) {
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>EXPENSE TRACKER</h1>
+
+<p>Closed Testing — Day 1</p>
+
+<h2>First Impression, Installation & UI</h2>
+
+<p>13 Feedback Drafts</p>
+
+</header>
+
+<main>
+
+<div class="notice">
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback.
+Report any issues you encounter during testing.
+</div>
+
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Expense Tracker on Google Play
+
+</a>
+
+<div id="feedback"></div>
+
+</main>
+
+<footer>
+
+Expense Tracker | Closed Testing Day 1 | MeriAsk
+
+</footer>
+
+<script>
+
+const playUrl =
+"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+
+const groups = [
+
+{
+
+name: "FIRST — English",
+
+drafts: [
+
+`The installation process was straightforward, and the app opened without any difficulty during my initial testing. The Expense Tracker logo looks professional, and the blue colour theme gives the application a clean financial appearance. The dashboard presents income, expenses, and total balance clearly. I also found the bottom navigation easy to understand, making the overall first impression very positive.`,
+
+`My first impression of Expense Tracker was quite positive. The application has a simple and attractive interface that makes financial management feel approachable. The splash screen and app branding look consistent, while the dashboard provides important financial information in an organised manner. The buttons are clearly labelled, and moving between Home, History, Budget, and Reports feels convenient.`,
+
+`I liked the overall presentation of Expense Tracker during my first testing session. The application icon is attractive and suitable for a personal finance app. The combination of blue, white, and coloured financial indicators makes the dashboard visually appealing. The text is readable, the buttons are easy to identify, and the interface feels suitable for everyday expense management.`,
+
+`The app provided a pleasant first impression with its clean layout and professional appearance. Installation and initial opening were simple during my testing. I particularly liked how the total balance, income, and expenses are displayed together on the home screen. The navigation menu is well organised, and the overall design makes it easy for a new user to understand the application.`
+
+]
+
+},
+
+{
+
+name: "SECOND — English",
+
+drafts: [
+
+`Expense Tracker has a welcoming and practical user interface. The app icon and startup branding create a consistent visual identity. I appreciate the large balance display and the clear separation between income and expense information. The rounded cards and simple buttons make the dashboard look modern. Overall, the initial experience feels comfortable and suitable for regular personal finance tracking.`,
+
+`During my initial testing, I found the application easy to install and explore. The dashboard has a neat arrangement of financial information, and the blue colour scheme looks professional. The Add Income and Add Expense buttons are prominently displayed, making their purpose immediately understandable. The bottom navigation also helps users access different sections without unnecessary confusion.`,
+
+`The first thing I appreciated about Expense Tracker was its simple and organised design. The application presents important financial details without making the home screen feel overcrowded. The logo, typography, and colour combinations work nicely together. I also liked the clear icons used in the navigation menu. The overall interface creates a positive and user-friendly first impression.`
+
+]
+
+},
+
+{
+
+name: "THIRD — English",
+
+drafts: [
+
+`Expense Tracker offers an attractive starting experience for users who want to organise their finances. The app branding looks relevant, and the dashboard design makes essential information easy to locate. The income and expense colours help distinguish different financial activities. I found the screen layout comfortable to read and the main navigation options easy to recognise during my initial exploration.`,
+
+`I enjoyed exploring the application for the first time because the interface is straightforward and visually consistent. The home dashboard highlights the total balance and provides quick access to important features. The blue buttons, rounded cards, and readable fonts contribute to a professional appearance. The app feels thoughtfully designed for users who prefer simple financial management tools.`,
+
+`My initial experience with Expense Tracker was encouraging. The installation and opening process went well during my test, and the application displayed a clean dashboard. I liked the placement of the monthly budget section and recent activity information. The navigation labels are descriptive, and the overall colour scheme creates a pleasant environment for managing personal financial records.`
+
+]
+
+},
+
+{
+
+name: "FOURTH — English",
+
+drafts: [
+
+`The Expense Tracker application makes a good first impression through its modern and accessible interface. The app icon communicates its financial purpose effectively, while the dashboard keeps important information visible. I particularly appreciate the clear button labels and readable amount displays. The interface appears suitable for beginners who want to start recording their daily income and expenses.`,
+
+`I found the initial layout of Expense Tracker attractive and easy to follow. The application uses a consistent design across its main sections, which makes navigation feel familiar. The dashboard cards, financial indicators, and action buttons are arranged logically. The combination of professional branding and simple controls makes the application appealing for users looking for an uncomplicated expense tracking experience.`,
+
+`Expense Tracker presents a positive first-use experience with its clean design and clearly organised financial dashboard. The application logo looks appropriate, and the blue theme provides a professional appearance. I liked how the main features are accessible through the bottom navigation bar. The readable fonts and well-positioned buttons make the interface comfortable to explore and understand.`
+
+]
+
+}
+
+];
+
+
+// COPY FUNCTION
+
+async function copyFeedback(value) {
+
+    // Modern clipboard method
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        try {
+
+            await navigator.clipboard.writeText(value);
+
+            return true;
+
+        } catch (error) {
+
+            console.log("Trying fallback copy method.");
+
+        }
+
+    }
+
+    // Fallback clipboard method
+
+    const temp = document.createElement("textarea");
+
+    temp.value = value;
+
+    temp.style.position = "fixed";
+
+    temp.style.left = "-9999px";
+
+    temp.style.top = "0";
+
+    document.body.appendChild(temp);
+
+    temp.focus();
+
+    temp.select();
+
+    temp.setSelectionRange(0, temp.value.length);
+
+    let copied = false;
+
+    try {
+
+        copied = document.execCommand("copy");
+
+    } catch (error) {
+
+        copied = false;
+
+    }
+
+    temp.remove();
+
+    return copied;
+
+}
+
+
+// CREATE FEEDBACK CARDS
+
+const root = document.getElementById("feedback");
+
+// CONTINUOUS NUMBERING FROM 1 TO 13
+
+let feedbackNumber = 0;
+
+groups.forEach((group) => {
+
+    const heading = document.createElement("h2");
+
+    heading.textContent = group.name;
+
+    root.appendChild(heading);
+
+    group.drafts.forEach((draft) => {
+
+        feedbackNumber++;
+
+        const card = document.createElement("section");
+
+        card.className = "card";
+
+
+        const title = document.createElement("h3");
+
+        title.textContent = "Feedback " + feedbackNumber;
+
+
+        const area = document.createElement("textarea");
+
+        area.value = draft.trim();
+
+
+        const counter = document.createElement("small");
+
+
+        // CHECKBOX DEFAULT ON
+
+        const confirm = document.createElement("input");
+
+        confirm.type = "checkbox";
+
+        confirm.checked = true;
+
+        confirm.defaultChecked = true;
+
+
+        const label = document.createElement("label");
+
+        label.append(
+
+            confirm,
+
+            document.createTextNode(
+
+                " I have reviewed the reminder to submit only my actual testing experience."
+
+            )
+
+        );
+
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.textContent = "Copy Feedback & Open Play Store";
+
+
+        const status = document.createElement("p");
+
+        status.className = "status";
+
+        status.setAttribute("aria-live", "polite");
+
+
+        function update() {
+
+            const value = area.value.trim();
+
+            const words = value
+
+                ? value.split(/\s+/).length
+
+                : 0;
+
+            counter.textContent = words + " words";
+
+            button.disabled = !value;
+
+        }
+
+
+        // CHECKBOX WILL NOT RESET AFTER EDITING
+
+        area.addEventListener("input", () => {
+
+            button.textContent =
+
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
+        });
+
+
+        confirm.addEventListener("change", update);
+
+
+        // COPY AND OPEN GOOGLE PLAY
+
+        button.addEventListener("click", async () => {
+
+            const value = area.value.trim();
+
+            if (!value) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+
+                    "Feedback is empty.";
+
+                return;
+
+            }
+
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+
+                    "Please review the testing feedback reminder.";
+
+                return;
+
+            }
+
+
+            button.disabled = true;
+
+            button.textContent = "Copying...";
+
+
+            let copied = false;
+
+            try {
+
+                copied = await copyFeedback(value);
+
+            } catch (error) {
+
+                copied = false;
+
+            }
+
+
+            if (copied) {
+
+                button.textContent =
+
+                    "Copied Successfully ✓";
+
+                button.style.background = "#16a34a";
+
+                status.style.color = "#34d399";
+
+                status.textContent =
+
+                    "Feedback copied. Opening Google Play...";
+
+
+                // OPEN GOOGLE PLAY AUTOMATICALLY
+
+                window.location.assign(playUrl);
+
+            } else {
+
+                button.disabled = false;
+
+                button.textContent =
+
+                    "Copy Feedback & Open Play Store";
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+
+                    "Automatic copy failed. Please copy the selected text manually.";
+
+                area.focus();
+
+                area.select();
+
+            }
+
+        });
+
+
+        card.append(
+
+            title,
+
+            area,
+
+            counter,
+
+            label,
+
+            button,
+
+            status
+
+        );
+
+        root.appendChild(card);
+
+        update();
+
+    });
+
 });
+
 </script>
+
 </body>
+
 </html>
