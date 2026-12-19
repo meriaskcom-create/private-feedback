@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Rope Escape - Day 1 Feedback</title>
+<title>Neinar Bus Go - Day 1 Feedback</title>
 
 <style>
 
@@ -15,7 +15,6 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 115px;
 }
 
 body {
@@ -36,68 +35,6 @@ header h1 {
     margin: 0;
     color: #fbbf24;
 }
-
-
-/* QUICK NAVIGATION BUTTONS */
-
-.quick-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: #101831;
-    border-bottom: 1px solid #38466b;
-    padding: 12px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-}
-
-.nav-container {
-    max-width: 950px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-}
-
-.nav-button {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg,#6366f1,#4338ca);
-    color: white;
-    padding: 10px 5px;
-    border: 1px solid #818cf8;
-    border-radius: 10px;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-    text-align: center;
-    transition: 0.2s;
-}
-
-.nav-button:hover {
-    background: linear-gradient(135deg,#7c3aed,#4f46e5);
-    border-color: #fbbf24;
-}
-
-.nav-button:active {
-    transform: scale(0.96);
-}
-
-.nav-button span {
-    font-size: 12px;
-    color: #e0e7ff;
-    font-weight: normal;
-}
-
-.nav-button .nav-arrow {
-    font-size: 14px;
-    color: #fbbf24;
-    line-height: 1.2;
-}
-
-
-/* MAIN CONTENT */
 
 main {
     max-width: 950px;
@@ -217,7 +154,64 @@ footer {
 }
 
 
-/* MOBILE RESPONSIVE */
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    color: #fbbf24;
+    margin: 0 0 15px;
+    font-size: 20px;
+}
+
+.navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.navigation-button {
+    display: block;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+    padding: 16px 10px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.navigation-button span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #e0e7ff;
+    margin-top: 4px;
+}
+
+.navigation-button:hover {
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-2px);
+}
+
+.navigation-button:active {
+    transform: scale(0.97);
+}
+
+.feedback-heading {
+    scroll-margin-top: 20px;
+}
+
 
 @media(max-width:600px) {
 
@@ -233,36 +227,25 @@ footer {
         font-size: 26px;
     }
 
-    .quick-nav {
-        padding: 8px;
+    .navigation-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .nav-container {
-        gap: 6px;
+    .quick-navigation {
+        padding: 15px;
     }
 
-    .nav-button {
-        font-size: 12px;
-        padding: 9px 3px;
-        border-radius: 8px;
-    }
-
-    .nav-button span {
-        font-size: 10px;
-    }
-
-    html {
-        scroll-padding-top: 95px;
+    .navigation-button {
+        padding: 14px 8px;
+        font-size: 16px;
     }
 
 }
 
 @media(prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
-
 }
 
 </style>
@@ -272,87 +255,84 @@ footer {
 
 <header>
 
-<h1>NEINAR ROPE ESCAPE – PUZZLE</h1>
+<h1>NEINAR BUS GO</h1>
+
+<p>Traffic Puzzle</p>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>First Impression, Installation & UI</h2>
+<h2>First Impression & Installation</h2>
 
 <p>13 Feedback Drafts</p>
 
 </header>
 
-
-<!-- QUICK NAVIGATION BUTTONS -->
-
-<nav class="quick-nav" aria-label="Feedback sections">
-
-<div class="nav-container">
-
-    <a class="nav-button" href="#first">
-
-        FIRST
-
-        <span>Feedback 1–4</span>
-
-        <span class="nav-arrow">↓</span>
-
-    </a>
-
-
-    <a class="nav-button" href="#second">
-
-        SECOND
-
-        <span>Feedback 5–7</span>
-
-        <span class="nav-arrow">↓</span>
-
-    </a>
-
-
-    <a class="nav-button" href="#third">
-
-        THIRD
-
-        <span>Feedback 8–10</span>
-
-        <span class="nav-arrow">↓</span>
-
-    </a>
-
-
-    <a class="nav-button" href="#fourth">
-
-        FOURTH
-
-        <span>Feedback 11–13</span>
-
-        <span class="nav-arrow">↓</span>
-
-    </a>
-
-</div>
-
-</nav>
-
-
 <main>
 
 <div class="notice">
+
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
+
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.ropeescape"
+href="https://play.google.com/store/apps/details?id=com.neinar.busgo"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Rope Escape on Google Play
+Open Neinar Bus Go on Google Play
 
 </a>
+
+
+<!-- QUICK NAVIGATION START -->
+
+<nav class="quick-navigation" aria-label="Feedback navigation">
+
+    <h3>QUICK NAVIGATION</h3>
+
+    <div class="navigation-grid">
+
+        <a href="#first" class="navigation-button">
+
+            FIRST ↓
+
+            <span>Feedback 1 - 4</span>
+
+        </a>
+
+        <a href="#second" class="navigation-button">
+
+            SECOND ↓
+
+            <span>Feedback 5 - 7</span>
+
+        </a>
+
+        <a href="#third" class="navigation-button">
+
+            THIRD ↓
+
+            <span>Feedback 8 - 10</span>
+
+        </a>
+
+        <a href="#fourth" class="navigation-button">
+
+            FOURTH ↓
+
+            <span>Feedback 11 - 13</span>
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- QUICK NAVIGATION END -->
+
 
 <div id="feedback"></div>
 
@@ -360,14 +340,14 @@ Open Neinar Rope Escape on Google Play
 
 <footer>
 
-Neinar Rope Escape – Puzzle | Closed Testing Day 1
+Neinar Bus Go – Traffic Puzzle | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.ropeescape";
+"https://play.google.com/store/apps/details?id=com.neinar.busgo";
 
 const groups = [
 
@@ -375,17 +355,17 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — English",
+name: "FIRST — Installation & First Impression",
 
 drafts: [
 
-`The installation process was simple, and the game opened smoothly on my device. I really liked the attractive app logo and the beautifully designed splash screen. The home screen looks colorful and well organized, with premium 3D-style buttons that are easy to understand. Navigating through the different menus felt comfortable, and my overall first impression of Neinar Rope Escape was very positive.`,
+`The installation process of Neinar Bus Go was simple and convenient. The game opened smoothly, and the colorful bus-themed design created a very good first impression. I liked the clean home screen and clearly arranged buttons. The initial instructions helped me understand the basic passenger-matching concept. Overall, the game feels welcoming, entertaining, and easy to get started with.`,
 
-`Neinar Rope Escape made a great first impression with its attractive visual design and welcoming interface. The installation was straightforward, and the game launched without any difficulty. I particularly liked the combination of colorful ropes, stylish buttons and beautiful backgrounds. The home screen is neatly arranged, making it easy to find different options. The overall presentation feels polished and enjoyable.`,
+`My first experience with Neinar Bus Go was very enjoyable. The game launched smoothly, and the splash screen gave it a professional appearance. The transition to the main menu felt comfortable, and the colorful interface immediately caught my attention. Finding the gameplay options was easy, and the introductory instructions made the game concept simple to understand.`,
 
-`I found the initial experience of this game quite impressive. The app installed successfully and opened quickly on my phone. The splash screen and game logo have an attractive appearance that matches the rope puzzle concept nicely. The home screen is simple to understand, and the glossy buttons give it a premium look. Moving between the available menus was also very convenient.`,
+`The app icon of Neinar Bus Go looks attractive and represents the traffic puzzle concept very well. The logo and splash screen create a consistent visual identity. I also liked the colorful presentation of the home screen. The overall branding feels professional, and the clear navigation makes it easy for a new player to explore the game.`,
 
-`The first thing I noticed after opening Neinar Rope Escape was its beautiful color combination and clean interface. The installation process was easy, and the opening experience felt smooth. I liked how the home screen presents the main options without making everything look crowded. The 3D-style buttons and attractive visual elements make the game look interesting and create a welcoming first impression.`
+`I really liked the home screen design of Neinar Bus Go. The colorful interface, neatly arranged buttons, and bus-themed visuals make the game look appealing. The main menu is easy to understand, and I could quickly find the option to start playing. The overall layout feels organized and provides a comfortable experience for someone playing for the first time.`
 
 ]
 
@@ -395,15 +375,15 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — English",
+name: "SECOND — Navigation & Tutorial",
 
 drafts: [
 
-`My first experience with Neinar Rope Escape was enjoyable. The game installed easily, and the attractive splash screen created a nice introduction. The app logo looks creative and represents the puzzle theme well. I found the menu navigation simple, and the colorful home screen was easy to understand. The premium-looking buttons and thoughtful layout make the overall interface feel professionally designed.`,
+`Neinar Bus Go provides a pleasant experience from the moment it opens. The menu navigation is straightforward, and the buttons are placed conveniently. Moving between the available options feels simple and natural. I appreciated how the interface avoids unnecessary complexity. The game gives new players a comfortable introduction to its colorful traffic and passenger-matching puzzle concept.`,
 
-`The game has a very attractive and friendly appearance from the moment it opens. Installation was convenient, and I liked the transition from the splash screen to the main menu. The colors are bright and appealing, while the buttons are clearly visible and easy to identify. Neinar Rope Escape provides a comfortable first-time experience with a neat and visually engaging interface.`,
+`The introductory gameplay instructions in Neinar Bus Go were helpful and easy to follow. I quickly understood how to move buses, match passengers by color, and manage the available parking spaces. The tutorial presents the basic concept in an approachable way. It made my first gameplay session enjoyable and helped me feel confident about exploring additional levels.`,
 
-`I really appreciated the simple installation and welcoming design of Neinar Rope Escape. The app icon looks distinctive, and the splash screen gives the game a polished introduction. The home screen has a balanced layout with attractive buttons and pleasant colors. Finding the available options was easy, and the interface made me interested in exploring more of the game.`
+`Neinar Bus Go made a positive first impression with its vibrant colors and attractive bus-themed presentation. The app icon, opening screen, and main menu complement each other nicely. I found the interface visually engaging without feeling confusing. The clear buttons and simple instructions make the game approachable, especially for players who enjoy colorful and relaxing puzzle experiences.`
 
 ]
 
@@ -413,15 +393,15 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — English",
+name: "THIRD — User Experience & Game Presentation",
 
 drafts: [
 
-`Neinar Rope Escape looks like a thoughtfully designed puzzle game. My initial experience with installing and opening the app was pleasant. The home screen has an attractive appearance, and the premium 3D-style buttons stand out nicely. I especially liked the combination of colorful design elements and straightforward navigation. Everything felt approachable, making it easy to get familiar with the game.`,
+`Installing and opening Neinar Bus Go was a comfortable experience. The game introduced its features through a clean and understandable interface. I liked the colorful vehicles and the welcoming appearance of the main screen. The navigation felt intuitive, and starting the first puzzle was straightforward. Overall, the initial user experience feels thoughtfully designed and enjoyable for new players.`,
 
-`The overall presentation of Neinar Rope Escape is impressive for a casual puzzle game. I liked the creative logo, attractive splash screen and colorful main menu. The installation experience was straightforward, and the game interface felt easy to explore. The buttons are nicely designed, and the menu arrangement helps users understand the available options without unnecessary confusion. It creates a very pleasant first impression.`,
+`The overall presentation of Neinar Bus Go looks polished and appealing. The app icon gives a clear idea of the game, while the splash screen adds a professional touch. The home screen is well organized, and the gameplay options are easy to locate. I enjoyed the initial experience and found the passenger-matching puzzle concept interesting from the beginning.`,
 
-`I enjoyed the first-time experience of opening this game. The installation was completed easily, and the splash screen looked attractive. The home screen design feels modern, colorful and organized. I particularly appreciated the glossy button styles and clear menu options, which make navigation comfortable. The overall visual presentation matches the rope puzzle theme nicely and encourages players to explore the game further.`
+`As a first-time player, I found Neinar Bus Go easy to explore and understand. The installation and opening experience felt convenient, and the main menu presented the available options clearly. The initial gameplay guidance explained the bus and passenger-matching mechanics effectively. I appreciate the beginner-friendly design, colorful visuals, and simple navigation that make starting the game enjoyable.`
 
 ]
 
@@ -431,15 +411,15 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — English",
+name: "FOURTH — Interface & Overall First-Day Experience",
 
 drafts: [
 
-`Neinar Rope Escape offers a welcoming interface with a nice combination of attractive colors and stylish graphics. The game installed smoothly, and its opening screen gave me a positive impression. The logo is memorable, and the main menu is arranged in a user-friendly manner. I liked the premium appearance of the buttons and how easily I could navigate through the available sections.`,
+`Neinar Bus Go has an attractive and cheerful interface that makes a strong first impression. I particularly liked the colorful buses, clear menu buttons, and organized home screen. The opening presentation feels consistent with the overall puzzle theme. Understanding where to start was easy, and the introductory gameplay experience encouraged me to continue exploring the game.`,
 
-`My initial experience with this game was very satisfying. The installation process was uncomplicated, and the app opened comfortably on my device. The splash screen, logo and colorful home screen work well together. The buttons have an appealing 3D-style appearance, and the menu layout is easy to follow. The overall design feels creative, organized and suitable for an enjoyable puzzle game.`,
+`The first launch experience of Neinar Bus Go was pleasant and engaging. I liked how the game introduced its traffic puzzle theme through the logo, splash screen, and colorful main menu. The interface was easy to navigate, and the basic instructions helped me understand the objective. The game feels accessible and provides an enjoyable introduction to strategic bus puzzles.`,
 
-`The first impression of Neinar Rope Escape was excellent. I liked the attractive app icon and the visually appealing splash screen. Installing and opening the game was straightforward, and the home screen immediately felt easy to understand. The colorful interface, premium-looking buttons and simple navigation create a pleasant user experience. The overall presentation makes the game feel inviting and interesting to explore.`
+`My overall first-day experience with Neinar Bus Go was positive. The installation, opening presentation, app icon, and home screen created a welcoming introduction. I found the menu options easy to understand, and the tutorial explained the passenger-matching concept clearly. The colorful design and interesting puzzle mechanics made me excited to explore more levels during the upcoming testing sessions.`
 
 ]
 
@@ -513,7 +493,7 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS NUMBERING: 1 TO 13
+// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
 
@@ -521,11 +501,13 @@ groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
-    // NAVIGATION SECTION ID
+    heading.textContent = group.name;
+
+    // NAVIGATION TARGET ID
 
     heading.id = group.id;
 
-    heading.textContent = group.name;
+    heading.className = "feedback-heading";
 
     root.appendChild(heading);
 
@@ -603,7 +585,7 @@ groups.forEach((group, g) => {
 
             counter.textContent = words + " words";
 
-            button.disabled = !value || !confirm.checked;
+            button.disabled = !value;
 
         }
 
@@ -613,6 +595,7 @@ groups.forEach((group, g) => {
         area.addEventListener("input", () => {
 
             button.textContent =
+
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -638,17 +621,20 @@ groups.forEach((group, g) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Feedback is empty.";
 
                 return;
 
             }
 
+
             if (!confirm.checked) {
 
                 status.style.color = "#fbbf24";
 
                 status.textContent =
+
                     "Please review the testing feedback reminder.";
 
                 return;
@@ -677,6 +663,7 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
+
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -684,6 +671,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
+
                     "Feedback copied. Opening Google Play...";
 
 
@@ -696,11 +684,13 @@ groups.forEach((group, g) => {
                 button.disabled = false;
 
                 button.textContent =
+
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
