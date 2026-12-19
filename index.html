@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Connect Four - Day 1 Feedback</title>
+<title>Neinar MineRush - Day 1 Feedback</title>
 
 <style>
 
@@ -146,54 +145,80 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
-/* QUICK NAVIGATION BUTTONS */
-
-.quick-nav {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-    margin: 20px 0;
-}
-
-.quick-nav a {
-    display: block;
-    background: linear-gradient(135deg,#4338ca,#7c3aed);
-    color: #ffffff;
-    padding: 15px 10px;
-    border: 1px solid #818cf8;
-    border-radius: 12px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.2s;
-}
-
-.quick-nav a:hover {
-    background: #4f46e5;
-    transform: translateY(-2px);
-}
-
-.quick-nav a:active {
-    transform: scale(0.98);
-}
-
-.quick-nav small {
-    display: block;
-    color: #ddd6fe;
-    font-size: 12px;
-    margin-top: 4px;
-}
-
-#feedback h2 {
-    scroll-margin-top: 20px;
-}
-
 footer {
     text-align: center;
     padding: 25px;
     color: #94a3b8;
     background: #080d1c;
 }
+
+
+/* ============================= */
+/* NEW QUICK NAVIGATION BUTTONS  */
+/* ============================= */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    color: #fbbf24;
+    margin: 0 0 15px;
+    letter-spacing: 1px;
+}
+
+.navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.navigation-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+    padding: 16px 8px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.navigation-button:hover {
+    background: linear-gradient(135deg,#6366f1,#9333ea);
+    transform: translateY(-3px);
+}
+
+.navigation-button:active {
+    transform: scale(0.97);
+}
+
+.navigation-button span {
+    display: block;
+    color: #e0e7ff;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.navigation-button .arrow {
+    font-size: 20px;
+    margin-top: 4px;
+}
+
+.feedback-heading {
+    scroll-margin-top: 20px;
+}
+
+
+/* MOBILE RESPONSIVE */
 
 @media(max-width:600px) {
 
@@ -209,8 +234,13 @@ footer {
         font-size: 26px;
     }
 
-    .quick-nav {
+    .navigation-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .quick-navigation {
+        padding: 15px;
     }
 
 }
@@ -222,11 +252,13 @@ footer {
 
 <header>
 
-<h1>CONNECT FOUR – 4 IN A ROW</h1>
+<h1>NEINAR MINERUSH</h1>
+
+<p>Sandbox Update — Version 2.0.0</p>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>First Impression &amp; UI</h2>
+<h2>Installation & First Experience</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -237,54 +269,71 @@ footer {
 <div class="notice">
     These are suggested writing drafts, not verified tester
     experiences. Edit each draft to reflect your actual testing
-    results before submitting private feedback. Include any
-    problems or suggestions you noticed during testing.
+    results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.connectfour"
+href="https://play.google.com/store/apps/details?id=com.neinar.minerush"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Connect Four on Google Play
+Open Neinar MineRush on Google Play
 
 </a>
 
 
-<!-- QUICK NAVIGATION -->
+<!-- QUICK NAVIGATION BUTTONS -->
 
-<h2>Quick Feedback Navigation</h2>
+<nav class="quick-navigation" aria-label="Feedback sections">
 
-<nav class="quick-nav" aria-label="Feedback Navigation">
+    <h3>QUICK NAVIGATION</h3>
 
-    <a href="#section-1">
-        FIRST
-        <small>Feedback 1–4</small>
-        ↓
-    </a>
+    <div class="navigation-grid">
 
-    <a href="#section-2">
-        SECOND
-        <small>Feedback 5–7</small>
-        ↓
-    </a>
+        <a href="#first" class="navigation-button">
 
-    <a href="#section-3">
-        THIRD
-        <small>Feedback 8–10</small>
-        ↓
-    </a>
+            FIRST
 
-    <a href="#section-4">
-        FOURTH
-        <small>Feedback 11–13</small>
-        ↓
-    </a>
+            <span>Feedback 1–4</span>
+
+            <span class="arrow">↓</span>
+
+        </a>
+
+        <a href="#second" class="navigation-button">
+
+            SECOND
+
+            <span>Feedback 5–7</span>
+
+            <span class="arrow">↓</span>
+
+        </a>
+
+        <a href="#third" class="navigation-button">
+
+            THIRD
+
+            <span>Feedback 8–10</span>
+
+            <span class="arrow">↓</span>
+
+        </a>
+
+        <a href="#fourth" class="navigation-button">
+
+            FOURTH
+
+            <span>Feedback 11–13</span>
+
+            <span class="arrow">↓</span>
+
+        </a>
+
+    </div>
 
 </nav>
 
-
-<!-- FEEDBACK CARDS -->
 
 <div id="feedback"></div>
 
@@ -292,86 +341,81 @@ Open Connect Four on Google Play
 
 <footer>
 
-Connect Four – 4 in a Row | Closed Testing Day 1
-
-<br>
-
-Developed by MeriAsk
+Neinar MineRush | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.connectfour";
-
+"https://play.google.com/store/apps/details?id=com.neinar.minerush";
 
 const groups = [
 
 {
+    id: "first",
 
-name: "FIRST — Feedback 1 to 4",
+    name: "FIRST — Installation & First Impression",
 
-drafts: [
+    drafts: [
 
-`I liked the first impression of Connect Four – 4 in a Row. The installation process was simple, and the game opened smoothly on my device. The app icon looks colorful and attractive, while the splash screen creates a welcoming experience. The red and yellow discs are easy to distinguish, and the overall interface makes understanding the game very simple.`,
+`The installation experience of Neinar MineRush was smooth and straightforward. The game opened without any difficulty, and the attractive splash screen created a welcoming first impression. The main menu looks well organised, with Survival, Creative and Classic modes clearly displayed. I particularly liked the variety of gameplay options available from the beginning. The overall presentation makes me interested in exploring the game further.`,
 
-`The game has a clean and attractive interface that immediately caught my attention. I particularly liked the blue game board combined with the bright red and yellow discs. The buttons are clearly labeled and conveniently positioned. Switching between the available game modes is easy to understand. Overall, the initial experience feels comfortable, organized, and suitable for a classic strategy game.`,
+`Neinar MineRush provided a pleasant experience from the moment I launched it. The opening screen loaded smoothly, and the transition to the main menu felt comfortable. The colourful interface and clearly labelled buttons made navigation easy. I appreciated having different game modes available in one place. The initial experience feels engaging and gives a good introduction to the sandbox adventure.`,
 
-`My first experience with Connect Four was enjoyable. The application installed easily, and the opening screen looked professional. The app icon represents the game concept nicely. I appreciated the simple layout because I could understand the main controls without needing detailed instructions. The combination of colors, readable text, and clearly arranged buttons makes the interface pleasant and beginner-friendly.`,
+`The app icon of Neinar MineRush looks attractive and represents the adventure theme nicely. The splash screen matches the overall visual identity of the game and creates an enjoyable first impression. I found the main menu easy to understand, with a good arrangement of gameplay options. The combination of sandbox exploration and Classic Minesweeper gives the game an interesting and distinctive identity.`,
 
-`Connect Four – 4 in a Row offers a welcoming and straightforward user interface. The game board is clearly visible, and the contrasting disc colors make it easy to recognize both players. I liked how the scoreboard, game modes, and settings are arranged on the screen. The overall design feels consistent and makes starting a new game very convenient.`
+`I enjoyed the opening presentation of Neinar MineRush. The splash screen looks appealing, and the transition into the home screen feels natural. The game introduces its different modes in a simple and understandable manner. The colours, buttons and overall layout work nicely together. My first experience was enjoyable, and the presentation encouraged me to discover the mining, crafting and building features.`
 
-]
-
+    ]
 },
 
 {
+    id: "second",
 
-name: "SECOND — Feedback 5 to 7",
+    name: "SECOND — Main Menu & Game Modes",
 
-drafts: [
+    drafts: [
 
-`I found the initial setup and opening experience quite smooth. The colorful app icon gives a good impression of the gameplay, and the splash screen matches the game's visual identity. The main screen is easy to navigate, with clearly visible controls and readable text. I especially liked the simple presentation of the board and the attractive red and yellow playing discs.`,
+`The main menu of Neinar MineRush is visually appealing and easy to navigate. The different gameplay modes are presented clearly, making it convenient to choose the type of adventure I want to experience. I liked the arrangement of buttons and the overall colour combination. The interface feels welcoming for new players and provides a positive introduction to the game's sandbox features.`,
 
-`The visual design of this game is simple yet appealing. The blue board provides a nice contrast with the red and yellow discs, making the playing area easy to understand. The scoreboard is neatly arranged, and the New Game and Undo buttons are easy to locate. My first impression was positive because the interface focuses on gameplay without unnecessary distractions.`,
+`One of the most interesting aspects of Neinar MineRush is the availability of Survival, Creative and Classic modes. The mode selection screen makes it easy to understand the different gameplay choices. I appreciate that players can explore a sandbox adventure while still enjoying the traditional Minesweeper experience. The initial setup feels convenient, and the variety of modes makes the game more appealing.`,
 
-`I enjoyed exploring Connect Four for the first time. The installation experience was straightforward, and the game interface was easy to understand. The app icon looks engaging, and the opening screen introduces the game nicely. I liked the clear separation between the two-player and computer modes. The overall presentation makes the game accessible and enjoyable for new players.`
+`My first impression of Neinar MineRush was positive, especially because of its Survival Mode concept. The main menu provides a clear introduction to the adventure, and selecting the mode feels straightforward. The combination of exploration, resource collection and survival creates an interesting gameplay opportunity. The opening presentation is attractive and makes me excited to discover more features during the upcoming testing sessions.`
 
-]
-
+    ]
 },
 
 {
+    id: "third",
 
-name: "THIRD — Feedback 8 to 10",
+    name: "THIRD — Creative, Classic & Navigation",
 
-drafts: [
+    drafts: [
 
-`The first thing I noticed was the attractive color combination and organized layout. The game board has a familiar appearance, which makes it easy to understand the basic concept. The red and yellow discs look visually appealing, and the buttons are large enough to identify comfortably. The interface provides a pleasant introduction to this classic four-in-a-row strategy game.`,
+`Neinar MineRush offers an interesting first experience through its Creative Mode. I liked how easily the mode could be accessed from the main menu. The idea of exploring environments and creating different structures makes the game feel imaginative and engaging. The opening screens are visually pleasant, and the interface provides a comfortable starting point for players interested in building and creative exploration.`,
 
-`Connect Four has a user-friendly design that makes the first gaming session enjoyable. I liked the app icon, the opening presentation, and the simple arrangement of the main screen. The player scores and turn indicator are easy to read. The settings button is conveniently placed, and the overall interface allows players to focus comfortably on the game board.`,
+`I appreciate that Neinar MineRush includes the original Classic Minesweeper mode alongside its new sandbox gameplay. This combination gives players more choices and maintains the game's puzzle identity. The main menu makes switching between available modes convenient. The installation and initial navigation experience were pleasant, and I liked the balanced presentation of traditional puzzle gameplay and modern adventure features.`,
 
-`My initial impression of the game was very positive. The installation and opening process felt convenient, and the interface looked neat and colorful. I appreciated the clear game board, recognizable player colors, and straightforward navigation. The available game modes are easy to identify, making it simple to choose between playing with another person or challenging the computer.`
+`The initial navigation experience in Neinar MineRush was enjoyable and easy to understand. The buttons are clearly presented, and finding the available gameplay modes does not require complicated steps. I liked the organised home screen and attractive visual presentation. The interface provides a comfortable introduction for new players, making it easier to begin exploring the different features without feeling overwhelmed.`
 
-]
-
+    ]
 },
 
 {
+    id: "fourth",
 
-name: "FOURTH — Feedback 11 to 13",
+    name: "FOURTH — Sandbox Update & Overall Experience",
 
-drafts: [
+    drafts: [
 
-`The game presents the classic Connect Four concept in a clean and modern interface. I particularly enjoyed the bright disc colors and the well-organized scoreboard. The main controls are clearly visible, and the settings menu is easy to locate. The first-time experience feels welcoming because the design is straightforward and does not require complicated navigation to begin playing.`,
+`The new sandbox direction of Neinar MineRush creates an exciting first impression. I like the combination of mining, crafting, building and survival concepts within the same game. The opening presentation reflects the adventure theme nicely, and the main menu provides convenient access to different modes. The updated experience feels interesting and encourages me to spend more time discovering its gameplay possibilities.`,
 
-`I liked how easily I could understand the game after opening it for the first time. The app icon is attractive, and the overall color theme is consistent with the gameplay. The board layout, player indicators, and control buttons are clearly presented. The interface feels comfortable to use and provides a good balance between simplicity and visual appeal.`,
+`Neinar MineRush has an appealing visual presentation that makes the first launch enjoyable. The combination of colourful graphics, readable text and organised menu options creates a comfortable user experience. I particularly appreciate the clear separation between Survival, Creative and Classic modes. The overall interface feels thoughtfully arranged and provides an encouraging introduction to the different adventures available within the game.`,
 
-`Connect Four – 4 in a Row made a pleasant first impression with its colorful graphics and easy-to-understand interface. The red and yellow discs stand out nicely against the blue board. I appreciated the readable scoreboard, clearly labeled game modes, and accessible settings. The overall design makes starting a match simple and creates an enjoyable introduction to the game.`
+`My overall first impression of Neinar MineRush was very positive. The installation, opening presentation and main menu provided a welcoming introduction to the game. Having multiple gameplay modes makes the experience feel varied and interesting. I especially liked the sandbox adventure concept combined with the classic puzzle option. The game has an engaging identity, and I look forward to exploring its additional features.`
 
-]
-
+    ]
 }
 
 ];
@@ -398,7 +442,6 @@ async function copyFeedback(value) {
         }
 
     }
-
 
     // Fallback clipboard method
 
@@ -443,13 +486,9 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-
-// CONTINUOUS NUMBERING FROM 1 TO 13
-
 let feedbackNumber = 0;
 
-
-groups.forEach((group, g) => {
+groups.forEach((group) => {
 
     const heading = document.createElement("h2");
 
@@ -457,15 +496,15 @@ groups.forEach((group, g) => {
 
     // SECTION ID FOR QUICK NAVIGATION
 
-    heading.id = "section-" + (g + 1);
+    heading.id = group.id;
+
+    heading.className = "feedback-heading";
 
     root.appendChild(heading);
-
 
     group.drafts.forEach((draft) => {
 
         feedbackNumber++;
-
 
         const card = document.createElement("section");
 
@@ -490,7 +529,7 @@ groups.forEach((group, g) => {
         const counter = document.createElement("small");
 
 
-        // TESTER CONFIRMATION
+        // ACTUAL EXPERIENCE CONFIRMATION
 
         const confirm = document.createElement("input");
 
@@ -520,8 +559,7 @@ groups.forEach((group, g) => {
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -531,14 +569,14 @@ groups.forEach((group, g) => {
         status.setAttribute("aria-live", "polite");
 
 
-        // WORD COUNTER
-
         function update() {
 
             const value = area.value.trim();
 
             const words = value
+
                 ? value.split(/\s+/).length
+
                 : 0;
 
             counter.textContent = words + " words";
@@ -548,7 +586,7 @@ groups.forEach((group, g) => {
         }
 
 
-        // UPDATE AFTER EDITING
+        // UPDATE WORD COUNT AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -574,7 +612,6 @@ groups.forEach((group, g) => {
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
-
 
             if (!value) {
 
