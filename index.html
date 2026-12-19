@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar MineRush - Day 1 Feedback</title>
+<title>Expense Tracker - Day 1 Feedback</title>
 
 <style>
 
@@ -45,6 +46,61 @@ h2 {
     color: #22d3ee;
     margin-top: 35px;
 }
+
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0b1026;
+    border-bottom: 1px solid #38466b;
+    padding: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+.nav-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nav-btn {
+    display: block;
+    background: linear-gradient(135deg,#6366f1,#4338ca);
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 5px;
+    border-radius: 10px;
+    border: 1px solid #818cf8;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background: #7c3aed;
+}
+
+.nav-btn:active {
+    transform: scale(0.96);
+}
+
+.nav-btn span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #e0e7ff;
+}
+
+.feedback-heading {
+    scroll-margin-top: 115px;
+}
+
+/* ORIGINAL CARD DESIGN */
 
 .card {
     background: #1b2545;
@@ -152,74 +208,6 @@ footer {
     background: #080d1c;
 }
 
-
-/* ============================= */
-/* NEW QUICK NAVIGATION BUTTONS  */
-/* ============================= */
-
-.quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
-    border-radius: 16px;
-    padding: 20px;
-    margin: 20px 0;
-}
-
-.quick-navigation h3 {
-    text-align: center;
-    color: #fbbf24;
-    margin: 0 0 15px;
-    letter-spacing: 1px;
-}
-
-.navigation-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-}
-
-.navigation-button {
-    display: block;
-    text-align: center;
-    text-decoration: none;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: white;
-    padding: 16px 8px;
-    border: 1px solid #818cf8;
-    border-radius: 12px;
-    font-weight: bold;
-    transition: 0.2s;
-}
-
-.navigation-button:hover {
-    background: linear-gradient(135deg,#6366f1,#9333ea);
-    transform: translateY(-3px);
-}
-
-.navigation-button:active {
-    transform: scale(0.97);
-}
-
-.navigation-button span {
-    display: block;
-    color: #e0e7ff;
-    font-size: 12px;
-    font-weight: normal;
-    margin-top: 5px;
-}
-
-.navigation-button .arrow {
-    font-size: 20px;
-    margin-top: 4px;
-}
-
-.feedback-heading {
-    scroll-margin-top: 20px;
-}
-
-
-/* MOBILE RESPONSIVE */
-
 @media(max-width:600px) {
 
     main {
@@ -234,13 +222,25 @@ footer {
         font-size: 26px;
     }
 
-    .navigation-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
+    .quick-nav {
+        padding: 8px;
     }
 
-    .quick-navigation {
-        padding: 15px;
+    .nav-container {
+        gap: 6px;
+    }
+
+    .nav-btn {
+        padding: 10px 3px;
+        font-size: 12px;
+    }
+
+    .nav-btn span {
+        font-size: 10px;
+    }
+
+    .feedback-heading {
+        scroll-margin-top: 95px;
     }
 
 }
@@ -252,82 +252,41 @@ footer {
 
 <header>
 
-<h1>NEINAR MINERUSH</h1>
-
-<p>Sandbox Update — Version 2.0.0</p>
+<h1>EXPENSE TRACKER</h1>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>Installation & First Experience</h2>
+<h2>First Impression, Installation & UI</h2>
 
-<p>13 Feedback Drafts</p>
+<p>13 Feedback Topics | 50–75 Words</p>
 
 </header>
-
-<main>
-
-<div class="notice">
-    These are suggested writing drafts, not verified tester
-    experiences. Edit each draft to reflect your actual testing
-    results before submitting private feedback.
-</div>
-
-<a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.minerush"
-target="_blank"
-rel="noopener noreferrer">
-
-Open Neinar MineRush on Google Play
-
-</a>
 
 
 <!-- QUICK NAVIGATION BUTTONS -->
 
-<nav class="quick-navigation" aria-label="Feedback sections">
+<nav class="quick-nav" aria-label="Feedback sections">
 
-    <h3>QUICK NAVIGATION</h3>
+    <div class="nav-container">
 
-    <div class="navigation-grid">
-
-        <a href="#first" class="navigation-button">
-
+        <a class="nav-btn" href="#first">
             FIRST
-
             <span>Feedback 1–4</span>
-
-            <span class="arrow">↓</span>
-
         </a>
 
-        <a href="#second" class="navigation-button">
-
+        <a class="nav-btn" href="#second">
             SECOND
-
             <span>Feedback 5–7</span>
-
-            <span class="arrow">↓</span>
-
         </a>
 
-        <a href="#third" class="navigation-button">
-
+        <a class="nav-btn" href="#third">
             THIRD
-
             <span>Feedback 8–10</span>
-
-            <span class="arrow">↓</span>
-
         </a>
 
-        <a href="#fourth" class="navigation-button">
-
+        <a class="nav-btn" href="#fourth">
             FOURTH
-
             <span>Feedback 11–13</span>
-
-            <span class="arrow">↓</span>
-
         </a>
 
     </div>
@@ -335,87 +294,116 @@ Open Neinar MineRush on Google Play
 </nav>
 
 
+<main>
+
+<div class="notice">
+Test Expense Tracker before writing your feedback.
+Use the suggested topics to describe your actual
+experience in 50–75 words. Mention what worked well
+and include any problems or improvements you noticed.
+Do not include private financial information.
+</div>
+
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Expense Tracker on Google Play
+
+</a>
+
 <div id="feedback"></div>
 
 </main>
 
 <footer>
 
-Neinar MineRush | Closed Testing Day 1
+Expense Tracker | Closed Testing Day 1
+<br>
+Developed by MeriAsk
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.minerush";
+"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
 
 const groups = [
 
 {
-    id: "first",
 
-    name: "FIRST — Installation & First Impression",
+id: "first",
 
-    drafts: [
+name: "FIRST — Installation & First Impression",
 
-`The installation experience of Neinar MineRush was smooth and straightforward. The game opened without any difficulty, and the attractive splash screen created a welcoming first impression. The main menu looks well organised, with Survival, Creative and Classic modes clearly displayed. I particularly liked the variety of gameplay options available from the beginning. The overall presentation makes me interested in exploring the game further.`,
+drafts: [
 
-`Neinar MineRush provided a pleasant experience from the moment I launched it. The opening screen loaded smoothly, and the transition to the main menu felt comfortable. The colourful interface and clearly labelled buttons made navigation easy. I appreciated having different game modes available in one place. The initial experience feels engaging and gives a good introduction to the sandbox adventure.`,
+`Describe your installation experience, how the application opened, your first impression of the Expense Tracker logo, the blue colour theme, dashboard presentation and bottom navigation. Mention the aspects you genuinely liked and any difficulties you experienced.`,
 
-`The app icon of Neinar MineRush looks attractive and represents the adventure theme nicely. The splash screen matches the overall visual identity of the game and creates an enjoyable first impression. I found the main menu easy to understand, with a good arrangement of gameplay options. The combination of sandbox exploration and Classic Minesweeper gives the game an interesting and distinctive identity.`,
+`Describe your first experience exploring Expense Tracker. Consider the splash screen, branding, dashboard organisation, button labels and navigation between Home, History, Budget and Reports. Explain which design choices helped you understand the application.`,
 
-`I enjoyed the opening presentation of Neinar MineRush. The splash screen looks appealing, and the transition into the home screen feels natural. The game introduces its different modes in a simple and understandable manner. The colours, buttons and overall layout work nicely together. My first experience was enjoyable, and the presentation encouraged me to discover the mining, crafting and building features.`
+`Review the application icon, blue and white colour combination, financial indicators, readable text and button placement. Describe whether these visual elements made the application comfortable to use during your initial testing.`,
 
-    ]
+`Describe the installation and opening process. Review how the total balance, income and expenses are displayed on the dashboard. Explain whether the navigation menu and screen layout helped you understand the application as a new user.`
+
+]
+
 },
 
 {
-    id: "second",
 
-    name: "SECOND — Main Menu & Game Modes",
+id: "second",
 
-    drafts: [
+name: "SECOND — Dashboard & Visual Design",
 
-`The main menu of Neinar MineRush is visually appealing and easy to navigate. The different gameplay modes are presented clearly, making it convenient to choose the type of adventure I want to experience. I liked the arrangement of buttons and the overall colour combination. The interface feels welcoming for new players and provides a positive introduction to the game's sandbox features.`,
+drafts: [
 
-`One of the most interesting aspects of Neinar MineRush is the availability of Survival, Creative and Classic modes. The mode selection screen makes it easy to understand the different gameplay choices. I appreciate that players can explore a sandbox adventure while still enjoying the traditional Minesweeper experience. The initial setup feels convenient, and the variety of modes makes the game more appealing.`,
+`Review the startup branding, large balance display, separation of income and expenses, rounded cards and action buttons. Explain what you liked about the dashboard and whether its design feels practical for everyday personal finance tracking.`,
 
-`My first impression of Neinar MineRush was positive, especially because of its Survival Mode concept. The main menu provides a clear introduction to the adventure, and selecting the mode feels straightforward. The combination of exploration, resource collection and survival creates an interesting gameplay opportunity. The opening presentation is attractive and makes me excited to discover more features during the upcoming testing sessions.`
+`Describe your experience exploring the home dashboard. Consider the arrangement of financial information, blue colour scheme, Add Income and Add Expense buttons, and bottom navigation. Explain which features were easy to locate and use.`,
 
-    ]
+`Review the organisation of the home screen, financial information, logo, typography, colour combinations and navigation icons. Describe whether the interface feels clear or crowded and identify the design elements you found most useful.`
+
+]
+
 },
 
 {
-    id: "third",
 
-    name: "THIRD — Creative, Classic & Navigation",
+id: "third",
 
-    drafts: [
+name: "THIRD — Navigation & User Experience",
 
-`Neinar MineRush offers an interesting first experience through its Creative Mode. I liked how easily the mode could be accessed from the main menu. The idea of exploring environments and creating different structures makes the game feel imaginative and engaging. The opening screens are visually pleasant, and the interface provides a comfortable starting point for players interested in building and creative exploration.`,
+drafts: [
 
-`I appreciate that Neinar MineRush includes the original Classic Minesweeper mode alongside its new sandbox gameplay. This combination gives players more choices and maintains the game's puzzle identity. The main menu makes switching between available modes convenient. The installation and initial navigation experience were pleasant, and I liked the balanced presentation of traditional puzzle gameplay and modern adventure features.`,
+`Describe the app branding, dashboard design and income and expense colour indicators. Review whether the screen layout is comfortable to read and whether the main navigation options are easy to recognise during your testing.`,
 
-`The initial navigation experience in Neinar MineRush was enjoyable and easy to understand. The buttons are clearly presented, and finding the available gameplay modes does not require complicated steps. I liked the organised home screen and attractive visual presentation. The interface provides a comfortable introduction for new players, making it easier to begin exploring the different features without feeling overwhelmed.`
+`Review the visual consistency of Expense Tracker, including its home dashboard, total balance display, blue buttons, rounded cards and readable fonts. Describe how these elements affected your first-use experience.`,
 
-    ]
+`Describe your installation and opening experience, the monthly budget section, recent activity information and navigation labels. Explain whether the arrangement of these features makes managing personal financial records convenient.`
+
+]
+
 },
 
 {
-    id: "fourth",
 
-    name: "FOURTH — Sandbox Update & Overall Experience",
+id: "fourth",
 
-    drafts: [
+name: "FOURTH — Overall First Experience",
 
-`The new sandbox direction of Neinar MineRush creates an exciting first impression. I like the combination of mining, crafting, building and survival concepts within the same game. The opening presentation reflects the adventure theme nicely, and the main menu provides convenient access to different modes. The updated experience feels interesting and encourages me to spend more time discovering its gameplay possibilities.`,
+drafts: [
 
-`Neinar MineRush has an appealing visual presentation that makes the first launch enjoyable. The combination of colourful graphics, readable text and organised menu options creates a comfortable user experience. I particularly appreciate the clear separation between Survival, Creative and Classic modes. The overall interface feels thoughtfully arranged and provides an encouraging introduction to the different adventures available within the game.`,
+`Review the application icon, financial dashboard, button labels and amount displays. Describe whether the interface is accessible to beginners who want to record daily income and expenses. Include specific observations from your testing.`,
 
-`My overall first impression of Neinar MineRush was very positive. The installation, opening presentation and main menu provided a welcoming introduction to the game. Having multiple gameplay modes makes the experience feel varied and interesting. I especially liked the sandbox adventure concept combined with the classic puzzle option. The game has an engaging identity, and I look forward to exploring its additional features.`
+`Describe the consistency of the design across the main application sections. Review dashboard cards, financial indicators, action buttons and navigation. Explain what you found appealing or what could make the interface easier to use.`,
 
-    ]
+`Summarise your overall first-use experience with Expense Tracker. Consider the application logo, blue theme, financial dashboard, bottom navigation, readable fonts and button placement. Describe the features you genuinely appreciated and any improvements you recommend.`
+
+]
+
 }
 
 ];
@@ -424,8 +412,6 @@ const groups = [
 // COPY FUNCTION
 
 async function copyFeedback(value) {
-
-    // Modern clipboard method
 
     if (navigator.clipboard && window.isSecureContext) {
 
@@ -442,8 +428,6 @@ async function copyFeedback(value) {
         }
 
     }
-
-    // Fallback clipboard method
 
     const temp = document.createElement("textarea");
 
@@ -494,7 +478,7 @@ groups.forEach((group) => {
 
     heading.textContent = group.name;
 
-    // SECTION ID FOR QUICK NAVIGATION
+    // SECTION NAVIGATION ID
 
     heading.id = group.id;
 
@@ -510,35 +494,31 @@ groups.forEach((group) => {
 
         card.className = "card";
 
-
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
+        const guidance = document.createElement("p");
+
+        guidance.textContent = draft.trim();
 
         const area = document.createElement("textarea");
 
-        area.value = draft.trim();
+        area.placeholder =
+            "Write your actual testing experience here...";
 
         area.setAttribute(
             "aria-label",
             "Feedback " + feedbackNumber
         );
 
-
         const counter = document.createElement("small");
-
-
-        // ACTUAL EXPERIENCE CONFIRMATION
 
         const confirm = document.createElement("input");
 
         confirm.type = "checkbox";
 
         confirm.checked = false;
-
-        confirm.defaultChecked = false;
-
 
         const label = document.createElement("label");
 
@@ -554,13 +534,12 @@ groups.forEach((group) => {
 
         );
 
-
         const button = document.createElement("button");
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
-
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
         const status = document.createElement("p");
 
@@ -568,25 +547,21 @@ groups.forEach((group) => {
 
         status.setAttribute("aria-live", "polite");
 
-
         function update() {
 
             const value = area.value.trim();
 
             const words = value
-
                 ? value.split(/\s+/).length
-
                 : 0;
 
-            counter.textContent = words + " words";
+            counter.textContent =
+                words + " words | Suggested: 50–75";
 
-            button.disabled = !value || !confirm.checked;
+            button.disabled =
+                !value || !confirm.checked;
 
         }
-
-
-        // UPDATE WORD COUNT AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -603,44 +578,26 @@ groups.forEach((group) => {
 
         });
 
-
         confirm.addEventListener("change", update);
-
-
-        // COPY AND OPEN GOOGLE PLAY
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
 
-            if (!value) {
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Feedback is empty.";
-
-                return;
-
-            }
-
-
-            if (!confirm.checked) {
+            if (!value || !confirm.checked) {
 
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-                    "Please confirm your actual testing experience.";
+                    "Please write and confirm your actual feedback.";
 
                 return;
 
             }
 
-
             button.disabled = true;
 
             button.textContent = "Copying...";
-
 
             let copied = false;
 
@@ -654,7 +611,6 @@ groups.forEach((group) => {
 
             }
 
-
             if (copied) {
 
                 button.textContent =
@@ -666,9 +622,6 @@ groups.forEach((group) => {
 
                 status.textContent =
                     "Feedback copied. Opening Google Play...";
-
-
-                // OPEN GOOGLE PLAY AUTOMATICALLY
 
                 window.location.assign(playUrl);
 
@@ -692,10 +645,11 @@ groups.forEach((group) => {
 
         });
 
-
         card.append(
 
             title,
+
+            guidance,
 
             area,
 
@@ -708,7 +662,6 @@ groups.forEach((group) => {
             status
 
         );
-
 
         root.appendChild(card);
 
