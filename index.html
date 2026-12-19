@@ -5,12 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Breakout - Brick Breaker - Day 1 Feedback</title>
+<title>Connect Four - Day 1 Feedback</title>
 
 <style>
 
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -142,6 +146,48 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.quick-nav a {
+    display: block;
+    background: linear-gradient(135deg,#4338ca,#7c3aed);
+    color: #ffffff;
+    padding: 15px 10px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.quick-nav a:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+.quick-nav a:active {
+    transform: scale(0.98);
+}
+
+.quick-nav small {
+    display: block;
+    color: #ddd6fe;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+#feedback h2 {
+    scroll-margin-top: 20px;
+}
+
 footer {
     text-align: center;
     padding: 25px;
@@ -163,6 +209,10 @@ footer {
         font-size: 26px;
     }
 
+    .quick-nav {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
 </style>
@@ -172,11 +222,11 @@ footer {
 
 <header>
 
-<h1>BREAKOUT - BRICK BREAKER</h1>
+<h1>CONNECT FOUR – 4 IN A ROW</h1>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>First Impression & Installation</h2>
+<h2>First Impression &amp; UI</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -185,19 +235,56 @@ footer {
 <main>
 
 <div class="notice">
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
+    These are suggested writing drafts, not verified tester
+    experiences. Edit each draft to reflect your actual testing
+    results before submitting private feedback. Include any
+    problems or suggestions you noticed during testing.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker"
+href="https://play.google.com/store/apps/details?id=com.meriask.connectfour"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Breakout - Brick Breaker on Google Play
+Open Connect Four on Google Play
 
 </a>
+
+
+<!-- QUICK NAVIGATION -->
+
+<h2>Quick Feedback Navigation</h2>
+
+<nav class="quick-nav" aria-label="Feedback Navigation">
+
+    <a href="#section-1">
+        FIRST
+        <small>Feedback 1–4</small>
+        ↓
+    </a>
+
+    <a href="#section-2">
+        SECOND
+        <small>Feedback 5–7</small>
+        ↓
+    </a>
+
+    <a href="#section-3">
+        THIRD
+        <small>Feedback 8–10</small>
+        ↓
+    </a>
+
+    <a href="#section-4">
+        FOURTH
+        <small>Feedback 11–13</small>
+        ↓
+    </a>
+
+</nav>
+
+
+<!-- FEEDBACK CARDS -->
 
 <div id="feedback"></div>
 
@@ -205,32 +292,35 @@ Open Breakout - Brick Breaker on Google Play
 
 <footer>
 
-Breakout - Brick Breaker | Closed Testing Day 1
+Connect Four – 4 in a Row | Closed Testing Day 1
+
 <br>
-MeriAsk Games
+
+Developed by MeriAsk
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker";
+"https://play.google.com/store/apps/details?id=com.meriask.connectfour";
+
 
 const groups = [
 
 {
 
-name: "FIRST — English (Feedback 1–4)",
+name: "FIRST — Feedback 1 to 4",
 
 drafts: [
 
-`The installation process was simple and completed without any difficulty. I really liked the attractive neon-style app icon, which perfectly represents the brick-breaking gameplay. The splash screen looks professional, and the game opens quickly. The home screen is well organized, making it easy to find the available options. My first impression of Breakout – Brick Breaker was very enjoyable and positive.`,
+`I liked the first impression of Connect Four – 4 in a Row. The installation process was simple, and the game opened smoothly on my device. The app icon looks colorful and attractive, while the splash screen creates a welcoming experience. The red and yellow discs are easy to distinguish, and the overall interface makes understanding the game very simple.`,
 
-`My initial experience with Breakout – Brick Breaker was very pleasant. The game installed smoothly, and the opening screen immediately caught my attention with its attractive colors. The main menu is simple and easy to understand. I could start playing without any confusion. The overall presentation feels polished, and the classic arcade theme makes the game look interesting and inviting.`,
+`The game has a clean and attractive interface that immediately caught my attention. I particularly liked the blue game board combined with the bright red and yellow discs. The buttons are clearly labeled and conveniently positioned. Switching between the available game modes is easy to understand. Overall, the initial experience feels comfortable, organized, and suitable for a classic strategy game.`,
 
-`Breakout – Brick Breaker made a great first impression on me. The app icon looks creative and matches the game's colorful arcade theme. Installation was straightforward, and the game launched smoothly. I appreciated the clean home screen and clearly arranged menu options. Everything was easy to understand, even as a first-time player. The initial experience encouraged me to explore more levels.`,
+`My first experience with Connect Four was enjoyable. The application installed easily, and the opening screen looked professional. The app icon represents the game concept nicely. I appreciated the simple layout because I could understand the main controls without needing detailed instructions. The combination of colors, readable text, and clearly arranged buttons makes the interface pleasant and beginner-friendly.`,
 
-`I enjoyed the initial setup and presentation of this game. The installation was convenient, and the splash screen created an exciting arcade atmosphere. The home screen has an attractive design with easily accessible buttons. Navigating between the available options felt comfortable. I particularly liked how quickly I could understand the basic concept of breaking bricks and begin my first game.`
+`Connect Four – 4 in a Row offers a welcoming and straightforward user interface. The game board is clearly visible, and the contrasting disc colors make it easy to recognize both players. I liked how the scoreboard, game modes, and settings are arranged on the screen. The overall design feels consistent and makes starting a new game very convenient.`
 
 ]
 
@@ -238,15 +328,15 @@ drafts: [
 
 {
 
-name: "SECOND — English (Feedback 5–7)",
+name: "SECOND — Feedback 5 to 7",
 
 drafts: [
 
-`The first impression of Breakout – Brick Breaker was impressive. Its bright neon graphics and attractive app icon give it a distinctive appearance. The game opened smoothly after installation, and the main screen looked neat and welcoming. Finding the play option was very easy. I liked the straightforward navigation and simple presentation, which made my first gaming session comfortable and enjoyable.`,
+`I found the initial setup and opening experience quite smooth. The colorful app icon gives a good impression of the gameplay, and the splash screen matches the game's visual identity. The main screen is easy to navigate, with clearly visible controls and readable text. I especially liked the simple presentation of the board and the attractive red and yellow playing discs.`,
 
-`I found Breakout – Brick Breaker very easy to install and start. The splash screen has a visually appealing design that suits the arcade gaming experience. The home menu is thoughtfully arranged, with clear buttons and attractive colors. I did not need much time to understand how to begin playing. The overall first impression was refreshing, engaging, and user-friendly.`,
+`The visual design of this game is simple yet appealing. The blue board provides a nice contrast with the red and yellow discs, making the playing area easy to understand. The scoreboard is neatly arranged, and the New Game and Undo buttons are easy to locate. My first impression was positive because the interface focuses on gameplay without unnecessary distractions.`,
 
-`My first experience with this brick-breaking game was quite enjoyable. The installation process was smooth, and the app icon looked attractive on my phone. The game launched quickly, displaying a colorful and welcoming interface. The menu design is simple, allowing players to access the gameplay easily. I appreciate the combination of classic arcade styling and modern visual presentation.`
+`I enjoyed exploring Connect Four for the first time. The installation experience was straightforward, and the game interface was easy to understand. The app icon looks engaging, and the opening screen introduces the game nicely. I liked the clear separation between the two-player and computer modes. The overall presentation makes the game accessible and enjoyable for new players.`
 
 ]
 
@@ -254,15 +344,15 @@ drafts: [
 
 {
 
-name: "THIRD — English (Feedback 8–10)",
+name: "THIRD — Feedback 8 to 10",
 
 drafts: [
 
-`Breakout – Brick Breaker offers a welcoming experience from the moment it opens. I liked the attractive splash screen and the colorful neon-themed interface. The installation process was easy to complete, and navigating through the home screen felt natural. The game concept was immediately understandable. Its clean layout and appealing presentation made me interested in exploring the different levels.`,
+`The first thing I noticed was the attractive color combination and organized layout. The game board has a familiar appearance, which makes it easy to understand the basic concept. The red and yellow discs look visually appealing, and the buttons are large enough to identify comfortably. The interface provides a pleasant introduction to this classic four-in-a-row strategy game.`,
 
-`The game provided a very positive first-time experience. Installing it was straightforward, and the app icon nicely reflects the brick-breaking theme. The opening screen looks stylish, while the main menu keeps everything simple and accessible. I was able to start my first level easily. The combination of attractive visuals and convenient navigation makes the game suitable for casual arcade players.`,
+`Connect Four has a user-friendly design that makes the first gaming session enjoyable. I liked the app icon, the opening presentation, and the simple arrangement of the main screen. The player scores and turn indicator are easy to read. The settings button is conveniently placed, and the overall interface allows players to focus comfortably on the game board.`,
 
-`I liked the overall appearance of Breakout – Brick Breaker during my first session. The installation completed smoothly, and the game opened with an attractive splash screen. The home screen feels organized, with clear options that are easy to locate. Understanding the basic gameplay did not take much time. The colorful arcade presentation creates an enjoyable and engaging first impression.`
+`My initial impression of the game was very positive. The installation and opening process felt convenient, and the interface looked neat and colorful. I appreciated the clear game board, recognizable player colors, and straightforward navigation. The available game modes are easy to identify, making it simple to choose between playing with another person or challenging the computer.`
 
 ]
 
@@ -270,15 +360,15 @@ drafts: [
 
 {
 
-name: "FOURTH — English (Feedback 11–13)",
+name: "FOURTH — Feedback 11 to 13",
 
 drafts: [
 
-`Breakout – Brick Breaker has a clean and appealing introduction. The app icon stands out nicely, and the splash screen complements the game's visual theme. I found the installation and initial launch convenient. The main menu is easy to navigate, and the gameplay concept is presented in a straightforward manner. My first experience felt comfortable, entertaining, and suitable for new players.`,
+`The game presents the classic Connect Four concept in a clean and modern interface. I particularly enjoyed the bright disc colors and the well-organized scoreboard. The main controls are clearly visible, and the settings menu is easy to locate. The first-time experience feels welcoming because the design is straightforward and does not require complicated navigation to begin playing.`,
 
-`I was pleased with my first experience using Breakout – Brick Breaker. The game installed easily, and its opening presentation looked attractive. The neon-inspired colors give the home screen an energetic arcade feel. Menu options are clearly visible, making it simple to begin playing. I especially appreciated the uncomplicated interface, which allows players to focus on enjoying the game.`,
+`I liked how easily I could understand the game after opening it for the first time. The app icon is attractive, and the overall color theme is consistent with the gameplay. The board layout, player indicators, and control buttons are clearly presented. The interface feels comfortable to use and provides a good balance between simplicity and visual appeal.`,
 
-`The initial experience of Breakout – Brick Breaker was enjoyable and welcoming. The app icon is visually appealing, and the splash screen gives the game a polished appearance. Installation and opening were straightforward. I liked the organized home screen and easy-to-understand navigation. The familiar brick-breaking concept, combined with colorful visuals, made me excited to continue exploring the game and its levels.`
+`Connect Four – 4 in a Row made a pleasant first impression with its colorful graphics and easy-to-understand interface. The red and yellow discs stand out nicely against the blue board. I appreciated the readable scoreboard, clearly labeled game modes, and accessible settings. The overall design makes starting a match simple and creates an enjoyable introduction to the game.`
 
 ]
 
@@ -298,6 +388,7 @@ async function copyFeedback(value) {
         try {
 
             await navigator.clipboard.writeText(value);
+
             return true;
 
         } catch (error) {
@@ -308,19 +399,25 @@ async function copyFeedback(value) {
 
     }
 
+
     // Fallback clipboard method
 
     const temp = document.createElement("textarea");
 
     temp.value = value;
+
     temp.style.position = "fixed";
+
     temp.style.left = "-9999px";
+
     temp.style.top = "0";
 
     document.body.appendChild(temp);
 
     temp.focus();
+
     temp.select();
+
     temp.setSelectionRange(0, temp.value.length);
 
     let copied = false;
@@ -346,9 +443,11 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-// Continuous numbering from 1 to 13
+
+// CONTINUOUS NUMBERING FROM 1 TO 13
 
 let feedbackNumber = 0;
+
 
 groups.forEach((group, g) => {
 
@@ -356,36 +455,50 @@ groups.forEach((group, g) => {
 
     heading.textContent = group.name;
 
+    // SECTION ID FOR QUICK NAVIGATION
+
+    heading.id = "section-" + (g + 1);
+
     root.appendChild(heading);
 
-    group.drafts.forEach((draft, i) => {
+
+    group.drafts.forEach((draft) => {
 
         feedbackNumber++;
+
 
         const card = document.createElement("section");
 
         card.className = "card";
 
+
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
+
 
         const area = document.createElement("textarea");
 
         area.value = draft.trim();
 
+        area.setAttribute(
+            "aria-label",
+            "Feedback " + feedbackNumber
+        );
+
+
         const counter = document.createElement("small");
 
 
-        // CHECKBOX DEFAULT ON
+        // TESTER CONFIRMATION
 
         const confirm = document.createElement("input");
 
         confirm.type = "checkbox";
 
-        confirm.checked = true;
+        confirm.checked = false;
 
-        confirm.defaultChecked = true;
+        confirm.defaultChecked = false;
 
 
         const label = document.createElement("label");
@@ -396,7 +509,7 @@ groups.forEach((group, g) => {
 
             document.createTextNode(
 
-                " I have reviewed the reminder to submit only my actual testing experience."
+                " I confirm that this feedback reflects my actual testing experience."
 
             )
 
@@ -407,7 +520,8 @@ groups.forEach((group, g) => {
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -416,6 +530,8 @@ groups.forEach((group, g) => {
 
         status.setAttribute("aria-live", "polite");
 
+
+        // WORD COUNTER
 
         function update() {
 
@@ -427,12 +543,12 @@ groups.forEach((group, g) => {
 
             counter.textContent = words + " words";
 
-            button.disabled = !value;
+            button.disabled = !value || !confirm.checked;
 
         }
 
 
-        // CHECKBOX WILL NOT RESET AFTER EDITING
+        // UPDATE AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -442,6 +558,8 @@ groups.forEach((group, g) => {
             button.style.background = "#6366f1";
 
             status.textContent = "";
+
+            confirm.checked = false;
 
             update();
 
@@ -456,6 +574,7 @@ groups.forEach((group, g) => {
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
+
 
             if (!value) {
 
@@ -474,7 +593,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-                    "Please review the testing feedback reminder.";
+                    "Please confirm your actual testing experience.";
 
                 return;
 
@@ -552,6 +671,7 @@ groups.forEach((group, g) => {
             status
 
         );
+
 
         root.appendChild(card);
 
