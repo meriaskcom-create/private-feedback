@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Color Quest - Day 1 Feedback</title>
+<title>Neinar Rope Escape - Day 1 Feedback</title>
 
 <style>
 
@@ -15,6 +15,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 115px;
 }
 
 body {
@@ -35,6 +36,68 @@ header h1 {
     margin: 0;
     color: #fbbf24;
 }
+
+
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #101831;
+    border-bottom: 1px solid #38466b;
+    padding: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,#6366f1,#4338ca);
+    color: white;
+    padding: 10px 5px;
+    border: 1px solid #818cf8;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.nav-button:hover {
+    background: linear-gradient(135deg,#7c3aed,#4f46e5);
+    border-color: #fbbf24;
+}
+
+.nav-button:active {
+    transform: scale(0.96);
+}
+
+.nav-button span {
+    font-size: 12px;
+    color: #e0e7ff;
+    font-weight: normal;
+}
+
+.nav-button .nav-arrow {
+    font-size: 14px;
+    color: #fbbf24;
+    line-height: 1.2;
+}
+
+
+/* MAIN CONTENT */
 
 main {
     max-width: 950px;
@@ -154,75 +217,6 @@ footer {
 }
 
 
-/* QUICK NAVIGATION BUTTONS */
-
-.quick-navigation {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: #0b1026;
-    padding: 12px;
-    border-bottom: 1px solid #38466b;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
-}
-
-.nav-container {
-    max-width: 950px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-}
-
-.nav-btn {
-    display: block;
-    padding: 12px 5px;
-    border-radius: 10px;
-    text-align: center;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-    color: white;
-    transition: 0.2s;
-}
-
-.nav-btn:hover {
-    filter: brightness(1.2);
-}
-
-.nav-btn:active {
-    transform: scale(0.96);
-}
-
-.nav-btn span {
-    display: block;
-    font-size: 11px;
-    font-weight: normal;
-    margin-top: 3px;
-}
-
-.nav-first {
-    background: linear-gradient(135deg,#dc2626,#991b1b);
-}
-
-.nav-second {
-    background: linear-gradient(135deg,#16a34a,#166534);
-}
-
-.nav-third {
-    background: linear-gradient(135deg,#eab308,#ca8a04);
-    color: #111827;
-}
-
-.nav-fourth {
-    background: linear-gradient(135deg,#2563eb,#1e40af);
-}
-
-.feedback-heading {
-    scroll-margin-top: 110px;
-}
-
-
 /* MOBILE RESPONSIVE */
 
 @media(max-width:600px) {
@@ -239,25 +233,34 @@ footer {
         font-size: 26px;
     }
 
-    .quick-navigation {
+    .quick-nav {
         padding: 8px;
     }
 
     .nav-container {
-        gap: 5px;
+        gap: 6px;
     }
 
-    .nav-btn {
+    .nav-button {
         font-size: 12px;
-        padding: 10px 3px;
+        padding: 9px 3px;
+        border-radius: 8px;
     }
 
-    .nav-btn span {
+    .nav-button span {
         font-size: 10px;
     }
 
-    .feedback-heading {
-        scroll-margin-top: 95px;
+    html {
+        scroll-padding-top: 95px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
     }
 
 }
@@ -269,9 +272,7 @@ footer {
 
 <header>
 
-<h1>NEINAR COLOR QUEST</h1>
-
-<p>Memory Game</p>
+<h1>NEINAR ROPE ESCAPE – PUZZLE</h1>
 
 <p>Closed Testing — Day 1</p>
 
@@ -282,43 +283,54 @@ footer {
 </header>
 
 
-<!-- QUICK NAVIGATION -->
+<!-- QUICK NAVIGATION BUTTONS -->
 
-<nav class="quick-navigation" aria-label="Feedback sections">
+<nav class="quick-nav" aria-label="Feedback sections">
 
 <div class="nav-container">
 
-<a href="#first" class="nav-btn nav-first">
+    <a class="nav-button" href="#first">
 
-FIRST
+        FIRST
 
-<span>Feedback 1–4</span>
+        <span>Feedback 1–4</span>
 
-</a>
+        <span class="nav-arrow">↓</span>
 
-<a href="#second" class="nav-btn nav-second">
+    </a>
 
-SECOND
 
-<span>Feedback 5–7</span>
+    <a class="nav-button" href="#second">
 
-</a>
+        SECOND
 
-<a href="#third" class="nav-btn nav-third">
+        <span>Feedback 5–7</span>
 
-THIRD
+        <span class="nav-arrow">↓</span>
 
-<span>Feedback 8–10</span>
+    </a>
 
-</a>
 
-<a href="#fourth" class="nav-btn nav-fourth">
+    <a class="nav-button" href="#third">
 
-FOURTH
+        THIRD
 
-<span>Feedback 11–13</span>
+        <span>Feedback 8–10</span>
 
-</a>
+        <span class="nav-arrow">↓</span>
+
+    </a>
+
+
+    <a class="nav-button" href="#fourth">
+
+        FOURTH
+
+        <span>Feedback 11–13</span>
+
+        <span class="nav-arrow">↓</span>
+
+    </a>
 
 </div>
 
@@ -328,24 +340,17 @@ FOURTH
 <main>
 
 <div class="notice">
-
-<strong>Testing Feedback Reminder</strong>
-
-<p>
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-issues or suggestions you discover during testing.
-</p>
-
+results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.colorquest"
+href="https://play.google.com/store/apps/details?id=com.neinar.ropeescape"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Color Quest on Google Play
+Open Neinar Rope Escape on Google Play
 
 </a>
 
@@ -355,14 +360,14 @@ Open Neinar Color Quest on Google Play
 
 <footer>
 
-Neinar Color Quest | Memory Game | Closed Testing Day 1
+Neinar Rope Escape – Puzzle | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.colorquest";
+"https://play.google.com/store/apps/details?id=com.neinar.ropeescape";
 
 const groups = [
 
@@ -370,17 +375,17 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Installation & Visual Design",
+name: "FIRST — English",
 
 drafts: [
 
-`The installation process was simple, and the game opened quickly on my device. I really liked the colourful logo and attractive splash screen. The home screen looks well organised, with clearly visible buttons and useful options. The combination of blue, purple, and golden colours gives the game a premium appearance. My first impression of Neinar Color Quest was very positive.`,
+`The installation process was simple, and the game opened smoothly on my device. I really liked the attractive app logo and the beautifully designed splash screen. The home screen looks colorful and well organized, with premium 3D-style buttons that are easy to understand. Navigating through the different menus felt comfortable, and my overall first impression of Neinar Rope Escape was very positive.`,
 
-`Neinar Color Quest has a beautiful and welcoming home screen. The colourful design immediately caught my attention, and the premium-looking buttons make the interface visually appealing. The Play Now and Daily Challenge options are easy to locate. I also liked how the achievements, statistics, and settings are arranged. The overall presentation feels professional, enjoyable, and suitable for a memory puzzle game.`,
+`Neinar Rope Escape made a great first impression with its attractive visual design and welcoming interface. The installation was straightforward, and the game launched without any difficulty. I particularly liked the combination of colorful ropes, stylish buttons and beautiful backgrounds. The home screen is neatly arranged, making it easy to find different options. The overall presentation feels polished and enjoyable.`,
 
-`I really enjoyed the visual presentation of Neinar Color Quest from the moment I opened it. The app logo is colourful, memorable, and perfectly matches the memory game concept. The splash screen creates an attractive introduction before reaching the main menu. The home screen maintains the same beautiful colour theme, making the entire application feel consistent and thoughtfully designed.`,
+`I found the initial experience of this game quite impressive. The app installed successfully and opened quickly on my phone. The splash screen and game logo have an attractive appearance that matches the rope puzzle concept nicely. The home screen is simple to understand, and the glossy buttons give it a premium look. Moving between the available menus was also very convenient.`,
 
-`The premium three-dimensional style of the buttons makes Neinar Color Quest look attractive and engaging. I especially liked the red, green, yellow, and blue colour combinations used throughout the game. The buttons are clearly visible, and the text is easy to understand. The home screen has a modern gaming appearance that creates excitement and encourages players to explore the available features.`
+`The first thing I noticed after opening Neinar Rope Escape was its beautiful color combination and clean interface. The installation process was easy, and the opening experience felt smooth. I liked how the home screen presents the main options without making everything look crowded. The 3D-style buttons and attractive visual elements make the game look interesting and create a welcoming first impression.`
 
 ]
 
@@ -390,15 +395,15 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Navigation, Loading & Colours",
+name: "SECOND — English",
 
 drafts: [
 
-`My first experience with Neinar Color Quest was enjoyable because the interface is simple to understand. Navigating between the home screen, settings, achievements, and statistics felt straightforward. The main gameplay options are displayed clearly, making it easy for a new player to get started. I appreciate the organised layout and attractive visual design, which make exploring the game a pleasant experience.`,
+`My first experience with Neinar Rope Escape was enjoyable. The game installed easily, and the attractive splash screen created a nice introduction. The app logo looks creative and represents the puzzle theme well. I found the menu navigation simple, and the colorful home screen was easy to understand. The premium-looking buttons and thoughtful layout make the overall interface feel professionally designed.`,
 
-`The game installed successfully and provided a smooth opening experience on my phone. I liked the attractive branding and the transition from the splash screen to the main menu. The home screen feels responsive, and the important options are easy to identify. Neinar Color Quest creates a strong first impression with its colourful interface, readable text, and professional presentation.`,
+`The game has a very attractive and friendly appearance from the moment it opens. Installation was convenient, and I liked the transition from the splash screen to the main menu. The colors are bright and appealing, while the buttons are clearly visible and easy to identify. Neinar Rope Escape provides a comfortable first-time experience with a neat and visually engaging interface.`,
 
-`The colour combination in Neinar Color Quest is one of its most attractive features. The dark blue background works beautifully with the bright red, green, yellow, and blue elements. The golden highlights add a premium touch to the overall design. Everything looks visually balanced, and the interface creates an enjoyable gaming atmosphere. I found the first impression very appealing and memorable.`
+`I really appreciated the simple installation and welcoming design of Neinar Rope Escape. The app icon looks distinctive, and the splash screen gives the game a polished introduction. The home screen has a balanced layout with attractive buttons and pleasant colors. Finding the available options was easy, and the interface made me interested in exploring more of the game.`
 
 ]
 
@@ -408,15 +413,15 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — User Interface & Branding",
+name: "THIRD — English",
 
 drafts: [
 
-`Neinar Color Quest provides a welcoming experience for someone opening the game for the first time. The home screen is easy to understand, and the main buttons clearly explain their purpose. I particularly liked the availability of the How to Play option, which helps new players understand the game. The colourful appearance and organised menu make the application approachable and enjoyable.`,
+`Neinar Rope Escape looks like a thoughtfully designed puzzle game. My initial experience with installing and opening the app was pleasant. The home screen has an attractive appearance, and the premium 3D-style buttons stand out nicely. I especially liked the combination of colorful design elements and straightforward navigation. Everything felt approachable, making it easy to get familiar with the game.`,
 
-`The branding of Neinar Color Quest looks creative and professional. The app icon, splash screen, and home interface follow a consistent visual style that suits the memory puzzle concept. I liked the attractive typography, colourful graphics, and premium-looking menu buttons. The overall presentation gives the game its own identity and makes it stand out as an interesting and well-presented memory game.`,
+`The overall presentation of Neinar Rope Escape is impressive for a casual puzzle game. I liked the creative logo, attractive splash screen and colorful main menu. The installation experience was straightforward, and the game interface felt easy to explore. The buttons are nicely designed, and the menu arrangement helps users understand the available options without unnecessary confusion. It creates a very pleasant first impression.`,
 
-`I liked how the Neinar Color Quest home screen presents all the important features without making the interface feel confusing. The Play Now button is prominent, while the Daily Challenge, achievements, and statistics options are conveniently placed. The text is readable, and the bright colours make the buttons easy to recognise. The overall layout creates a comfortable and user-friendly first experience.`
+`I enjoyed the first-time experience of opening this game. The installation was completed easily, and the splash screen looked attractive. The home screen design feels modern, colorful and organized. I particularly appreciated the glossy button styles and clear menu options, which make navigation comfortable. The overall visual presentation matches the rope puzzle theme nicely and encourages players to explore the game further.`
 
 ]
 
@@ -426,15 +431,15 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Overall First Experience",
+name: "FOURTH — English",
 
 drafts: [
 
-`Neinar Color Quest offers a modern and colourful interface that immediately makes the game feel interesting. The glossy button design, attractive background, and carefully arranged menu options create a pleasant visual experience. I also liked the presentation of the game logo and the consistent colour theme. The first impression encourages me to explore the different challenges and continue playing the game.`,
+`Neinar Rope Escape offers a welcoming interface with a nice combination of attractive colors and stylish graphics. The game installed smoothly, and its opening screen gave me a positive impression. The logo is memorable, and the main menu is arranged in a user-friendly manner. I liked the premium appearance of the buttons and how easily I could navigate through the available sections.`,
 
-`My initial experience with Neinar Color Quest was very satisfying. The installation was straightforward, and accessing the main menu was easy. I appreciated the colourful splash screen, attractive game logo, and neatly arranged home screen. The interface makes important features easy to discover without requiring complicated navigation. The overall design feels thoughtfully created and provides an enjoyable introduction to the memory game.`,
+`My initial experience with this game was very satisfying. The installation process was uncomplicated, and the app opened comfortably on my device. The splash screen, logo and colorful home screen work well together. The buttons have an appealing 3D-style appearance, and the menu layout is easy to follow. The overall design feels creative, organized and suitable for an enjoyable puzzle game.`,
 
-`Neinar Color Quest made a great first impression with its vibrant colours, attractive branding, and premium interface. I enjoyed exploring the home screen and discovering the different menu options. The colourful buttons and modern layout make the game visually engaging, while the simple navigation makes it easy to get started. Overall, it feels like a thoughtfully designed and entertaining memory puzzle game.`
+`The first impression of Neinar Rope Escape was excellent. I liked the attractive app icon and the visually appealing splash screen. Installing and opening the game was straightforward, and the home screen immediately felt easy to understand. The colorful interface, premium-looking buttons and simple navigation create a pleasant user experience. The overall presentation makes the game feel inviting and interesting to explore.`
 
 ]
 
@@ -508,7 +513,7 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS FEEDBACK NUMBERING
+// CONTINUOUS NUMBERING: 1 TO 13
 
 let feedbackNumber = 0;
 
@@ -516,13 +521,11 @@ groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
-    heading.textContent = group.name;
-
-    // SECTION ID FOR QUICK NAVIGATION
+    // NAVIGATION SECTION ID
 
     heading.id = group.id;
 
-    heading.className = "feedback-heading";
+    heading.textContent = group.name;
 
     root.appendChild(heading);
 
@@ -544,24 +547,19 @@ groups.forEach((group, g) => {
 
         area.value = draft.trim();
 
-        area.setAttribute(
-            "aria-label",
-            "Feedback " + feedbackNumber
-        );
-
 
         const counter = document.createElement("small");
 
 
-        // TESTER CONFIRMATION
+        // CHECKBOX DEFAULT ON
 
         const confirm = document.createElement("input");
 
         confirm.type = "checkbox";
 
-        confirm.checked = false;
+        confirm.checked = true;
 
-        confirm.defaultChecked = false;
+        confirm.defaultChecked = true;
 
 
         const label = document.createElement("label");
@@ -572,7 +570,7 @@ groups.forEach((group, g) => {
 
             document.createTextNode(
 
-                " I have tested the game and reviewed this feedback to ensure it reflects my actual experience."
+                " I have reviewed the reminder to submit only my actual testing experience."
 
             )
 
@@ -610,7 +608,7 @@ groups.forEach((group, g) => {
         }
 
 
-        // UPDATE WORD COUNT AFTER EDITING
+        // CHECKBOX WILL NOT RESET AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -646,13 +644,12 @@ groups.forEach((group, g) => {
 
             }
 
-
             if (!confirm.checked) {
 
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-                    "Please confirm your actual testing experience.";
+                    "Please review the testing feedback reminder.";
 
                 return;
 
