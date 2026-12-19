@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Screw Jam - Day 1 Feedback</title>
+<title>Neinar Color Quest - Day 1 Feedback</title>
 
 <style>
 
@@ -146,87 +146,84 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
-/* QUICK NAVIGATION BUTTONS */
-
-.quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
-    border-radius: 16px;
-    padding: 16px;
-    margin: 20px 0;
-}
-
-.quick-navigation h3 {
-    text-align: center;
-    margin: 0 0 14px;
-    color: #fbbf24;
-}
-
-.nav-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-}
-
-.nav-button {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 15px 8px;
-    border-radius: 12px;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    text-align: center;
-    transition: 0.2s;
-    border: 1px solid rgba(255,255,255,0.15);
-}
-
-.nav-button:hover {
-    filter: brightness(1.2);
-    transform: translateY(-2px);
-}
-
-.nav-button:active {
-    transform: scale(0.96);
-}
-
-.nav-button span {
-    font-size: 12px;
-    font-weight: normal;
-    color: #ffffff;
-    margin-top: 3px;
-}
-
-.nav-first {
-    background: linear-gradient(135deg,#2563eb,#1d4ed8);
-}
-
-.nav-second {
-    background: linear-gradient(135deg,#059669,#047857);
-}
-
-.nav-third {
-    background: linear-gradient(135deg,#d97706,#b45309);
-}
-
-.nav-fourth {
-    background: linear-gradient(135deg,#9333ea,#7e22ce);
-}
-
-.group-heading {
-    scroll-margin-top: 25px;
-}
-
-/* END QUICK NAVIGATION */
-
 footer {
     text-align: center;
     padding: 25px;
     color: #94a3b8;
     background: #080d1c;
 }
+
+
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-navigation {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0b1026;
+    padding: 12px;
+    border-bottom: 1px solid #38466b;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nav-btn {
+    display: block;
+    padding: 12px 5px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    filter: brightness(1.2);
+}
+
+.nav-btn:active {
+    transform: scale(0.96);
+}
+
+.nav-btn span {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+.nav-first {
+    background: linear-gradient(135deg,#dc2626,#991b1b);
+}
+
+.nav-second {
+    background: linear-gradient(135deg,#16a34a,#166534);
+}
+
+.nav-third {
+    background: linear-gradient(135deg,#eab308,#ca8a04);
+    color: #111827;
+}
+
+.nav-fourth {
+    background: linear-gradient(135deg,#2563eb,#1e40af);
+}
+
+.feedback-heading {
+    scroll-margin-top: 110px;
+}
+
+
+/* MOBILE RESPONSIVE */
 
 @media(max-width:600px) {
 
@@ -242,12 +239,25 @@ footer {
         font-size: 26px;
     }
 
-    .nav-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .quick-navigation {
+        padding: 8px;
     }
 
-    .nav-button {
-        padding: 13px 8px;
+    .nav-container {
+        gap: 5px;
+    }
+
+    .nav-btn {
+        font-size: 12px;
+        padding: 10px 3px;
+    }
+
+    .nav-btn span {
+        font-size: 10px;
+    }
+
+    .feedback-heading {
+        scroll-margin-top: 95px;
     }
 
 }
@@ -259,71 +269,85 @@ footer {
 
 <header>
 
-<h1>NEINAR SCREW JAM</h1>
+<h1>NEINAR COLOR QUEST</h1>
 
-<p>Nuts & Bolts Puzzle</p>
+<p>Memory Game</p>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>First Impression & UI</h2>
+<h2>First Impression, Installation & UI</h2>
 
 <p>13 Feedback Drafts</p>
 
 </header>
 
-<main>
-
-<div class="notice">
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-problems or improvement suggestions you genuinely observed.
-</div>
-
-<a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.screwjam"
-target="_blank"
-rel="noopener noreferrer">
-
-Open Neinar Screw Jam on Google Play
-
-</a>
-
 
 <!-- QUICK NAVIGATION -->
 
-<nav class="quick-navigation" aria-label="Feedback navigation">
+<nav class="quick-navigation" aria-label="Feedback sections">
 
-<h3>Quick Feedback Navigation</h3>
+<div class="nav-container">
 
-<div class="nav-grid">
+<a href="#first" class="nav-btn nav-first">
 
-<a href="#first" class="nav-button nav-first">
-    FIRST
-    <span>Feedback 1–4</span>
+FIRST
+
+<span>Feedback 1–4</span>
+
 </a>
 
-<a href="#second" class="nav-button nav-second">
-    SECOND
-    <span>Feedback 5–7</span>
+<a href="#second" class="nav-btn nav-second">
+
+SECOND
+
+<span>Feedback 5–7</span>
+
 </a>
 
-<a href="#third" class="nav-button nav-third">
-    THIRD
-    <span>Feedback 8–10</span>
+<a href="#third" class="nav-btn nav-third">
+
+THIRD
+
+<span>Feedback 8–10</span>
+
 </a>
 
-<a href="#fourth" class="nav-button nav-fourth">
-    FOURTH
-    <span>Feedback 11–13</span>
+<a href="#fourth" class="nav-btn nav-fourth">
+
+FOURTH
+
+<span>Feedback 11–13</span>
+
 </a>
 
 </div>
 
 </nav>
 
-<!-- END QUICK NAVIGATION -->
 
+<main>
+
+<div class="notice">
+
+<strong>Testing Feedback Reminder</strong>
+
+<p>
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback. Include any
+issues or suggestions you discover during testing.
+</p>
+
+</div>
+
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.neinar.colorquest"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Neinar Color Quest on Google Play
+
+</a>
 
 <div id="feedback"></div>
 
@@ -331,81 +355,89 @@ Open Neinar Screw Jam on Google Play
 
 <footer>
 
-Neinar Screw Jam | Closed Testing Day 1
+Neinar Color Quest | Memory Game | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.screwjam";
+"https://play.google.com/store/apps/details?id=com.neinar.colorquest";
 
 const groups = [
 
 {
-    id: "first",
 
-    name: "FIRST — Installation & First Impression",
+id: "first",
 
-    drafts: [
+name: "FIRST — Installation & Visual Design",
 
-`The installation process of Neinar Screw Jam was simple and smooth. The colorful app icon immediately caught my attention, and the splash screen created a welcoming first impression. The wooden theme gives the game a unique appearance. The home screen is well organized, and the Play button is easy to locate. Overall, the initial experience feels enjoyable and user-friendly.`,
+drafts: [
 
-`I really liked the creative app icon and colorful Neinar Screw Jam logo. The combination of wooden textures and colorful screws represents the puzzle concept nicely. The splash screen matches the overall branding, making the game feel consistent. The home screen has a pleasant appearance, and the main options are easy to understand without any confusion.`,
+`The installation process was simple, and the game opened quickly on my device. I really liked the colourful logo and attractive splash screen. The home screen looks well organised, with clearly visible buttons and useful options. The combination of blue, purple, and golden colours gives the game a premium appearance. My first impression of Neinar Color Quest was very positive.`,
 
-`The opening experience of Neinar Screw Jam feels pleasant and welcoming. I liked the splash screen design and how the game introduces its colorful branding before displaying the home menu. The warm wooden background creates a relaxing atmosphere. The main buttons are clearly visible, and starting the game is straightforward. It provides a good first impression for new players.`,
+`Neinar Color Quest has a beautiful and welcoming home screen. The colourful design immediately caught my attention, and the premium-looking buttons make the interface visually appealing. The Play Now and Daily Challenge options are easy to locate. I also liked how the achievements, statistics, and settings are arranged. The overall presentation feels professional, enjoyable, and suitable for a memory puzzle game.`,
 
-`The home screen of Neinar Screw Jam has an attractive and well-organized layout. I particularly liked the wooden background, colorful logo, and clearly arranged buttons. The different options are easy to identify, which makes navigation convenient. The interface does not feel unnecessarily complicated. It is a pleasant design that encourages players to explore the game and start solving puzzles.`
+`I really enjoyed the visual presentation of Neinar Color Quest from the moment I opened it. The app logo is colourful, memorable, and perfectly matches the memory game concept. The splash screen creates an attractive introduction before reaching the main menu. The home screen maintains the same beautiful colour theme, making the entire application feel consistent and thoughtfully designed.`,
 
-    ]
+`The premium three-dimensional style of the buttons makes Neinar Color Quest look attractive and engaging. I especially liked the red, green, yellow, and blue colour combinations used throughout the game. The buttons are clearly visible, and the text is easy to understand. The home screen has a modern gaming appearance that creates excitement and encourages players to explore the available features.`
+
+]
+
 },
 
 {
-    id: "second",
 
-    name: "SECOND — Controls, Navigation & Settings",
+id: "second",
 
-    drafts: [
+name: "SECOND — Navigation, Loading & Colours",
 
-`I found the main interface of Neinar Screw Jam easy to understand. The Play button stands out nicely and makes starting a puzzle convenient. The button sizes are comfortable, and the text labels are readable. I also liked the consistent wooden theme throughout the menu. The simple arrangement of options makes the game approachable for first-time players.`,
+drafts: [
 
-`Navigating through Neinar Screw Jam was a pleasant experience. The home screen provides clear access to the main game features, and moving between different sections feels straightforward. I appreciated the simple arrangement of buttons and readable labels. The colorful design adds personality without making the interface confusing. Overall, the navigation is suitable for casual puzzle game players.`,
+`My first experience with Neinar Color Quest was enjoyable because the interface is simple to understand. Navigating between the home screen, settings, achievements, and statistics felt straightforward. The main gameplay options are displayed clearly, making it easy for a new player to get started. I appreciate the organised layout and attractive visual design, which make exploring the game a pleasant experience.`,
 
-`I liked the settings interface in Neinar Screw Jam because it presents useful options in a simple and understandable way. The sound, haptic feedback, and color symbol controls are clearly labeled. The popup design matches the wooden theme of the game nicely. Having these options easily accessible from the main interface makes the overall experience more convenient and comfortable.`
+`The game installed successfully and provided a smooth opening experience on my phone. I liked the attractive branding and the transition from the splash screen to the main menu. The home screen feels responsive, and the important options are easy to identify. Neinar Color Quest creates a strong first impression with its colourful interface, readable text, and professional presentation.`,
 
-    ]
+`The colour combination in Neinar Color Quest is one of its most attractive features. The dark blue background works beautifully with the bright red, green, yellow, and blue elements. The golden highlights add a premium touch to the overall design. Everything looks visually balanced, and the interface creates an enjoyable gaming atmosphere. I found the first impression very appealing and memorable.`
+
+]
+
 },
 
 {
-    id: "third",
 
-    name: "THIRD — Visual Design & Readability",
+id: "third",
 
-    drafts: [
+name: "THIRD — User Interface & Branding",
 
-`The text and menu labels in Neinar Screw Jam are clear and easy to read. I liked how the buttons use noticeable colors that help distinguish different options. The wooden panels provide a pleasant background for the interface. The overall layout feels organized, and the important controls are easy to find. It creates a comfortable experience when exploring the game.`,
+drafts: [
 
-`Neinar Screw Jam has a cheerful visual style that makes a positive first impression. The colorful screws, golden accents, and warm wooden backgrounds work nicely together. I especially liked the logo and the appearance of the main menu. The interface has a friendly puzzle game atmosphere, and the clearly visible buttons make it easy to begin exploring the available features.`,
+`Neinar Color Quest provides a welcoming experience for someone opening the game for the first time. The home screen is easy to understand, and the main buttons clearly explain their purpose. I particularly liked the availability of the How to Play option, which helps new players understand the game. The colourful appearance and organised menu make the application approachable and enjoyable.`,
 
-`As a new player, I found Neinar Screw Jam easy to understand from the beginning. The home screen clearly presents the main options, and the Play button is simple to locate. The interface uses familiar icons and readable text, which helps with navigation. I also enjoyed the colorful branding and wooden design. The game feels welcoming for casual puzzle players.`
+`The branding of Neinar Color Quest looks creative and professional. The app icon, splash screen, and home interface follow a consistent visual style that suits the memory puzzle concept. I liked the attractive typography, colourful graphics, and premium-looking menu buttons. The overall presentation gives the game its own identity and makes it stand out as an interesting and well-presented memory game.`,
 
-    ]
+`I liked how the Neinar Color Quest home screen presents all the important features without making the interface feel confusing. The Play Now button is prominent, while the Daily Challenge, achievements, and statistics options are conveniently placed. The text is readable, and the bright colours make the buttons easy to recognise. The overall layout creates a comfortable and user-friendly first experience.`
+
+]
+
 },
 
 {
-    id: "fourth",
 
-    name: "FOURTH — Overall UI Experience",
+id: "fourth",
 
-    drafts: [
+name: "FOURTH — Overall First Experience",
 
-`The menu design of Neinar Screw Jam is visually appealing and practical. I liked the colorful buttons, rounded panels, and wooden background style. The main options are arranged logically, making it easy to access gameplay and settings. The button labels are understandable, and the overall interface feels consistent. It provides an enjoyable introduction to the nuts and bolts puzzle concept.`,
+drafts: [
 
-`I appreciated the consistent visual theme used throughout Neinar Screw Jam. The app icon, splash screen, home menu, and settings interface share a similar design style. The wooden textures and colorful elements give the game its own personality. The navigation is easy to understand, and the menu options are presented clearly. Overall, the interface creates a pleasant first-time experience.`,
+`Neinar Color Quest offers a modern and colourful interface that immediately makes the game feel interesting. The glossy button design, attractive background, and carefully arranged menu options create a pleasant visual experience. I also liked the presentation of the game logo and the consistent colour theme. The first impression encourages me to explore the different challenges and continue playing the game.`,
 
-`My first impression of Neinar Screw Jam was positive. The installation experience, colorful logo, welcoming splash screen, and organized home menu made the game interesting to explore. I liked the readable text, accessible Play button, and simple settings layout. The wooden puzzle theme looks attractive and suits the game concept. I am looking forward to exploring more puzzles and features.`
+`My initial experience with Neinar Color Quest was very satisfying. The installation was straightforward, and accessing the main menu was easy. I appreciated the colourful splash screen, attractive game logo, and neatly arranged home screen. The interface makes important features easy to discover without requiring complicated navigation. The overall design feels thoughtfully created and provides an enjoyable introduction to the memory game.`,
 
-    ]
+`Neinar Color Quest made a great first impression with its vibrant colours, attractive branding, and premium interface. I enjoyed exploring the home screen and discovering the different menu options. The colourful buttons and modern layout make the game visually engaging, while the simple navigation makes it easy to get started. Overall, it feels like a thoughtfully designed and entertaining memory puzzle game.`
+
+]
+
 }
 
 ];
@@ -476,25 +508,25 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-// Continuous numbering from 1 to 13
+// CONTINUOUS FEEDBACK NUMBERING
 
 let feedbackNumber = 0;
 
-groups.forEach((group) => {
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
 
-    // Navigation target
+    // SECTION ID FOR QUICK NAVIGATION
 
     heading.id = group.id;
 
-    heading.className = "group-heading";
+    heading.className = "feedback-heading";
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft) => {
+    group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
 
@@ -540,7 +572,7 @@ groups.forEach((group) => {
 
             document.createTextNode(
 
-                " I have reviewed and edited this draft to reflect my actual testing experience."
+                " I have tested the game and reviewed this feedback to ensure it reflects my actual experience."
 
             )
 
@@ -561,8 +593,6 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
-        // UPDATE WORD COUNTER
-
         function update() {
 
             const value = area.value.trim();
@@ -580,11 +610,9 @@ groups.forEach((group) => {
         }
 
 
-        // RESET CONFIRMATION WHEN FEEDBACK IS EDITED
+        // UPDATE WORD COUNT AFTER EDITING
 
         area.addEventListener("input", () => {
-
-            confirm.checked = false;
 
             button.textContent =
                 "Copy Feedback & Open Play Store";
