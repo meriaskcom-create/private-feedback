@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Expense Tracker - Day 1 Feedback</title>
+<title>Neinar Car Jam - Day 1 Feedback</title>
 
 <style>
 
@@ -46,61 +46,6 @@ h2 {
     color: #22d3ee;
     margin-top: 35px;
 }
-
-/* QUICK NAVIGATION BUTTONS */
-
-.quick-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: #0b1026;
-    border-bottom: 1px solid #38466b;
-    padding: 12px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
-}
-
-.nav-container {
-    max-width: 950px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-}
-
-.nav-btn {
-    display: block;
-    background: linear-gradient(135deg,#6366f1,#4338ca);
-    color: #ffffff;
-    text-decoration: none;
-    text-align: center;
-    padding: 12px 5px;
-    border-radius: 10px;
-    border: 1px solid #818cf8;
-    font-size: 15px;
-    font-weight: bold;
-    transition: 0.2s;
-}
-
-.nav-btn:hover {
-    background: #7c3aed;
-}
-
-.nav-btn:active {
-    transform: scale(0.96);
-}
-
-.nav-btn span {
-    display: block;
-    font-size: 12px;
-    font-weight: normal;
-    color: #e0e7ff;
-}
-
-.feedback-heading {
-    scroll-margin-top: 115px;
-}
-
-/* ORIGINAL CARD DESIGN */
 
 .card {
     background: #1b2545;
@@ -201,6 +146,80 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+/* QUICK NAVIGATION BAR */
+
+.quick-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #101831;
+    border-bottom: 1px solid #38466b;
+    padding: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.quick-nav-inner {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    padding: 12px 6px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s;
+    line-height: 1.4;
+}
+
+.nav-button small {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+.nav-first {
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+}
+
+.nav-second {
+    background: linear-gradient(135deg,#059669,#047857);
+}
+
+.nav-third {
+    background: linear-gradient(135deg,#9333ea,#7e22ce);
+}
+
+.nav-fourth {
+    background: linear-gradient(135deg,#ea580c,#c2410c);
+}
+
+.nav-button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+.nav-button:active {
+    transform: scale(0.96);
+}
+
+.group-heading {
+    scroll-margin-top: 110px;
+}
+
+/* END QUICK NAVIGATION BAR */
+
 footer {
     text-align: center;
     padding: 25px;
@@ -226,20 +245,20 @@ footer {
         padding: 8px;
     }
 
-    .nav-container {
-        gap: 6px;
+    .quick-nav-inner {
+        gap: 5px;
     }
 
-    .nav-btn {
-        padding: 10px 3px;
+    .nav-button {
         font-size: 12px;
+        padding: 10px 3px;
     }
 
-    .nav-btn span {
-        font-size: 10px;
+    .nav-button small {
+        font-size: 9px;
     }
 
-    .feedback-heading {
+    .group-heading {
         scroll-margin-top: 95px;
     }
 
@@ -252,13 +271,13 @@ footer {
 
 <header>
 
-<h1>EXPENSE TRACKER</h1>
+<h1>NEINAR CAR JAM</h1>
 
-<p>Closed Testing — Day 1</p>
+<p>Bus Escape | Closed Testing — Day 1</p>
 
-<h2>First Impression, Installation & UI</h2>
+<h2>First Impression &amp; Home Screen</h2>
 
-<p>13 Feedback Topics | 50–75 Words</p>
+<p>13 Feedback Drafts</p>
 
 </header>
 
@@ -267,49 +286,50 @@ footer {
 
 <nav class="quick-nav" aria-label="Feedback sections">
 
-    <div class="nav-container">
+    <div class="quick-nav-inner">
 
-        <a class="nav-btn" href="#first">
+        <a href="#first" class="nav-button nav-first">
             FIRST
-            <span>Feedback 1–4</span>
+            <small>Feedback 1–4</small>
         </a>
 
-        <a class="nav-btn" href="#second">
+        <a href="#second" class="nav-button nav-second">
             SECOND
-            <span>Feedback 5–7</span>
+            <small>Feedback 5–7</small>
         </a>
 
-        <a class="nav-btn" href="#third">
+        <a href="#third" class="nav-button nav-third">
             THIRD
-            <span>Feedback 8–10</span>
+            <small>Feedback 8–10</small>
         </a>
 
-        <a class="nav-btn" href="#fourth">
+        <a href="#fourth" class="nav-button nav-fourth">
             FOURTH
-            <span>Feedback 11–13</span>
+            <small>Feedback 11–13</small>
         </a>
 
     </div>
 
 </nav>
 
+<!-- END QUICK NAVIGATION BUTTONS -->
+
 
 <main>
 
 <div class="notice">
-Test Expense Tracker before writing your feedback.
-Use the suggested topics to describe your actual
-experience in 50–75 words. Mention what worked well
-and include any problems or improvements you noticed.
-Do not include private financial information.
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback. Report any
+issues or improvements you discover during testing.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+href="https://play.google.com/store/apps/details?id=com.neinar.carjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Expense Tracker on Google Play
+Open Neinar Car Jam on Google Play
 
 </a>
 
@@ -319,16 +339,14 @@ Open Expense Tracker on Google Play
 
 <footer>
 
-Expense Tracker | Closed Testing Day 1
-<br>
-Developed by MeriAsk
+Neinar Car Jam – Bus Escape | Closed Testing Day 1
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+"https://play.google.com/store/apps/details?id=com.neinar.carjam";
 
 const groups = [
 
@@ -336,17 +354,17 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Installation & First Impression",
+name: "FIRST — English",
 
 drafts: [
 
-`Describe your installation experience, how the application opened, your first impression of the Expense Tracker logo, the blue colour theme, dashboard presentation and bottom navigation. Mention the aspects you genuinely liked and any difficulties you experienced.`,
+`The installation process of Neinar Car Jam was simple and convenient. I really liked the colorful app icon featuring different vehicles and the attractive game logo. The home screen has a clean layout, and the Play button is easy to locate. The Daily Challenge, Daily Reward, Garage, and Achievements options are clearly organized. Overall, the game creates a pleasant first impression.`,
 
-`Describe your first experience exploring Expense Tracker. Consider the splash screen, branding, dashboard organisation, button labels and navigation between Home, History, Budget and Reports. Explain which design choices helped you understand the application.`,
+`Neinar Car Jam has an attractive visual identity that immediately catches attention. The combination of colorful cars, buses, and the creative logo suits the traffic puzzle theme very well. The home screen is easy to understand, with clearly labeled buttons and convenient navigation. I particularly liked the straightforward presentation of the main features, which makes getting started with the game enjoyable.`,
 
-`Review the application icon, blue and white colour combination, financial indicators, readable text and button placement. Describe whether these visual elements made the application comfortable to use during your initial testing.`,
+`My first impression of Neinar Car Jam was very positive. The app icon looks colorful and represents the gameplay concept nicely. The splash screen and home screen maintain a consistent visual theme. I found the Play Level button easy to identify, while the other menu options were neatly arranged. The overall interface feels simple, welcoming, and suitable for puzzle game lovers.`,
 
-`Describe the installation and opening process. Review how the total balance, income and expenses are displayed on the dashboard. Explain whether the navigation menu and screen layout helped you understand the application as a new user.`
+`The game provides a welcoming introduction with its attractive branding and simple home screen. I liked the dark background combined with the colorful Car Jam logo. The menu buttons are clearly visible, making it convenient to explore different sections. Having Daily Challenges, Rewards, Garage, and Achievements accessible directly from the home screen is a useful design choice that improves the initial experience.`
 
 ]
 
@@ -356,15 +374,15 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Dashboard & Visual Design",
+name: "SECOND — English",
 
 drafts: [
 
-`Review the startup branding, large balance display, separation of income and expenses, rounded cards and action buttons. Explain what you liked about the dashboard and whether its design feels practical for everyday personal finance tracking.`,
+`Neinar Car Jam makes a good first impression with its creative app icon and appealing logo design. The home screen feels organized without unnecessary distractions. The Play button stands out clearly, allowing players to understand where to begin. I also appreciate the short gameplay instructions displayed on the main screen, as they help new players understand the basic objective before starting.`,
 
-`Describe your experience exploring the home dashboard. Consider the arrangement of financial information, blue colour scheme, Add Income and Add Expense buttons, and bottom navigation. Explain which features were easy to locate and use.`,
+`I liked the overall presentation of Neinar Car Jam, especially the colorful vehicle illustrations used in its branding. The home screen has a straightforward design that makes navigation comfortable. The coin balance and settings icon are conveniently positioned at the top. The main menu offers several interesting options, creating curiosity about the gameplay, daily challenges, rewards, and vehicle customization features.`,
 
-`Review the organisation of the home screen, financial information, logo, typography, colour combinations and navigation icons. Describe whether the interface feels clear or crowded and identify the design elements you found most useful.`
+`The first experience with Neinar Car Jam feels engaging and user-friendly. Its colorful logo effectively communicates the traffic puzzle concept, while the dark home screen provides a comfortable visual background. The menu labels are readable, and the buttons are arranged logically. I especially appreciate how the game introduces its basic objective through simple instructions, making the starting experience approachable for beginners.`
 
 ]
 
@@ -374,15 +392,15 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — Navigation & User Experience",
+name: "THIRD — English",
 
 drafts: [
 
-`Describe the app branding, dashboard design and income and expense colour indicators. Review whether the screen layout is comfortable to read and whether the main navigation options are easy to recognise during your testing.`,
+`Neinar Car Jam has a charming app icon that matches the game's theme perfectly. The combination of cars, buses, and bright colors gives the branding a playful appearance. The home screen is easy to explore, and important options are available without complicated navigation. The prominent Play Level button and accessible settings contribute to a convenient and enjoyable first impression of the game.`,
 
-`Review the visual consistency of Expense Tracker, including its home dashboard, total balance display, blue buttons, rounded cards and readable fonts. Describe how these elements affected your first-use experience.`,
+`The visual presentation of Neinar Car Jam is appealing, with a distinctive logo and a well-organized main menu. I liked how the home screen displays the available features in a simple vertical arrangement. The text is easy to read, and the Play button is clearly highlighted. The overall design makes the game approachable and encourages players to explore its different puzzle features.`,
 
-`Describe your installation and opening experience, the monthly budget section, recent activity information and navigation labels. Explain whether the arrangement of these features makes managing personal financial records convenient.`
+`My initial experience with Neinar Car Jam was enjoyable because of its simple and attractive interface. The game logo looks energetic, and the vehicle-based artwork gives it a recognizable identity. The home screen provides convenient access to gameplay, rewards, challenges, and achievements. I also liked the placement of the settings button, which makes personalization options easy to find from the beginning.`
 
 ]
 
@@ -392,15 +410,15 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Overall First Experience",
+name: "FOURTH — English",
 
 drafts: [
 
-`Review the application icon, financial dashboard, button labels and amount displays. Describe whether the interface is accessible to beginners who want to record daily income and expenses. Include specific observations from your testing.`,
+`Neinar Car Jam presents its traffic puzzle theme through colorful branding and an accessible home screen. The app icon is visually interesting, and the logo creates a memorable identity. I appreciate the clean arrangement of the menu buttons and the clear gameplay instructions. The overall first impression is encouraging, particularly for players who enjoy casual puzzles with straightforward controls and simple navigation.`,
 
-`Describe the consistency of the design across the main application sections. Review dashboard cards, financial indicators, action buttons and navigation. Explain what you found appealing or what could make the interface easier to use.`,
+`The home screen of Neinar Car Jam offers a comfortable and well-structured introduction to the game. Its attractive logo, readable text, and clearly separated buttons make the interface easy to understand. I liked that the current level is displayed directly on the Play button. The additional options for daily rewards, challenges, garage, and achievements make the main menu feel engaging and purposeful.`,
 
-`Summarise your overall first-use experience with Expense Tracker. Consider the application logo, blue theme, financial dashboard, bottom navigation, readable fonts and button placement. Describe the features you genuinely appreciated and any improvements you recommend.`
+`Neinar Car Jam creates an inviting first impression with its colorful app icon, creative vehicle-themed logo, and neatly arranged home screen. The dark background complements the bright branding, while the menu buttons remain easy to recognize. I particularly liked the simple instructions explaining the passenger matching objective. The overall presentation feels accessible, entertaining, and suitable for players looking for a casual traffic puzzle experience.`
 
 ]
 
@@ -412,6 +430,8 @@ drafts: [
 // COPY FUNCTION
 
 async function copyFeedback(value) {
+
+    // Modern clipboard method
 
     if (navigator.clipboard && window.isSecureContext) {
 
@@ -428,6 +448,8 @@ async function copyFeedback(value) {
         }
 
     }
+
+    // Fallback clipboard method
 
     const temp = document.createElement("textarea");
 
@@ -470,55 +492,56 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
-let feedbackNumber = 0;
+let feedbackNumber = 1;
 
-groups.forEach((group) => {
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
 
-    // SECTION NAVIGATION ID
+    // QUICK NAVIGATION SECTION ID
 
     heading.id = group.id;
 
-    heading.className = "feedback-heading";
+    heading.className = "group-heading";
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft) => {
-
-        feedbackNumber++;
+    group.drafts.forEach((draft, i) => {
 
         const card = document.createElement("section");
 
         card.className = "card";
 
+
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
-        const guidance = document.createElement("p");
+        feedbackNumber++;
 
-        guidance.textContent = draft.trim();
 
         const area = document.createElement("textarea");
 
-        area.placeholder =
-            "Write your actual testing experience here...";
+        area.value = draft.trim();
 
-        area.setAttribute(
-            "aria-label",
-            "Feedback " + feedbackNumber
-        );
+        area.setAttribute("aria-label", title.textContent);
+
 
         const counter = document.createElement("small");
+
+
+        // TESTER CONFIRMATION CHECKBOX
 
         const confirm = document.createElement("input");
 
         confirm.type = "checkbox";
 
         confirm.checked = false;
+
+        confirm.defaultChecked = false;
+
 
         const label = document.createElement("label");
 
@@ -534,18 +557,20 @@ groups.forEach((group) => {
 
         );
 
+
         const button = document.createElement("button");
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
+
 
         const status = document.createElement("p");
 
         status.className = "status";
 
         status.setAttribute("aria-live", "polite");
+
 
         function update() {
 
@@ -555,15 +580,18 @@ groups.forEach((group) => {
                 ? value.split(/\s+/).length
                 : 0;
 
-            counter.textContent =
-                words + " words | Suggested: 50–75";
+            counter.textContent = words + " words";
 
-            button.disabled =
-                !value || !confirm.checked;
+            button.disabled = !value || !confirm.checked;
 
         }
 
+
+        // UPDATE WORD COUNTER AFTER EDITING
+
         area.addEventListener("input", () => {
+
+            confirm.checked = false;
 
             button.textContent =
                 "Copy Feedback & Open Play Store";
@@ -572,28 +600,43 @@ groups.forEach((group) => {
 
             status.textContent = "";
 
-            confirm.checked = false;
-
             update();
 
         });
 
+
         confirm.addEventListener("change", update);
+
+
+        // COPY AND OPEN GOOGLE PLAY
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
 
-            if (!value || !confirm.checked) {
+            if (!value) {
 
-                status.style.color = "#fbbf24";
+                status.style.color = "#f87171";
 
                 status.textContent =
-                    "Please write and confirm your actual feedback.";
+                    "Feedback is empty.";
 
                 return;
 
             }
+
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+                    "Please confirm your actual testing experience.";
+
+                return;
+
+            }
+
 
             button.disabled = true;
 
@@ -611,6 +654,7 @@ groups.forEach((group) => {
 
             }
 
+
             if (copied) {
 
                 button.textContent =
@@ -622,6 +666,9 @@ groups.forEach((group) => {
 
                 status.textContent =
                     "Feedback copied. Opening Google Play...";
+
+
+                // OPEN GOOGLE PLAY AUTOMATICALLY
 
                 window.location.assign(playUrl);
 
@@ -645,11 +692,10 @@ groups.forEach((group) => {
 
         });
 
+
         card.append(
 
             title,
-
-            guidance,
 
             area,
 
