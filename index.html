@@ -8,6 +8,738 @@
 <title>Neinar Bus Go - Day 1 Feedback</title>
 
 <style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Neinar Helix Rush - Day 3 Feedback</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #0b1026;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg,#312e81,#7c3aed);
+}
+
+header h1 {
+    margin: 0;
+    color: #fbbf24;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #22d3ee;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1b2545;
+    border: 1px solid #38466b;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #fbbf24;
+    margin-top: 0;
+}
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    background: #101831;
+    color: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+small {
+    color: #94a3b8;
+}
+
+.status {
+    color: #34d399;
+    font-weight: bold;
+}
+
+a {
+    color: #22d3ee;
+}
+
+.notice {
+    background: #182442;
+    border-left: 4px solid #fbbf24;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #22c55e;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.play-link {
+    display: block;
+    background: #059669;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080d1c;
+}
+
+
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    color: #fbbf24;
+    margin: 0 0 15px;
+    font-size: 20px;
+}
+
+.navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.navigation-button {
+    display: block;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+    padding: 16px 10px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.navigation-button span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #e0e7ff;
+    margin-top: 4px;
+}
+
+.navigation-button:hover {
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-2px);
+}
+
+.navigation-button:active {
+    transform: scale(0.97);
+}
+
+.feedback-heading {
+    scroll-margin-top: 20px;
+}
+
+
+@media(max-width:600px) {
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .navigation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-navigation {
+        padding: 15px;
+    }
+
+    .navigation-button {
+        padding: 14px 8px;
+        font-size: 16px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>NEINAR HELIX RUSH</h1>
+
+<p>Helix Arcade Game</p>
+
+<p>Closed Testing — Day 3</p>
+
+<h2>Gameplay &amp; Controls</h2>
+
+<p>13 Feedback Drafts</p>
+
+</header>
+
+<main>
+
+<div class="notice">
+
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback.
+
+</div>
+
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.neinar.helixrush"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Neinar Helix Rush on Google Play
+
+</a>
+
+
+<!-- QUICK NAVIGATION START -->
+
+<nav class="quick-navigation" aria-label="Feedback navigation">
+
+    <h3>QUICK NAVIGATION</h3>
+
+    <div class="navigation-grid">
+
+        <a href="#first" class="navigation-button">
+
+            FIRST ↓
+
+            <span>Feedback 1 - 4</span>
+
+        </a>
+
+        <a href="#second" class="navigation-button">
+
+            SECOND ↓
+
+            <span>Feedback 5 - 7</span>
+
+        </a>
+
+        <a href="#third" class="navigation-button">
+
+            THIRD ↓
+
+            <span>Feedback 8 - 10</span>
+
+        </a>
+
+        <a href="#fourth" class="navigation-button">
+
+            FOURTH ↓
+
+            <span>Feedback 11 - 13</span>
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- QUICK NAVIGATION END -->
+
+
+<div id="feedback"></div>
+
+</main>
+
+<footer>
+
+Neinar Helix Rush – Helix Arcade Game | Closed Testing Day 3
+
+</footer>
+
+<script>
+
+const playUrl =
+"https://play.google.com/store/apps/details?id=com.neinar.helixrush";
+
+const groups = [
+
+{
+
+id: "first",
+
+name: "FIRST — Swipe, Rotation & Collision",
+
+drafts: [
+
+`The swipe controls in Neinar Helix Rush feel smooth and comfortable during gameplay. Rotating the tower using simple finger movements makes the game easy to understand and enjoyable. The character bouncing mechanics are engaging, and passing through platform gaps feels satisfying. I also like how quickly the game responds to touch inputs, making the overall gameplay experience enjoyable.`,
+
+`The tower rotation mechanics are very enjoyable and provide good control over the gameplay. Moving the platforms left and right feels natural, and the colorful tower design makes it easier to identify safe areas and dangerous sections. The combination of rotation, bouncing, and timing creates an interesting challenge. I particularly enjoyed passing through multiple platform gaps continuously.`,
+
+`The character bouncing animation is attractive and makes the gameplay more entertaining. I like how the character automatically bounces while the player focuses on rotating the tower. The movement feels responsive, and landing on different platforms creates a satisfying experience. The combination of cute characters, colorful platforms, and simple controls makes Neinar Helix Rush enjoyable to play.`,
+
+`The platform collision mechanics make the game interesting and challenging. Landing on safe platforms and avoiding the red danger sections requires good timing and concentration. The visual difference between safe and dangerous areas is helpful during gameplay. I enjoyed rotating the tower carefully to find suitable gaps and progress through the levels while maintaining control of the character.`
+
+]
+
+},
+
+{
+
+id: "second",
+
+name: "SECOND — Smash, Touch & Restart",
+
+drafts: [
+
+`The Super Smash feature is one of the most entertaining parts of Neinar Helix Rush. Passing through consecutive platform gaps and activating powerful smash effects feels rewarding. The colorful particles and visual effects make successful combos more exciting. This mechanic adds variety to the gameplay and encourages players to improve their timing, accuracy, and tower rotation skills.`,
+
+`The touch response feels comfortable and makes controlling the tower straightforward. Simple swipe gestures allow players to concentrate on finding platform gaps and avoiding dangerous sections. I appreciate that the gameplay does not require complicated controls. The combination of responsive movement, automatic character bouncing, and attractive graphics creates an enjoyable experience suitable for both new and experienced players.`,
+
+`The game over and restart system makes it convenient to continue playing after an unsuccessful attempt. The retry option allows players to practice their timing and improve their performance. I like the simple interface and clearly visible buttons. Each new attempt provides another opportunity to achieve better scores, perform smash combos, and successfully complete the level.`
+
+]
+
+},
+
+{
+
+id: "third",
+
+name: "THIRD — HUD, Boosters & Progression",
+
+drafts: [
+
+`The gameplay interface is clean and provides useful information without taking too much attention away from the tower. The level number, score, coins, and progress bar are easy to understand. I like having the booster options available at the bottom of the screen. The compact interface makes it easier to focus on character movement and platform gaps.`,
+
+`The different gameplay boosters make Neinar Helix Rush more exciting and strategic. Features such as Fire Smash, Shield, Slow Motion, Magnet, and Super Drop provide interesting ways to approach challenging situations. I like that the booster options are clearly displayed during gameplay. Combining these abilities with tower rotation and accurate timing makes the experience more engaging and enjoyable.`,
+
+`The level progression system makes the gameplay feel rewarding and encourages continued playing. Completing a tower and receiving stars, coins, and score rewards provides a satisfying sense of achievement. The next level option makes it convenient to continue the adventure. I also enjoy improving my performance by using better timing, smoother rotation, and successful smash combinations.`
+
+]
+
+},
+
+{
+
+id: "fourth",
+
+name: "FOURTH — Timing, Direct Play & Overall Gameplay",
+
+drafts: [
+
+`Neinar Helix Rush offers an enjoyable combination of timing, accuracy, and quick decision making. Rotating the tower at the right moment to guide the bouncing character through platform gaps feels satisfying. Avoiding red sections adds an interesting challenge without making the controls complicated. The gameplay encourages players to improve their skills while enjoying colorful graphics and exciting effects.`,
+
+`The direct Play button makes starting the game simple and convenient. I appreciate being able to enter Adventure gameplay without navigating through multiple selection screens. The swipe controls are easy to understand, and the bouncing character makes the experience entertaining. The combination of accessible controls, compact gameplay information, and rewarding level completion creates an enjoyable overall experience.`,
+
+`Neinar Helix Rush provides an entertaining gameplay experience with simple controls, colorful towers, cute characters, and exciting smash effects. The automatic bouncing mechanic works well with swipe based tower rotation. I especially like the combination of platform challenges, boosters, score rewards, and level progression. The easy restart option encourages repeated attempts and makes improving gameplay skills enjoyable.`
+
+]
+
+}
+
+];
+
+
+// COPY FUNCTION
+
+async function copyFeedback(value) {
+
+    // Modern clipboard method
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        try {
+
+            await navigator.clipboard.writeText(value);
+
+            return true;
+
+        } catch (error) {
+
+            console.log("Trying fallback copy method.");
+
+        }
+
+    }
+
+    // Fallback clipboard method
+
+    const temp = document.createElement("textarea");
+
+    temp.value = value;
+
+    temp.style.position = "fixed";
+
+    temp.style.left = "-9999px";
+
+    temp.style.top = "0";
+
+    document.body.appendChild(temp);
+
+    temp.focus();
+
+    temp.select();
+
+    temp.setSelectionRange(0, temp.value.length);
+
+    let copied = false;
+
+    try {
+
+        copied = document.execCommand("copy");
+
+    } catch (error) {
+
+        copied = false;
+
+    }
+
+    temp.remove();
+
+    return copied;
+
+}
+
+
+// CREATE FEEDBACK CARDS
+
+const root = document.getElementById("feedback");
+
+// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+
+let feedbackNumber = 0;
+
+groups.forEach((group, g) => {
+
+    const heading = document.createElement("h2");
+
+    heading.textContent = group.name;
+
+    // NAVIGATION TARGET ID
+
+    heading.id = group.id;
+
+    heading.className = "feedback-heading";
+
+    root.appendChild(heading);
+
+    group.drafts.forEach((draft, i) => {
+
+        feedbackNumber++;
+
+        const card = document.createElement("section");
+
+        card.className = "card";
+
+
+        const title = document.createElement("h3");
+
+        title.textContent = "Feedback " + feedbackNumber;
+
+
+        const area = document.createElement("textarea");
+
+        area.value = draft.trim();
+
+
+        const counter = document.createElement("small");
+
+
+        // CHECKBOX REQUIRES ACTIVE CONFIRMATION
+
+        const confirm = document.createElement("input");
+
+        confirm.type = "checkbox";
+
+        confirm.checked = false;
+
+        confirm.defaultChecked = false;
+
+
+        const label = document.createElement("label");
+
+        label.append(
+
+            confirm,
+
+            document.createTextNode(
+
+                " I have reviewed the reminder to submit only my actual testing experience."
+
+            )
+
+        );
+
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.textContent = "Copy Feedback & Open Play Store";
+
+
+        const status = document.createElement("p");
+
+        status.className = "status";
+
+        status.setAttribute("aria-live", "polite");
+
+
+        function update() {
+
+            const value = area.value.trim();
+
+            const words = value
+
+                ? value.split(/\s+/).length
+
+                : 0;
+
+            counter.textContent = words + " words";
+
+            button.disabled = !value;
+
+        }
+
+
+        // CHECKBOX WILL NOT RESET AFTER EDITING
+
+        area.addEventListener("input", () => {
+
+            button.textContent =
+
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
+        });
+
+
+        confirm.addEventListener("change", update);
+
+
+        // COPY AND OPEN GOOGLE PLAY
+
+        button.addEventListener("click", async () => {
+
+            const value = area.value.trim();
+
+            if (!value) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+
+                    "Feedback is empty.";
+
+                return;
+
+            }
+
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+
+                    "Please review the testing feedback reminder.";
+
+                return;
+
+            }
+
+
+            button.disabled = true;
+
+            button.textContent = "Copying...";
+
+
+            let copied = false;
+
+            try {
+
+                copied = await copyFeedback(value);
+
+            } catch (error) {
+
+                copied = false;
+
+            }
+
+
+            if (copied) {
+
+                button.textContent =
+
+                    "Copied Successfully ✓";
+
+                button.style.background = "#16a34a";
+
+                status.style.color = "#34d399";
+
+                status.textContent =
+
+                    "Feedback copied. Opening Google Play...";
+
+
+                // OPEN GOOGLE PLAY AUTOMATICALLY
+
+                window.location.assign(playUrl);
+
+            } else {
+
+                button.disabled = false;
+
+                button.textContent =
+
+                    "Copy Feedback & Open Play Store";
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+
+                    "Automatic copy failed. Please copy the selected text manually.";
+
+                area.focus();
+
+                area.select();
+
+            }
+
+        });
+
+
+        card.append(
+
+            title,
+
+            area,
+
+            counter,
+
+            label,
+
+            button,
+
+            status
+
+        );
+
+        root.appendChild(card);
+
+        update();
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
 
 * {
     box-sizing: border-box;
