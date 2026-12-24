@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar HabitFlow - Day 3 Feedback</title>
+<title>Neinar Water Reminder - Day 5 Feedback</title>
 
 <style>
 
@@ -18,7 +19,7 @@ html {
 
 body {
     margin: 0;
-    background: #0b1026;
+    background: #071426;
     color: #f8fafc;
     font-family: Arial, sans-serif;
     line-height: 1.7;
@@ -27,12 +28,16 @@ body {
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
+    background: linear-gradient(135deg,#1e40af,#0ea5e9);
 }
 
 header h1 {
     margin: 0;
-    color: #fbbf24;
+    color: #ffffff;
+}
+
+header h2 {
+    color: #fef08a;
 }
 
 main {
@@ -42,20 +47,20 @@ main {
 }
 
 h2 {
-    color: #22d3ee;
+    color: #38bdf8;
     margin-top: 35px;
 }
 
 .card {
-    background: #1b2545;
-    border: 1px solid #38466b;
+    background: #142943;
+    border: 1px solid #31577d;
     padding: 22px;
     border-radius: 16px;
     margin-bottom: 20px;
 }
 
 h3 {
-    color: #fbbf24;
+    color: #7dd3fc;
     margin-top: 0;
 }
 
@@ -63,12 +68,17 @@ textarea {
     width: 100%;
     min-height: 220px;
     padding: 16px;
-    background: #101831;
+    background: #0b1d33;
     color: #f8fafc;
-    border: 1px solid #64748b;
+    border: 1px solid #476b91;
     border-radius: 10px;
     font: inherit;
     resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #38bdf8;
+    border-color: #38bdf8;
 }
 
 button {
@@ -76,7 +86,7 @@ button {
     border: 0;
     border-radius: 10px;
     padding: 15px;
-    background: #6366f1;
+    background: #2563eb;
     color: white;
     font-size: 16px;
     font-weight: bold;
@@ -86,7 +96,7 @@ button {
 }
 
 button:hover {
-    background: #4f46e5;
+    background: #1d4ed8;
 }
 
 button:active {
@@ -108,11 +118,11 @@ small {
 }
 
 a {
-    color: #22d3ee;
+    color: #38bdf8;
 }
 
 .notice {
-    background: #182442;
+    background: #142943;
     border-left: 4px solid #fbbf24;
     padding: 16px;
     border-radius: 8px;
@@ -145,19 +155,22 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+.play-link:hover {
+    background: #047857;
+}
+
 footer {
     text-align: center;
     padding: 25px;
     color: #94a3b8;
-    background: #080d1c;
+    background: #050e1c;
 }
-
 
 /* QUICK NAVIGATION BUTTONS */
 
 .quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
+    background: #142943;
+    border: 1px solid #31577d;
     padding: 20px;
     border-radius: 16px;
     margin: 20px 0;
@@ -165,7 +178,7 @@ footer {
 
 .quick-navigation h3 {
     text-align: center;
-    color: #fbbf24;
+    color: #7dd3fc;
     margin: 0 0 15px;
     font-size: 20px;
 }
@@ -178,10 +191,10 @@ footer {
 
 .navigation-button {
     display: block;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    background: linear-gradient(135deg,#2563eb,#0284c7);
     color: white;
     padding: 16px 10px;
-    border: 1px solid #818cf8;
+    border: 1px solid #38bdf8;
     border-radius: 12px;
     text-align: center;
     text-decoration: none;
@@ -194,12 +207,12 @@ footer {
     display: block;
     font-size: 12px;
     font-weight: normal;
-    color: #e0e7ff;
+    color: #e0f2fe;
     margin-top: 4px;
 }
 
 .navigation-button:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    background: linear-gradient(135deg,#1d4ed8,#0369a1);
     transform: translateY(-2px);
 }
 
@@ -211,6 +224,18 @@ footer {
     scroll-margin-top: 20px;
 }
 
+.back-top {
+    display: block;
+    margin: 25px 0;
+    padding: 12px;
+    text-align: center;
+    color: #7dd3fc;
+    background: #142943;
+    border: 1px solid #31577d;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
 @media(max-width:600px) {
 
@@ -247,6 +272,11 @@ footer {
         scroll-behavior: auto;
     }
 
+    button,
+    .navigation-button {
+        transition: none;
+    }
+
 }
 
 </style>
@@ -254,15 +284,15 @@ footer {
 
 <body>
 
-<header>
+<header id="top">
 
-<h1>NEINAR HABITFLOW</h1>
+<h1>NEINAR WATER REMINDER</h1>
 
-<p>Small Habits. Big Changes.</p>
+<p>Hydration Tracker</p>
 
-<p>Closed Testing — Day 3</p>
+<p>Closed Testing — Day 5</p>
 
-<h2>Habit Tracking System</h2>
+<h2>Reminders &amp; Notifications</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -272,21 +302,25 @@ footer {
 
 <div class="notice">
 
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
+    <strong>Important Testing Reminder</strong>
+
+    <p>
+        These are suggested writing drafts, not verified tester
+        experiences. Edit each draft to reflect your actual testing
+        results before submitting private feedback. Report any issues
+        honestly if you encounter them during testing.
+    </p>
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.habitflow"
+href="https://play.google.com/store/apps/details?id=com.neinar.waterreminder"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar HabitFlow on Google Play
+Open Neinar Water Reminder on Google Play
 
 </a>
-
 
 <!-- QUICK NAVIGATION START -->
 
@@ -334,21 +368,28 @@ Open Neinar HabitFlow on Google Play
 
 <!-- QUICK NAVIGATION END -->
 
-
 <div id="feedback"></div>
+
+<a href="#top" class="back-top">
+    ↑ Back to Top
+</a>
 
 </main>
 
 <footer>
 
-Neinar HabitFlow | Closed Testing Day 3
+Neinar Water Reminder — Hydration Tracker
+
+<br>
+
+Closed Testing Day 5 | Reminders &amp; Notifications
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.habitflow";
+"https://play.google.com/store/apps/details?id=com.neinar.waterreminder";
 
 const groups = [
 
@@ -356,17 +397,33 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — English",
+name: "FIRST — Feedback 1 to 4",
 
 drafts: [
 
-`Neinar HabitFlow offers a thoughtfully designed habit creation system that makes daily planning more approachable. The organized interface provides a convenient way to define personal habits and establish meaningful daily targets. The attractive icons and progress indicators complement the habit management experience. This feature provides a motivating approach to developing consistency and improving everyday productivity.`,
+{
+title: "Smart Water Reminders",
 
-`The habit editing and management features in Neinar HabitFlow are particularly appealing. Having the flexibility to modify existing habits allows users to adjust their plans according to changing daily requirements. The organized habit cards present important information in a clear manner. This thoughtful approach makes the application suitable for maintaining personalized routines and developing positive habits over time.`,
+text: `The smart water reminder feature is a useful addition to Neinar Water Reminder. It makes maintaining a regular hydration routine much easier throughout the day. I particularly like the simple reminder settings and organized interface. The feature is helpful for people who often forget to drink water while working, studying, or completing their daily activities.`
+},
 
-`The habit library is one of the most attractive features of Neinar HabitFlow. Having a collection of habit ideas provides useful inspiration for people who want to improve their daily lifestyle. The organized categories and colorful graphical elements make exploring different habits more engaging. This feature adds considerable value to the overall personal development and habit planning experience.`,
+{
+title: "Custom Reminder Timing",
 
-`The daily target system in Neinar HabitFlow provides a practical approach to developing consistent habits. Setting individual targets gives each activity a clear purpose and makes daily planning more meaningful. The progress indicators provide an attractive visual representation of habit completion. This combination encourages users to concentrate on achievable objectives and gradually develop better daily routines.`
+text: `The custom reminder timing feature offers excellent flexibility for managing daily hydration. I appreciate having the option to choose reminder times according to my personal routine. The settings are easy to understand and make the application feel more personalized. This feature is especially useful for managing water intake around office hours, meals, and other daily commitments.`
+},
+
+{
+title: "Notification Functionality",
+
+text: `The notification feature is thoughtfully designed to encourage regular water consumption. The reminder messages are simple, clear, and easy to understand. I like how the application combines hydration tracking with helpful notifications in one place. This approach makes it easier to stay focused on daily water goals without having to repeatedly open the application.`
+},
+
+{
+title: "Reminder Intervals",
+
+text: `I really appreciate the variety of reminder intervals available in Neinar Water Reminder. Having multiple interval options makes the hydration routine more flexible and convenient. The reminder settings are presented in a clean and organized manner. Users can choose a suitable interval according to their lifestyle, making the application practical for everyday hydration management.`
+}
 
 ]
 
@@ -376,15 +433,27 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — English",
+name: "SECOND — Feedback 5 to 7",
 
 drafts: [
 
-`Neinar HabitFlow presents habit completion tracking through a clean and visually appealing interface. The combination of completion counters, progress bars, and attractive habit cards makes the tracking system particularly interesting. The organized presentation encourages users to pay attention to their daily activities. This feature offers a motivating approach to maintaining consistency and working toward personal productivity goals.`,
+{
+title: "Sound & Vibration Settings",
 
-`The streak tracking feature adds an engaging element to Neinar HabitFlow. Maintaining a record of consistent daily activities provides additional motivation for developing positive habits. The colorful streak graphics complement the overall visual design of the application. Combining habit completion with streak tracking creates a rewarding experience that encourages regular participation and long term personal development.`,
+text: `The sound and vibration customization options make the reminder system more convenient and personal. I like having control over how hydration reminders are presented. The settings interface is straightforward and easy to navigate. These options are particularly useful for choosing suitable reminder preferences during work, study sessions, relaxation time, and other everyday situations.`
+},
 
-`Neinar HabitFlow provides a flexible habit management experience through its active, paused, and archived categories. Having separate sections for different habit statuses is a thoughtful addition to the application. This organization helps users maintain a structured approach to personal planning. The combination of attractive graphics and practical management options makes the habit tracking module particularly appealing.`
+{
+title: "Background Notifications",
+
+text: `The background reminder feature is a valuable part of this hydration application. The ability to receive hydration reminders without constantly keeping the application open makes the overall concept very practical. I appreciate the focus on convenience and daily usability. This feature can help users maintain awareness of their water intake while concentrating on other important activities.`
+},
+
+{
+title: "Office Schedule Preset",
+
+text: `The office reminder schedule preset is a thoughtful feature for people with busy working routines. It provides a convenient starting point for organizing hydration reminders around professional commitments. I like the clean presentation of the schedule options and the flexibility of the reminder settings. This feature makes Neinar Water Reminder particularly suitable for everyday office use.`
+}
 
 ]
 
@@ -394,15 +463,27 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — English",
+name: "THIRD — Feedback 8 to 10",
 
 drafts: [
 
-`The habit search and filtering options in Neinar HabitFlow contribute to an organized productivity experience. The ability to explore different habit categories provides a convenient approach to managing personal activities. The attractive cards and clearly presented information complement the overall design. These features are especially valuable for users who want to maintain multiple habits within a single application.`,
+{
+title: "Workout Schedule Preset",
 
-`Neinar HabitFlow combines personalized habit creation with attractive visual progress tracking. The daily targets, completion counters, and streak indicators give the habit management system a meaningful structure. The colorful illustrations make individual activities visually recognizable and engaging. This combination provides a promising approach to developing healthier routines, maintaining motivation, and improving personal organization through small daily actions.`,
+text: `The workout reminder preset is an interesting and useful addition to the application. It provides another convenient way to organize hydration reminders around an active lifestyle. The schedule selection interface is attractive and easy to understand. I appreciate that the application considers different daily routines instead of offering only one standard reminder schedule for every user.`
+},
 
-`The habit progress presentation in Neinar HabitFlow is a valuable part of its overall design. Displaying daily targets alongside completion information gives users a clear overview of their planned activities. The attractive progress bars and organized habit cards create a motivating visual experience. This feature complements the application's purpose of encouraging consistency and supporting gradual personal improvement.`
+{
+title: "Weekend & Travel Presets",
+
+text: `The weekend and travel reminder presets make the application feel flexible and thoughtfully designed. Different schedules can be useful when regular daily routines change. I particularly appreciate the variety of available reminder options and their organized presentation. These features make Neinar Water Reminder a convenient hydration companion for both normal working days and leisure activities.`
+},
+
+{
+title: "Night Shift Reminder Schedule",
+
+text: `Including a night shift reminder preset is a thoughtful design choice that makes the application suitable for people with different working hours. I appreciate that the reminder system considers routines beyond traditional daytime schedules. The available customization options make hydration planning more personal and convenient. This feature adds meaningful flexibility to the overall reminder experience.`
+}
 
 ]
 
@@ -412,15 +493,27 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — English",
+name: "FOURTH — Feedback 11 to 13",
 
 drafts: [
 
-`The pause and archive options make Neinar HabitFlow a more flexible habit tracking application. Personal schedules and priorities can change, so having dedicated habit management options is particularly useful. The separation between active and archived habits contributes to a well organized interface. These thoughtful features make the application suitable for both short term planning and long term habit development.`,
+{
+title: "Reminder Settings Interface",
 
-`Neinar HabitFlow offers an appealing combination of habit tracking and personal motivation. The habit library provides inspiration, while customizable targets allow users to create activities according to their individual preferences. The progress indicators and streak graphics add an enjoyable visual element. Together, these features create a comprehensive environment for organizing daily activities and working toward meaningful lifestyle improvements.`,
+text: `The reminder settings screen has a clean, modern, and user-friendly design. The different timing options, schedule presets, and notification preferences are arranged in an understandable manner. I appreciate the consistent blue theme and straightforward controls. The overall layout makes exploring reminder features comfortable, even for someone using a hydration tracking application for the first time.`
+},
 
-`The overall habit tracking system in Neinar HabitFlow is thoughtfully structured and visually attractive. Features such as habit creation, editing, daily targets, completion tracking, streaks, and habit organization complement each other nicely. The modern interface gives these tools a professional appearance. This combination makes Neinar HabitFlow a promising companion for building consistent habits and maintaining a more productive lifestyle.`
+{
+title: "Personalized Hydration Routine",
+
+text: `Neinar Water Reminder offers a well-organized approach to creating a personalized hydration routine. The combination of adjustable reminder intervals, custom timing, and schedule presets provides useful flexibility. I like how these features complement the daily water tracking system. The application encourages users to develop consistent hydration habits while allowing them to manage reminders according to individual preferences.`
+},
+
+{
+title: "Overall Reminder Experience",
+
+text: `The reminders and notifications section is one of the most practical parts of Neinar Water Reminder. The variety of schedule presets, customizable timing, interval options, and notification preferences creates a comprehensive reminder system. I appreciate the simple navigation and professional interface. These features make the application a promising tool for developing regular and organized daily hydration habits.`
+}
 
 ]
 
@@ -494,17 +587,16 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
+
 // CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
 
-groups.forEach((group, g) => {
+groups.forEach((group) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
-    // NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -512,7 +604,7 @@ groups.forEach((group, g) => {
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft, i) => {
+    group.drafts.forEach((draft) => {
 
         feedbackNumber++;
 
@@ -523,17 +615,15 @@ groups.forEach((group, g) => {
 
         const title = document.createElement("h3");
 
-        title.textContent = "Feedback " + feedbackNumber;
+        title.textContent =
+        "Feedback " + feedbackNumber + " — " + draft.title;
 
 
         const area = document.createElement("textarea");
 
-        area.value = draft.trim();
+        area.value = draft.text.trim();
 
-        area.setAttribute(
-            "aria-label",
-            "Feedback " + feedbackNumber
-        );
+        area.setAttribute("aria-label", title.textContent);
 
 
         const counter = document.createElement("small");
@@ -558,7 +648,7 @@ groups.forEach((group, g) => {
 
             document.createTextNode(
 
-                " I confirm that this feedback reflects my actual testing experience."
+                " I have reviewed this feedback and confirm that it reflects my actual testing experience."
 
             )
 
@@ -579,6 +669,8 @@ groups.forEach((group, g) => {
         status.setAttribute("aria-live", "polite");
 
 
+        // AUTOMATIC WORD COUNTER
+
         function update() {
 
             const value = area.value.trim();
@@ -591,24 +683,37 @@ groups.forEach((group, g) => {
 
             counter.textContent = words + " words";
 
+            if (words >= 50 && words <= 75) {
+
+                counter.style.color = "#34d399";
+
+                counter.textContent += " — Within 50-75 words";
+
+            } else {
+
+                counter.style.color = "#fbbf24";
+
+                counter.textContent += " — Suggested range: 50-75 words";
+
+            }
+
             button.disabled = !value || !confirm.checked;
 
         }
 
 
-        // REQUIRE CONFIRMATION AFTER EDITING
+        // RESET CONFIRMATION AFTER EDITING
 
         area.addEventListener("input", () => {
 
+            confirm.checked = false;
+
             button.textContent =
+            "Copy Feedback & Open Play Store";
 
-                "Copy Feedback & Open Play Store";
-
-            button.style.background = "#6366f1";
+            button.style.background = "#2563eb";
 
             status.textContent = "";
-
-            confirm.checked = false;
 
             update();
 
@@ -629,8 +734,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-
-                    "Feedback is empty.";
+                "Feedback is empty.";
 
                 return;
 
@@ -642,8 +746,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
-                    "Please confirm your actual testing experience.";
+                "Please confirm that the feedback reflects your actual testing experience.";
 
                 return;
 
@@ -671,16 +774,14 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
-
-                    "Copied Successfully ✓";
+                "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
 
                 status.style.color = "#34d399";
 
                 status.textContent =
-
-                    "Feedback copied. Opening Google Play...";
+                "Feedback copied. Opening Google Play...";
 
 
                 // OPEN GOOGLE PLAY AUTOMATICALLY
@@ -692,14 +793,12 @@ groups.forEach((group, g) => {
                 button.disabled = false;
 
                 button.textContent =
-
-                    "Copy Feedback & Open Play Store";
+                "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
-                    "Automatic copy failed. Please copy the selected text manually.";
+                "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
 
@@ -725,7 +824,6 @@ groups.forEach((group, g) => {
             status
 
         );
-
 
         root.appendChild(card);
 
