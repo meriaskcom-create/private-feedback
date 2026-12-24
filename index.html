@@ -1,376 +1,773 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Neinar Fruit Merge - Day 6 Feedback</title>
-    <style>
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            margin: 0;
-            background: #0b1026;
-            color: #f8fafc;
-            font-family: Arial, sans-serif;
-            line-height: 1.7;
-        }
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            background: linear-gradient(135deg, #312e81, #7c3aed);
-        }
-        header h1 { margin: 0; color: #fbbf24; }
-        main { max-width: 950px; margin: auto; padding: 20px; }
-        h2 { color: #22d3ee; margin-top: 35px; }
-        h3 { color: #fbbf24; margin-top: 0; }
-        .card {
-            background: #1b2545;
-            border: 1px solid #38466b;
-            padding: 22px;
-            border-radius: 16px;
-            margin-bottom: 20px;
-        }
-        textarea {
-            width: 100%;
-            min-height: 220px;
-            padding: 16px;
-            background: #101831;
-            color: #f8fafc;
-            border: 1px solid #64748b;
-            border-radius: 10px;
-            font: inherit;
-            resize: vertical;
-        }
-        button {
-            width: 100%;
-            border: 0;
-            border-radius: 10px;
-            padding: 15px;
-            background: #6366f1;
-            color: white;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            margin-top: 12px;
-            transition: 0.2s;
-        }
-        button:hover { background: #4f46e5; }
-        button:active { transform: scale(0.98); }
-        button:disabled { opacity: 0.5; cursor: not-allowed; }
-        small { color: #94a3b8; }
-        .status { color: #34d399; font-weight: bold; }
-        .notice {
-            background: #182442;
-            border-left: 4px solid #fbbf24;
-            padding: 16px;
-            border-radius: 8px;
-        }
-        label {
-            display: block;
-            margin-top: 12px;
-            font-size: 14px;
-            cursor: pointer;
-        }
-        input[type="checkbox"] {
-            accent-color: #22c55e;
-            width: 17px;
-            height: 17px;
-            vertical-align: middle;
-            cursor: pointer;
-        }
-        .play-link {
-            display: block;
-            background: #059669;
-            color: white;
-            padding: 15px;
-            border-radius: 10px;
-            text-align: center;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 20px 0;
-        }
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #94a3b8;
-            background: #080d1c;
-        }
-        .quick-navigation {
-            background: #182442;
-            border: 1px solid #38466b;
-            padding: 20px;
-            border-radius: 16px;
-            margin: 20px 0;
-        }
-        .quick-navigation h3 {
-            text-align: center;
-            margin: 0 0 15px;
-            font-size: 20px;
-        }
-        .navigation-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-        }
-        .navigation-button {
-            display: block;
-            background: linear-gradient(135deg, #4f46e5, #7c3aed);
-            color: white;
-            padding: 16px 10px;
-            border: 1px solid #818cf8;
-            border-radius: 12px;
-            text-align: center;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 17px;
-            transition: 0.2s;
-        }
-        .navigation-button span {
-            display: block;
-            font-size: 12px;
-            font-weight: normal;
-            color: #e0e7ff;
-            margin-top: 4px;
-        }
-        .navigation-button:hover {
-            background: linear-gradient(135deg, #4338ca, #6d28d9);
-            transform: translateY(-2px);
-        }
-        .navigation-button:active { transform: scale(0.97); }
-        .feedback-heading { scroll-margin-top: 20px; }
-        @media (max-width: 600px) {
-            main { padding: 12px; }
-            .card { padding: 16px; }
-            header h1 { font-size: 26px; }
-            .navigation-grid { grid-template-columns: repeat(2, 1fr); }
-            .quick-navigation { padding: 15px; }
-            .navigation-button { padding: 14px 8px; font-size: 16px; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Neinar Tile Match - Day 5 Feedback</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #0b1026;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg,#312e81,#7c3aed);
+}
+
+header h1 {
+    margin: 0;
+    color: #fbbf24;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #22d3ee;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1b2545;
+    border: 1px solid #38466b;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #fbbf24;
+    margin-top: 0;
+}
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    background: #101831;
+    color: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+small {
+    color: #94a3b8;
+}
+
+.status {
+    color: #34d399;
+    font-weight: bold;
+}
+
+a {
+    color: #22d3ee;
+}
+
+.notice {
+    background: #182442;
+    border-left: 4px solid #fbbf24;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #22c55e;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.play-link {
+    display: block;
+    background: #059669;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080d1c;
+}
+
+
+/* QUICK NAVIGATION BUTTONS */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    color: #fbbf24;
+    margin: 0 0 15px;
+    font-size: 20px;
+}
+
+.navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.navigation-button {
+    display: block;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+    padding: 16px 10px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.navigation-button span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #e0e7ff;
+    margin-top: 4px;
+}
+
+.navigation-button:hover {
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-2px);
+}
+
+.navigation-button:active {
+    transform: scale(0.97);
+}
+
+.feedback-heading {
+    scroll-margin-top: 20px;
+}
+
+
+@media(max-width:600px) {
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .navigation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-navigation {
+        padding: 15px;
+    }
+
+    .navigation-button {
+        padding: 14px 8px;
+        font-size: 16px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    button,
+    .navigation-button {
+        transition: none;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
-    <header>
-        <h1>NEINAR FRUIT MERGE</h1>
-        <p>Fruit Merge Puzzle</p>
-        <p>Closed Testing — Day 6</p>
-        <h2>Controls, Gameplay &amp; Difficulty</h2>
-        <p>13 Feedback Drafts</p>
-    </header>
 
-    <main>
-        <div class="notice">
-            Edit each draft to reflect your actual testing results before
-            submitting private feedback.
-        </div>
+<header>
 
-        <a class="play-link" id="play-link"
-           href="https://play.google.com/store/apps/details?id=com.neinar.fruitmerge"
-           target="_blank" rel="noopener noreferrer">
-            Open Neinar Fruit Merge on Google Play
+<h1>NEINAR TILE MATCH</h1>
+
+<p>Triple Puzzle</p>
+
+<p>Closed Testing — Day 5</p>
+
+<h2>Levels &amp; Difficulty</h2>
+
+<p>13 Feedback Drafts</p>
+
+</header>
+
+<main>
+
+<div class="notice">
+
+    <strong>DAY 5 — Levels &amp; Difficulty Testing</strong>
+
+    <p>
+        Test the puzzle levels, difficulty progression,
+        tile arrangements, world unlocking, star rating,
+        Next Level navigation and available special tiles.
+    </p>
+
+    <p>
+        These are suggested writing drafts, not verified tester
+        experiences. Edit each draft to reflect your actual testing
+        results before submitting private feedback.
+    </p>
+
+</div>
+
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.neinar.tilematch"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Neinar Tile Match on Google Play
+
+</a>
+
+
+<!-- QUICK NAVIGATION START -->
+
+<nav class="quick-navigation" aria-label="Feedback navigation">
+
+    <h3>QUICK NAVIGATION</h3>
+
+    <div class="navigation-grid">
+
+        <a href="#first" class="navigation-button">
+
+            FIRST ↓
+
+            <span>Feedback 1 - 4</span>
+
         </a>
 
-        <nav class="quick-navigation" aria-label="Feedback navigation">
-            <h3>QUICK NAVIGATION</h3>
-            <div class="navigation-grid">
-                <a href="#first" class="navigation-button">
-                    FIRST ↓ <span>Feedback 1 - 4</span>
-                </a>
-                <a href="#second" class="navigation-button">
-                    SECOND ↓ <span>Feedback 5 - 7</span>
-                </a>
-                <a href="#third" class="navigation-button">
-                    THIRD ↓ <span>Feedback 8 - 10</span>
-                </a>
-                <a href="#fourth" class="navigation-button">
-                    FOURTH ↓ <span>Feedback 11 - 13</span>
-                </a>
-            </div>
-        </nav>
+        <a href="#second" class="navigation-button">
 
-        <div id="feedback"></div>
-    </main>
+            SECOND ↓
 
-    <footer>Neinar Fruit Merge – Fruit Merge Puzzle | Closed Testing Day 6</footer>
+            <span>Feedback 5 - 7</span>
 
-    <script>
-        const playUrl = document.getElementById("play-link").href;
-        const copyLabel = "Copy Feedback & Open Play Store";
+        </a>
 
-        const groups = [
-            {
-                id: "first",
-                name: "FIRST — English",
-                drafts: [
-                    `The first few drops made it easy to understand how to play. I dragged a cherry into position, released it above another cherry, and immediately saw how the merge worked. Once the bowl started filling up, I had to think ahead before dropping the next fruit. I enjoyed how the same simple controls gave me more interesting choices as the round continued.`,
+        <a href="#third" class="navigation-button">
 
-                    `The dotted guide was most useful when I had a narrow gap between two larger fruits. I could drag slowly, adjust the position, and release when the guide lined up with the space I wanted. Early drops were easy, but the crowded bowl made that extra precision matter. Getting a small fruit into the gap and completing a merge felt rewarding.`,
+            THIRD ↓
 
-                    `I liked using the sides of the bowl when the middle became crowded. In one run, I dragged a strawberry toward the edge and dropped it close enough to roll into its match. That gave me room for my next move. The edges felt useful throughout the round, and learning how fruits settle made the busier board more enjoyable to play.`,
+            <span>Feedback 8 - 10</span>
 
-                    `My favorite moment was setting up a drop that caused two merges in a row. I positioned the fruit carefully, released it onto its match, and watched the larger fruit roll into another one. Earlier in the run, I was happy with single matches. As I got more comfortable with aiming, planning a chain became a fun challenge of its own.`
-                ]
-            },
-            {
-                id: "second",
-                name: "SECOND — Hinglish",
-                drafts: [
-                    `Starting mein cherries aur strawberries ko match karna aasaan laga. Fruit ko finger se drag karke jahan chhoda, wahan se drop hua, isliye controls jaldi samajh aa gaye. Bowl mein bade fruits aane ke baad har drop par thoda sochna pada. Mujhe difficulty ka ye change achha laga, kyunki tab tak aim lagane ki aadat ho gayi thi.`,
+        </a>
 
-                    `Next fruit ka preview dekhkar maine current drop ki jagah decide ki. Ek baar mere paas strawberry thi aur next mein cherry dikh rahi thi, to maine cherry ke pair ke paas jagah khaali chhodi. Agle drop par woh planning kaam aayi. Bowl bharne par ye chhoti decisions game ko interesting banati hain aur sahi aim lagane ka fayda dikh jaata hai.`,
+        <a href="#fourth" class="navigation-button">
 
-                    `Ek round mein fruit pile danger line ke paas aa gaya tha. Upar ek matching pair banne ka chance dikha, to maine dotted guide se aim karke fruit ko dhyan se release kiya. Merge ke baad thodi jagah bani aur round continue ho gaya. Mujhe ye part kaafi exciting laga, kyunki ek achhi placement se game wapas sambhal gaya.`
-                ]
-            },
-            {
-                id: "third",
-                name: "THIRD — Hindi",
-                drafts: [
-                    `शुरुआत में मैं बस एक जैसे फल मिलाता गया। जब बोर्ड पर बड़े फल आने लगे, तब समझ आया कि अगला बड़ा फल कहाँ बैठेगा, यह पहले सोचना पड़ता है। मैंने एक तरफ जगह छोड़ी और अंगूठे से फल को खिसकाकर वहीं गिराया। सही जगह पर फल मिलने के बाद अगली चाल के लिए भी जगह बची, इसलिए खेलने में और मज़ा आया।`,
+            FOURTH ↓
 
-                    `मैंने फोन एक हाथ में पकड़कर अंगूठे से फल खिसकाए और गिराए। शुरुआत में बीच में निशाना लगाना आसान था। बाद में जब कटोरा भर गया, तो मैंने धीरे से फल को किनारे की ओर ले जाकर छोड़ा। छोटे बदलाव करने में भी नियंत्रण सहज लगा। इस वजह से बोर्ड भरने पर मेरा ध्यान अगली सही चाल सोचने पर रहा।`,
+            <span>Feedback 11 - 13</span>
 
-                    `छोटे फल जल्दी मिल गए, लेकिन Watermelon तक पहुँचने के लिए मुझे कई चालें पहले से सोचनी पड़ीं। मैंने मिलते-जुलते बड़े फलों को पास रखने की कोशिश की, ताकि उनके बीच छोटे फल फँसने की संभावना कम हो। जब आखिर में सही जगह फल गिराकर Watermelon बनाया, तो अच्छा लगा। शुरुआती मिलान आसान थे और बड़ा फल बनाना यादगार चुनौती लगी।`
-                ]
-            },
-            {
-                id: "fourth",
-                name: "FOURTH — English & Hinglish",
-                drafts: [
-                    `I liked being able to play quickly while the bowl was open and take my time once it got crowded. Releasing the fruit felt responsive in both situations. I started pausing briefly before each drop so I could see where the previous fruit settled. That small change helped me spot matches and made the later part of the run feel more manageable.`,
+        </a>
 
-                    `Do Watermelon ek hi round mein banana mere liye achha challenge tha. Pehla banne ke baad maine doosre ke liye side mein space rakhi aur chhote fruits ko alag jagah merge kiya. Jab dono Watermelon mile aur Harvest hua, to board par phir se jagah ban gayi. Uske baad bache hue fruits se round aage badhana kaafi satisfying laga.`,
+    </div>
 
-                    `On my first run, I focused on learning where the fruit would fall when I released it. On the next run, I started keeping similar fruits close together and leaving a clear spot for bigger merges. I reached a higher score after making those changes. The difficulty felt fair because I could see how better placement helped me improve.`
-                ]
+</nav>
+
+<!-- QUICK NAVIGATION END -->
+
+
+<div id="feedback"></div>
+
+</main>
+
+<footer>
+
+Neinar Tile Match – Triple Puzzle | Closed Testing Day 5
+
+</footer>
+
+<script>
+
+const playUrl =
+"https://play.google.com/store/apps/details?id=com.neinar.tilematch";
+
+
+const groups = [
+
+{
+
+id: "first",
+
+name: "FIRST — Feedback 1 to 4",
+
+drafts: [
+
+`Neinar Tile Match offers an enjoyable variety of puzzle levels that keep the gameplay interesting. The difficulty gradually increases, allowing players to improve their matching skills naturally. I like the different tile arrangements and the satisfaction of unlocking new levels. Having 500 levels provides plenty of content, making the game entertaining for both short and longer puzzle sessions.`,
+
+`I really appreciate the gradual difficulty progression in Neinar Tile Match. The beginning levels help players understand the matching mechanics, while later puzzles encourage more careful planning. The layered tile arrangements make each challenge interesting and enjoyable. Completing increasingly difficult puzzles gives a satisfying sense of achievement and motivates me to continue exploring the next levels.`,
+
+`The concept of ten different puzzle worlds makes Neinar Tile Match especially appealing. Fruit Garden, Candy Kingdom, and Flower Paradise provide attractive themes that make progression more exciting. I enjoy working toward unlocking new worlds and discovering different tile designs. This world based progression gives players clear goals and adds variety to the overall puzzle experience.`,
+
+`The different tile arrangements are one of my favorite features in Neinar Tile Match. Each puzzle encourages me to observe the board carefully and plan which tiles to select first. The overlapping tiles add an enjoyable strategic element, while colorful designs make the challenges visually attractive. This variety keeps the matching experience fresh and makes progressing through levels entertaining.`
+
+]
+
+},
+
+{
+
+id: "second",
+
+name: "SECOND — Feedback 5 to 7",
+
+drafts: [
+
+`I enjoy the level unlocking system because it provides a clear sense of progression throughout the game. Completing one puzzle and gaining access to the next creates a rewarding experience. The level selection screen makes it easy to understand completed and upcoming challenges. Neinar Tile Match successfully combines enjoyable puzzles with meaningful progression that encourages continued gameplay.`,
+
+`The three star rating system adds an enjoyable competitive element to Neinar Tile Match. I like having the opportunity to improve my performance and earn better ratings on completed levels. The stars displayed on the level selection screen make progress easy to understand. This feature encourages replaying puzzles, developing better strategies, and achieving more satisfying results over time.`,
+
+`The direct Next Level navigation makes playing Neinar Tile Match more convenient and enjoyable. I appreciate being able to continue my puzzle journey without repeatedly returning to the main menu. The clear level progression and attractive gameplay presentation create a comfortable experience. Moving from one completed puzzle to another keeps the excitement going and encourages longer playing sessions.`
+
+]
+
+},
+
+{
+
+id: "third",
+
+name: "THIRD — Feedback 8 to 10",
+
+drafts: [
+
+`The inclusion of special tiles and obstacles adds an interesting dimension to Neinar Tile Match. These mechanics encourage players to think beyond ordinary matching and develop more thoughtful strategies. I like the idea of discovering additional challenges as the levels progress. The combination of layered tiles, limited tray capacity, and special mechanics makes the puzzle concept engaging and rewarding.`,
+
+`Neinar Tile Match provides an enjoyable balance between relaxation and strategic puzzle solving. The limited tray capacity becomes increasingly important when dealing with more complex tile arrangements. I enjoy planning several moves ahead and finding matching combinations hidden beneath other tiles. Successfully completing challenging levels feels rewarding and makes me interested in improving my puzzle solving abilities.`,
+
+`The introductory levels of Neinar Tile Match are enjoyable and easy to understand. They provide a comfortable opportunity to learn tile selection, triple matching, and tray management before attempting more challenging puzzles. The colorful graphics and straightforward objectives make learning entertaining. I appreciate the progression system because it allows players to build confidence and gradually develop better matching strategies.`
+
+]
+
+},
+
+{
+
+id: "fourth",
+
+name: "FOURTH — Feedback 11 to 13",
+
+drafts: [
+
+`The level design in Neinar Tile Match makes the puzzle experience interesting and visually enjoyable. Different board layouts encourage players to approach challenges with fresh strategies instead of repeating the same moves. The combination of themed worlds, colorful tiles, and layered arrangements creates an appealing experience. I enjoy discovering new puzzle patterns and working toward completing more levels.`,
+
+`Having 500 puzzle levels across ten different worlds gives Neinar Tile Match excellent potential for long term entertainment. I like having multiple progression goals, including completing levels, collecting stars, and unlocking new environments. The variety of tile arrangements makes the experience appealing, while increasing challenges encourage strategic thinking. It is an enjoyable game concept for regular puzzle sessions.`,
+
+`Neinar Tile Match combines attractive level designs, enjoyable difficulty progression, and rewarding puzzle mechanics. The different worlds and tile arrangements provide variety, while the star rating system encourages better performance. I appreciate the convenient navigation between levels and the opportunity to unlock new challenges. Overall, the progression system makes the game entertaining, engaging, and enjoyable to explore.`
+
+]
+
+}
+
+];
+
+
+// COPY FUNCTION
+
+async function copyFeedback(value) {
+
+    // Modern clipboard method
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        try {
+
+            await navigator.clipboard.writeText(value);
+
+            return true;
+
+        } catch (error) {
+
+            console.log("Trying fallback copy method.");
+
+        }
+
+    }
+
+
+    // Fallback clipboard method
+
+    const temp = document.createElement("textarea");
+
+    temp.value = value;
+
+    temp.style.position = "fixed";
+
+    temp.style.left = "-9999px";
+
+    temp.style.top = "0";
+
+    document.body.appendChild(temp);
+
+    temp.focus();
+
+    temp.select();
+
+    temp.setSelectionRange(0, temp.value.length);
+
+    let copied = false;
+
+    try {
+
+        copied = document.execCommand("copy");
+
+    } catch (error) {
+
+        copied = false;
+
+    }
+
+    temp.remove();
+
+    return copied;
+
+}
+
+
+// CREATE FEEDBACK CARDS
+
+const root = document.getElementById("feedback");
+
+
+// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+
+let feedbackNumber = 0;
+
+
+groups.forEach((group) => {
+
+    const heading = document.createElement("h2");
+
+    heading.textContent = group.name;
+
+
+    // NAVIGATION TARGET ID
+
+    heading.id = group.id;
+
+    heading.className = "feedback-heading";
+
+    root.appendChild(heading);
+
+
+    group.drafts.forEach((draft) => {
+
+        feedbackNumber++;
+
+        const card = document.createElement("section");
+
+        card.className = "card";
+
+
+        const title = document.createElement("h3");
+
+        title.textContent = "Feedback " + feedbackNumber;
+
+
+        const area = document.createElement("textarea");
+
+        area.value = draft.trim();
+
+        area.setAttribute(
+            "aria-label",
+            "Feedback " + feedbackNumber
+        );
+
+
+        const counter = document.createElement("small");
+
+
+        // CHECKBOX REQUIRES ACTIVE CONFIRMATION
+
+        const confirm = document.createElement("input");
+
+        confirm.type = "checkbox";
+
+        confirm.checked = false;
+
+        confirm.defaultChecked = false;
+
+
+        const label = document.createElement("label");
+
+        label.append(
+
+            confirm,
+
+            document.createTextNode(
+
+                " I have reviewed this feedback and confirm that it reflects my actual testing experience."
+
+            )
+
+        );
+
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.textContent =
+            "Copy Feedback & Open Play Store";
+
+
+        const status = document.createElement("p");
+
+        status.className = "status";
+
+        status.setAttribute("aria-live", "polite");
+
+
+        function update() {
+
+            const value = area.value.trim();
+
+            const words = value
+
+                ? value.split(/\s+/).length
+
+                : 0;
+
+
+            counter.textContent = words + " words";
+
+
+            // WORD COUNT INDICATOR
+
+            if (words >= 50 && words <= 75) {
+
+                counter.style.color = "#34d399";
+
+            } else {
+
+                counter.style.color = "#fbbf24";
+
             }
-        ];
 
-        async function copyFeedback(value) {
-            if (navigator.clipboard && window.isSecureContext) {
-                try {
-                    await navigator.clipboard.writeText(value);
-                    return true;
-                } catch {
-                    // Try the fallback for browsers that restrict clipboard access.
-                }
+
+            button.disabled = !value;
+
+        }
+
+
+        // REQUIRE REVIEW AGAIN AFTER EDITING
+
+        area.addEventListener("input", () => {
+
+            confirm.checked = false;
+
+            button.textContent =
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
+        });
+
+
+        confirm.addEventListener("change", update);
+
+
+        // COPY AND OPEN GOOGLE PLAY
+
+        button.addEventListener("click", async () => {
+
+            const value = area.value.trim();
+
+
+            if (!value) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Feedback is empty.";
+
+                return;
+
             }
 
-            const temporary = document.createElement("textarea");
-            temporary.value = value;
-            temporary.style.position = "fixed";
-            temporary.style.left = "-9999px";
-            temporary.style.top = "0";
-            document.body.appendChild(temporary);
-            temporary.focus();
-            temporary.select();
-            temporary.setSelectionRange(0, temporary.value.length);
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+                    "Please confirm that the feedback reflects your actual testing experience.";
+
+                return;
+
+            }
+
+
+            button.disabled = true;
+
+            button.textContent = "Copying...";
+
+
+            let copied = false;
 
             try {
-                return document.execCommand("copy");
-            } catch {
-                return false;
-            } finally {
-                temporary.remove();
+
+                copied = await copyFeedback(value);
+
+            } catch (error) {
+
+                copied = false;
+
             }
-        }
 
-        const root = document.getElementById("feedback");
-        let feedbackNumber = 0;
 
-        for (const group of groups) {
-            const heading = document.createElement("h2");
-            heading.id = group.id;
-            heading.className = "feedback-heading";
-            heading.textContent = group.name;
-            root.appendChild(heading);
+            if (copied) {
 
-            for (const draft of group.drafts) {
-                const card = document.createElement("section");
-                card.className = "card";
+                button.textContent =
+                    "Copied Successfully ✓";
 
-                const title = document.createElement("h3");
-                feedbackNumber += 1;
-                title.textContent = "Feedback " + feedbackNumber;
+                button.style.background = "#16a34a";
 
-                const area = document.createElement("textarea");
-                area.value = draft.trim();
-                area.setAttribute("aria-label", title.textContent);
+                status.style.color = "#34d399";
 
-                const counter = document.createElement("small");
+                status.textContent =
+                    "Feedback copied. Opening Google Play...";
 
-                const confirm = document.createElement("input");
-                confirm.type = "checkbox";
 
-                const label = document.createElement("label");
-                label.append(
-                    confirm,
-                    document.createTextNode(
-                        " This feedback reflects my actual testing experience."
-                    )
-                );
+                // OPEN GOOGLE PLAY AUTOMATICALLY
 
-                const button = document.createElement("button");
-                button.type = "button";
-                button.textContent = copyLabel;
+                window.location.assign(playUrl);
 
-                const status = document.createElement("p");
-                status.className = "status";
-                status.setAttribute("aria-live", "polite");
+            } else {
 
-                function updateWordCount() {
-                    const value = area.value.trim();
-                    const wordCount = value ? value.split(/\s+/).length : 0;
-                    counter.textContent = wordCount + " words";
-                    button.disabled = !value;
-                }
+                button.disabled = false;
 
-                area.addEventListener("input", () => {
-                    button.textContent = copyLabel;
-                    button.style.background = "";
-                    status.textContent = "";
-                    updateWordCount();
-                });
+                button.textContent =
+                    "Copy Feedback & Open Play Store";
 
-                button.addEventListener("click", async () => {
-                    const value = area.value.trim();
-                    if (!value) {
-                        return;
-                    }
+                status.style.color = "#f87171";
 
-                    if (!confirm.checked) {
-                        status.style.color = "#fbbf24";
-                        status.textContent = "Please confirm your testing experience first.";
-                        return;
-                    }
+                status.textContent =
+                    "Automatic copy failed. Please copy the selected text manually.";
 
-                    button.disabled = true;
-                    button.textContent = "Copying...";
+                area.focus();
 
-                    if (await copyFeedback(value)) {
-                        button.textContent = "Copied Successfully ✓";
-                        button.style.background = "#16a34a";
-                        status.style.color = "#34d399";
-                        status.textContent = "Feedback copied. Opening Google Play...";
-                        window.location.assign(playUrl);
-                    } else {
-                        button.textContent = copyLabel;
-                        status.style.color = "#f87171";
-                        status.textContent =
-                            "Automatic copy failed. Please copy the selected text manually.";
-                        area.focus();
-                        area.select();
-                        updateWordCount();
-                    }
-                });
+                area.select();
 
-                card.append(title, area, counter, label, button, status);
-                root.appendChild(card);
-                updateWordCount();
             }
-        }
-    </script>
+
+        });
+
+
+        card.append(
+
+            title,
+
+            area,
+
+            counter,
+
+            label,
+
+            button,
+
+            status
+
+        );
+
+
+        root.appendChild(card);
+
+        update();
+
+    });
+
+});
+
+</script>
+
 </body>
 </html>
