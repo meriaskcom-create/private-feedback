@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Breakout – Brick Breaker - Day 3 & Day 5 Feedback</title>
+<title>Connect Four - Day 3 &amp; Day 5 Feedback</title>
 
 <style>
 
@@ -147,15 +147,15 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px 25px 85px;
+    padding: 25px 25px 90px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
-/* =====================================
-   SIX QUICK NAVIGATION BUTTONS
-===================================== */
+/* ==================================
+   QUICK NAVIGATION - SIX BUTTONS
+================================== */
 
 .quick-navigation {
     background: #182442;
@@ -214,57 +214,59 @@ footer {
 }
 
 
-/* =====================================
-   FLOATING BACK TO TOP ARROW
-===================================== */
+/* ==================================
+   FLOATING BACK TO TOP BUTTON
+================================== */
 
 .back-to-top {
     position: fixed;
-    right: 20px;
-    bottom: 20px;
-    bottom: max(20px, env(safe-area-inset-bottom));
-    width: 54px;
-    height: 54px;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+
+    width: 56px;
+    height: 56px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
-    color: #ffffff;
+    padding: 0;
+    margin: 0;
+
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
 
     border: 2px solid #a5b4fc;
     border-radius: 50%;
 
-    font-size: 30px;
+    font-size: 32px;
     font-weight: bold;
-    text-decoration: none;
-    line-height: 1;
 
-    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.5);
 
     cursor: pointer;
-    z-index: 9999;
-
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4f46e5,#6d28d9);
-    transform: translateY(-3px);
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-4px);
 }
 
 .back-to-top:active {
-    transform: scale(0.93);
+    transform: scale(0.92);
 }
 
 .back-to-top:focus-visible {
     outline: 3px solid #fbbf24;
-    outline-offset: 4px;
+    outline-offset: 3px;
 }
 
 
-/* MOBILE RESPONSIVE DESIGN */
+/* ==================================
+   MOBILE RESPONSIVE DESIGN
+================================== */
 
 @media(max-width:600px) {
 
@@ -294,11 +296,10 @@ footer {
     }
 
     .back-to-top {
+        right: 14px;
+        bottom: 18px;
         width: 48px;
         height: 48px;
-        right: 12px;
-        bottom: 16px;
-        bottom: max(16px, env(safe-area-inset-bottom));
         font-size: 27px;
     }
 
@@ -310,27 +311,29 @@ footer {
         scroll-behavior: auto;
     }
 
-    .back-to-top,
-    .navigation-button {
+    button,
+    .navigation-button,
+    .back-to-top {
         transition: none;
     }
 
 }
 
 </style>
+
 </head>
 
-<body id="top">
+<body>
 
-<header>
+<header id="top">
 
-<h1>BREAKOUT – BRICK BREAKER</h1>
+<h1>CONNECT FOUR</h1>
 
-<p>Classic Arcade Action</p>
+<p>4 in a Row</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Graphics, Animation &amp; Sound</h2>
+<h2>Gameplay &amp; Controls · Two-Player Mode</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -347,18 +350,18 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker"
+href="https://play.google.com/store/apps/details?id=com.meriask.connectfour"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Breakout – Brick Breaker on Google Play
+Open Connect Four on Google Play
 
 </a>
 
 
-<!-- =====================================
+<!-- ==================================
      SIX QUICK NAVIGATION BUTTONS
-===================================== -->
+=================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -425,148 +428,132 @@ Open Breakout – Brick Breaker on Google Play
 
 </main>
 
-
-<!-- FLOATING BACK TO TOP BUTTON -->
-
-<a href="#top"
-class="back-to-top"
-title="Back to Top"
-aria-label="Go back to the top of the page">
-
-↑
-
-</a>
-
-
 <footer>
 
-Breakout – Brick Breaker | MeriAsk Games | Closed Testing Day 3 &amp; Day 5
+Connect Four – 4 in a Row | Closed Testing Day 3 &amp; Day 5
 
 </footer>
+
+
+<!-- FLOATING BACK TO TOP ARROW -->
+
+<button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    title="Back to Top"
+    aria-label="Scroll to top of page">
+
+    ↑
+
+</button>
+
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker";
+"https://play.google.com/store/apps/details?id=com.meriask.connectfour";
 
 
-/* =====================================
-   ALL 13 FEEDBACKS IN SIX GROUPS
-===================================== */
+/* ==================================
+   ALL 13 ORIGINAL FEEDBACK DRAFTS
+================================== */
 
 const groups = [
-
-
-// FIRST GROUP — FEEDBACK 1, 2, 3
 
 {
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`The new Sunset Warm design gives Breakout a refreshing and attractive appearance. The colorful glossy bricks and smooth paddle movement make the gameplay enjoyable. I particularly liked the simple ball launching mechanism and the easy-to-understand controls. The combination of warm background colors, brick-breaking animations, and clear gameplay information makes this game appealing for casual arcade players.`,
+`The disc dropping mechanism in Connect Four makes the gameplay interesting and easy to understand. I especially liked the simple column selection controls and the attractive red and yellow discs. The board design makes planning each move convenient. The combination of straightforward controls and strategic challenges provides an enjoyable experience for both beginners and experienced puzzle players.`,
 
-`Breakout offers an interesting combination of classic brick-breaking gameplay and modern graphics. The touch controls are easy to understand, and controlling the paddle feels natural. The ball bounce mechanism adds a satisfying challenge to each level. The colorful bricks, attractive animations, and redesigned interface give the game a polished appearance that makes playing more enjoyable.`,
+`The gravity-based disc movement is a pleasant part of the gameplay experience. The glossy appearance of the discs and their dropping animations give the traditional Connect Four concept a modern presentation. Watching the board gradually fill creates an exciting strategic challenge. Overall, the visual presentation and simple gameplay mechanics make the game enjoyable and engaging.`,
 
-`The updated graphics are one of my favorite aspects of Breakout. The shiny 3D-style bricks, attractive ball effects, and beautiful Sunset Warm background create a pleasant gaming atmosphere. The brick-breaking animations make successful hits feel rewarding. I also appreciate the clean arrangement of the score, remaining lives, level information, and pause button on the gameplay screen.`
+`I liked the variety of winning possibilities available in Connect Four. Creating horizontal, vertical, and diagonal combinations encourages players to think carefully before placing each disc. Planning moves while blocking the opponent adds an interesting strategic element. The highlighted winning combination also makes understanding the result easier. It is a pleasant game for practicing logical thinking.`
 
 ]
 
 },
-
-
-// SECOND GROUP — FEEDBACK 4, 5
 
 {
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`I like how Breakout combines simple controls with engaging arcade gameplay. Moving the paddle and launching the ball are easy to understand, even for beginners. The lives system adds an interesting challenge, while the restart option encourages another attempt. The updated visual design, colorful bricks, and smooth animations make the overall gaming experience more attractive and enjoyable.`,
+`The Undo and Hint options are useful additions to the classic Connect Four experience. These features can help beginners understand different strategies and learn from their decisions. I appreciate having extra assistance while practicing regular matches. The clearly arranged controls make the gameplay approachable, while the strategic board encourages players to improve their skills over time.`,
 
-`Breakout ka naya Sunset Warm theme kaafi attractive lagta hai. Pink, orange aur teal color combination game ko premium appearance deta hai. Paddle controls samajhna easy hai aur ball bounce gameplay ko interesting banata hai. Bricks tootne ke animations aur particle effects bhi satisfying lagte hain. Overall game ka design aur gameplay combination casual gaming ke liye achha hai.`
+`The gameplay screen has an attractive and organized appearance. The blue board, colorful discs, player scorecards, and turn indicator work well together visually. I particularly like how the interface keeps attention focused on the main board. The simple presentation makes it convenient to understand the rules, plan moves, and enjoy the competitive nature of the game.`
 
 ]
 
 },
-
-
-// THIRD GROUP — FEEDBACK 6, 7
 
 {
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`Mujhe is game ka simple gameplay aur updated graphics kaafi pasand aaye. Paddle ko control karna easy hai aur ball ko correct direction mein bounce karwana interesting challenge deta hai. Shining bricks aur colorful background game ko attractive banate hain. Sound effects aur vibration settings ka option bhi achha hai, kyunki players apne experience ko customize kar sakte hain.`,
+`The match result system adds an enjoyable sense of accomplishment to Connect Four. The victory presentation and highlighted winning discs make successful combinations rewarding. Having a dedicated New Game option also makes starting another match convenient. I like the overall concept of repeated strategic challenges, where each new match provides another opportunity to improve decision-making skills.`,
 
-`Breakout ka gameplay classic arcade games ki achhi yaad dilata hai, lekin iska modern UI ise ek fresh look deta hai. Ball launching, paddle movement aur brick breaking mechanics samajhne mein easy hain. Lives aur score ka display bhi clearly arranged hai. Naye graphics, animations aur warm color theme ke saath game khelna kaafi interesting lagta hai.`
+`Connect Four offers an interesting combination of classic puzzle mechanics and modern visual design. The disc placement controls, turn indicators, colorful board, and strategic winning combinations make the gameplay appealing. I also appreciate the availability of helpful controls such as Undo and Hint in regular matches. It is an entertaining concept for short gaming sessions and logical thinking practice.`
 
 ]
 
 },
-
-
-// FOURTH GROUP — FEEDBACK 8, 9
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`ब्रेकआउट गेम का नया डिजाइन काफी आकर्षक और आधुनिक लगता है। चमकदार रंगीन ब्रिक्स, सुंदर बैकग्राउंड और पैडल की डिजाइन गेम को शानदार बनाती है। गेंद को पैडल से सही दिशा में भेजना एक दिलचस्प चुनौती है। ब्रिक्स टूटने के एनिमेशन और स्कोर बढ़ने का अनुभव गेम को मनोरंजक बनाता है। नए खिलाड़ियों के लिए इसके नियंत्रण समझना भी आसान है।`,
+`The local two-player mode is one of the most appealing features of Connect Four. Playing against another person on the same device creates a fun competitive experience without requiring complicated multiplayer arrangements. Taking turns placing red and yellow discs encourages both players to plan their strategies carefully. This mode is especially suitable for enjoying quick matches with friends or family members.`,
 
-`इस गेम में पुराने क्लासिक ब्रिक ब्रेकर गेमप्ले को आधुनिक ग्राफिक्स के साथ बहुत अच्छे तरीके से प्रस्तुत किया गया है। गेंद को लॉन्च करने और पैडल को नियंत्रित करने की प्रक्रिया सरल है। रंगीन ब्रिक्स और शानदार एनिमेशन गेम का आकर्षण बढ़ाते हैं। लाइफ सिस्टम, स्कोर और रीस्टार्ट का विकल्प गेम को अधिक चुनौतीपूर्ण और दिलचस्प बनाते हैं।`
+`I like the clear distinction between the red and yellow players in Two-Player Mode. The different disc colors and visible turn indicator make following the progress of a match straightforward. The organized board layout helps both players focus on their next moves. This simple approach provides an enjoyable experience while maintaining the strategic challenge of the traditional game.`
 
 ]
 
 },
-
-
-// FIFTH GROUP — FEEDBACK 10, 11
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`मुझे ब्रेकआउट का नया सनसेट कलर थीम बहुत पसंद आया। गुलाबी, नारंगी और हरे रंग की चमकदार ब्रिक्स गेम को सुंदर बनाती हैं। पैडल और गेंद का डिजाइन भी आकर्षक है। साउंड इफेक्ट्स, म्यूजिक और वाइब्रेशन को अपनी पसंद के अनुसार नियंत्रित करने का विकल्प अच्छा है। इसका सरल इंटरफेस और मनोरंजक गेमप्ले एक अच्छा आर्केड अनुभव प्रदान करते हैं।`,
+`The score tracking feature is a nice addition to the local multiplayer experience. Displaying red wins, yellow wins, and draws allows players to follow their competition across multiple rounds. I appreciate the organized presentation of these details above the game board. It creates an interesting reason to play additional matches and improve strategies against friends and family.`,
 
-`The updated Breakout game has a really attractive visual style. Naya Sunset Warm background aur glossy bricks gameplay ko fresh appearance dete hain. I appreciate the straightforward paddle controls and the challenge of keeping the ball in play. The brick-breaking effects, clear score display, and customizable sound settings make the overall experience more interesting and enjoyable.`
+`Two-Player Mode makes Connect Four particularly interesting because both participants can develop their own strategies. Players must carefully balance creating winning combinations with preventing their opponent from connecting four discs. The combination of horizontal, vertical, and diagonal opportunities adds variety to each match. I like how such a simple concept can encourage thoughtful and competitive gameplay.`
 
 ]
 
 },
 
-
-// SIXTH GROUP — FEEDBACK 12, 13
-
 {
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`Breakout provides a nice balance between relaxing visuals and challenging gameplay. Paddle movement aur ball bouncing mechanics game ko engaging banate hain. The new 3D-style bricks look attractive against the warm background, while the clean interface makes navigation easy to understand. I also like the availability of pause, resume, and restart options for a convenient gaming experience.`,
+`The option to start another match makes the two-player experience more convenient and enjoyable. Friends can challenge each other repeatedly, experiment with different strategies, and compare their results. The attractive board and easily distinguishable player colors complement the competitive gameplay. I particularly appreciate the simple approach to multiplayer gaming on a single mobile device.`,
 
-`The combination of colorful graphics, classic arcade mechanics, and modern interface design makes Breakout an enjoyable casual game. Bricks todne ke animations aur ball ke visual effects kaafi appealing lagte hain. The simple controls allow players to focus on their score and improve their timing. Sound, music, and vibration preferences are useful additions to the overall gameplay experience.`
+`Connect Four is an appealing strategy game for spending time with friends and family. The local Two-Player Mode offers an opportunity to enjoy friendly competition while developing logical thinking and planning skills. The colorful discs, attractive board, visible player turns, and score tracking create a well-organized experience. It is a simple yet engaging concept for players of different skill levels.`
 
 ]
 
@@ -575,9 +562,34 @@ drafts: [
 ];
 
 
-/* =====================================
-   COPY FEEDBACK FUNCTION
-===================================== */
+/* ==================================
+   BACK TO TOP FUNCTION
+================================== */
+
+const backToTop = document.getElementById("backToTop");
+
+backToTop.addEventListener("click", () => {
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+
+        top: 0,
+
+        left: 0,
+
+        behavior: reducedMotion ? "auto" : "smooth"
+
+    });
+
+});
+
+
+/* ==================================
+   COPY FUNCTION
+================================== */
 
 async function copyFeedback(value) {
 
@@ -598,7 +610,6 @@ async function copyFeedback(value) {
         }
 
     }
-
 
     // Fallback clipboard method
 
@@ -639,26 +650,21 @@ async function copyFeedback(value) {
 }
 
 
-/* =====================================
-   CREATE FEEDBACK CARDS
-===================================== */
+/* ==================================
+   CREATE ALL FEEDBACK CARDS
+================================== */
 
 const root = document.getElementById("feedback");
 
-
-// CONTINUOUS NUMBERING 1 TO 13
+// CONTINUOUS NUMBERING FROM 1 TO 13
 
 let feedbackNumber = 0;
 
-
-groups.forEach((group, g) => {
+groups.forEach((group) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
-
-    // QUICK NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -666,11 +672,9 @@ groups.forEach((group, g) => {
 
     root.appendChild(heading);
 
-
-    group.drafts.forEach((draft, i) => {
+    group.drafts.forEach((draft) => {
 
         feedbackNumber++;
-
 
         const card = document.createElement("section");
 
@@ -687,8 +691,11 @@ groups.forEach((group, g) => {
         area.value = draft.trim();
 
         area.setAttribute(
+
             "aria-label",
+
             "Edit Feedback " + feedbackNumber
+
         );
 
 
@@ -725,8 +732,7 @@ groups.forEach((group, g) => {
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -736,7 +742,7 @@ groups.forEach((group, g) => {
         status.setAttribute("aria-live", "polite");
 
 
-        // WORD COUNTER AND BUTTON STATUS
+        /* WORD COUNTER */
 
         function update() {
 
@@ -762,6 +768,7 @@ groups.forEach((group, g) => {
             confirm.checked = false;
 
             button.textContent =
+
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -776,18 +783,18 @@ groups.forEach((group, g) => {
         confirm.addEventListener("change", update);
 
 
-        // COPY AND OPEN GOOGLE PLAY
+        /* COPY FEEDBACK AND OPEN GOOGLE PLAY */
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
-
 
             if (!value) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Feedback is empty.";
 
                 return;
@@ -800,6 +807,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
+
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -828,6 +836,7 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
+
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -835,6 +844,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
+
                     "Feedback copied. Opening Google Play...";
 
 
@@ -842,29 +852,28 @@ groups.forEach((group, g) => {
 
                 window.location.assign(playUrl);
 
-
             } else {
 
-                button.disabled = false;
-
                 button.textContent =
+
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
 
                 area.select();
 
+                update();
+
             }
 
         });
 
-
-        // APPEND ALL ELEMENTS
 
         card.append(
 
@@ -893,4 +902,5 @@ groups.forEach((group, g) => {
 </script>
 
 </body>
+
 </html>
