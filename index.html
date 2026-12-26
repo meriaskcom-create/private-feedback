@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Screw Jam - Day 3 & Day 5 Feedback</title>
+<title>Neinar Worm Arena - Day 3 &amp; Day 5 Feedback</title>
 
 <style>
 
@@ -213,40 +212,44 @@ footer {
 }
 
 
-/* FLOATING BACK TO TOP BUTTON */
+/* FLOATING BACK TO TOP ARROW */
 
 .back-to-top {
     position: fixed;
-    bottom: 24px;
-    right: 24px;
-    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
-    right: calc(24px + env(safe-area-inset-right, 0px));
+    right: 20px;
+    bottom: 25px;
+    bottom: calc(25px + env(safe-area-inset-bottom, 0px));
     width: 56px;
     height: 56px;
+    padding: 0;
+    margin: 0;
+    border: 2px solid #a5b4fc;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
-    color: #ffffff;
-    border: 2px solid #a5b4fc;
-    border-radius: 50%;
-    font-size: 32px;
-    font-weight: bold;
-    text-decoration: none;
-    line-height: 1;
-    box-shadow: 0 5px 20px rgba(99,102,241,0.45);
     cursor: pointer;
     z-index: 9999;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4f46e5,#6d28d9);
-    transform: translateY(-3px);
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-4px);
 }
 
 .back-to-top:active {
-    transform: scale(0.92);
+    transform: scale(0.95);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
 }
 
 
@@ -280,37 +283,46 @@ footer {
     }
 
     .back-to-top {
+        right: 12px;
+        bottom: 18px;
+        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
         width: 48px;
         height: 48px;
-        right: 14px;
-        bottom: 18px;
-        right: calc(14px + env(safe-area-inset-right, 0px));
-        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-        font-size: 28px;
+        font-size: 26px;
     }
 
 }
 
 @media(prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
+
+    .back-to-top {
+        transition: none;
+    }
+
+    .navigation-button {
+        transition: none;
+    }
+
 }
 
 </style>
 </head>
 
-<body id="top">
+<body>
 
-<header>
+<header id="page-top">
 
-<h1>NEINAR SCREW JAM</h1>
+<h1>NEINAR WORM ARENA</h1>
 
-<p>Nuts &amp; Bolts Puzzle</p>
+<p>Snake IO — Eat, Grow, Rule</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Graphics &amp; Animations</h2>
+<h2>Gameplay, Controls, Graphics &amp; Visual Experience</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -327,11 +339,11 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.screwjam"
+href="https://play.google.com/store/apps/details?id=com.neinar.wormarena"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Screw Jam on Google Play
+Open Neinar Worm Arena on Google Play
 
 </a>
 
@@ -405,28 +417,29 @@ Open Neinar Screw Jam on Google Play
 
 <footer>
 
-Neinar Screw Jam – Nuts &amp; Bolts Puzzle |
-Closed Testing Day 3 &amp; Day 5
+Neinar Worm Arena – Snake IO | Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
 
 <!-- FLOATING BACK TO TOP BUTTON -->
 
-<a href="#top"
-class="back-to-top"
-title="Back to Top"
-aria-label="Scroll back to the top of the page">
+<button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    title="Back to Top"
+    aria-label="Back to Top">
 
-↑
+    ↑
 
-</a>
+</button>
 
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.screwjam";
+"https://play.google.com/store/apps/details?id=com.neinar.wormarena";
 
 const groups = [
 
@@ -434,15 +447,15 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Gameplay & Controls",
+name: "FIRST — English",
 
 drafts: [
 
-`The screw removal mechanism in Neinar Screw Jam is interesting and enjoyable. I liked how removing different screws requires careful planning to clear the wooden boards. The controls are easy to understand, and the puzzle concept feels engaging. Matching screws of the same color adds another interesting challenge. Overall, the gameplay provides a satisfying combination of logical thinking and relaxation.`,
+`The joystick controls in Neinar Worm Arena feel comfortable and easy to understand. Moving the worm in different directions makes collecting food and avoiding other worms enjoyable. I particularly liked the compact gameplay interface because it provides more space to observe the arena. The colorful graphics and smooth worm movement create an engaging and entertaining arcade experience.`,
 
-`I enjoyed the simple touch controls in Neinar Screw Jam. Selecting and removing screws feels intuitive, making the game comfortable to play. The arrangement of gameplay buttons is convenient, and the controls are easy to understand without complicated instructions. I particularly liked how the game encourages players to think before selecting screws. The overall control system suits casual puzzle gameplay nicely.`,
+`I really liked the updated gameplay layout of Neinar Worm Arena. The smaller score panel and removal of the large leaderboard provide a much clearer view of the arena. It is easier to observe nearby worms and colorful food particles. The joystick and speed boost buttons are conveniently positioned, making the overall gameplay experience more comfortable and enjoyable.`,
 
-`The color matching system is one of my favorite features in Neinar Screw Jam. Collecting three screws of the same color makes the gameplay interesting and encourages strategic planning. Managing different colored screws while clearing wooden boards adds a satisfying challenge. The colorful design also helps identify matching screws easily. This combination of screw removal and color sorting makes the puzzles enjoyable.`
+`The speed boost feature adds an exciting element to Neinar Worm Arena. It makes moving around the arena and escaping nearby enemy worms more interesting. I appreciate the simple joystick controls and the attractive orange boost button. The colorful food particles and detailed worm designs complement the gameplay nicely, creating a visually appealing and entertaining experience.`
 
 ]
 
@@ -452,13 +465,13 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Screw Slots & Wooden Board Removal",
+name: "SECOND — English",
 
 drafts: [
 
-`The temporary screw slot system adds an interesting strategic element to Neinar Screw Jam. Players need to consider which screws to remove while managing the available space carefully. I liked how this feature encourages planning instead of simply tapping random screws. It makes each puzzle more engaging and rewarding. The slot arrangement is also easy to understand and visually organized.`,
+`The three-dimensional worm graphics are one of my favorite aspects of Neinar Worm Arena. The segmented bodies, colorful designs, expressive eyes, and realistic-looking shadows give each worm an attractive appearance. The dark arena background makes the characters stand out clearly. I also liked how the worm changes direction while maintaining its distinctive shape during gameplay.`,
 
-`I particularly enjoyed the wooden board removal concept in Neinar Screw Jam. Removing screws and gradually clearing the different wooden pieces creates a satisfying puzzle experience. The arrangement of boards encourages players to observe the puzzle carefully before making decisions. The gameplay concept is creative and easy to understand. It provides a pleasant balance between entertainment, strategy, and logical thinking.`
+`Collecting colorful food particles and watching the worm grow is an enjoyable part of Neinar Worm Arena. The glowing food items are easy to recognize against the dark arena background. The growth system provides a satisfying sense of progression during each round. Combined with the simple movement controls and attractive graphics, this makes the gameplay engaging and rewarding.`
 
 ]
 
@@ -468,13 +481,13 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — Restart & Level Completion",
+name: "THIRD — English & Hinglish",
 
 drafts: [
 
-`Neinar Screw Jam provides an approachable gameplay experience with an easy-to-understand puzzle concept. I liked how the basic mechanics encourage players to learn through interaction. The restart option is useful when trying a different strategy or correcting an earlier decision. Having straightforward controls and accessible gameplay options makes the game comfortable for beginners while still offering interesting challenges for puzzle enthusiasts.`,
+`The new compact gameplay HUD makes Neinar Worm Arena look cleaner and more organized. The score, mass, survival time, and knockout information are displayed without occupying unnecessary screen space. I particularly appreciate the removal of the large leaderboard panel. The improved arena visibility allows players to concentrate more on movement, food collection, and avoiding other worms.`,
 
-`The level completion system in Neinar Screw Jam makes solving puzzles feel rewarding. I liked the satisfaction of clearing the wooden boards and progressing toward the next challenge. The limited screw slots encourage careful decisions and make unsuccessful attempts a useful learning experience. The result screens provide a clear conclusion to each puzzle. Overall, the gameplay feels engaging and encourages continued improvement.`
+`Neinar Worm Arena ka graphical design mujhe kaafi attractive laga. Colorful worms, glowing food particles aur dark arena background ka combination bahut accha hai. Worm bodies par lighting aur shadow effects game ko premium appearance dete hain. Compact controls ki wajah se gameplay screen bhi clean lagti hai. Overall graphics aur gameplay presentation ka experience enjoyable hai.`
 
 ]
 
@@ -484,13 +497,13 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Wooden Graphics & Colorful Screws",
+name: "FOURTH — English",
 
 drafts: [
 
-`The wooden graphics in Neinar Screw Jam give the game a distinctive and attractive appearance. I particularly liked the warm wooden textures and the visual arrangement of the puzzle boards. The colorful screws stand out nicely against the wooden background, making them easier to identify. The overall design creates a relaxing atmosphere that complements the logical puzzle gameplay very well.`,
+`The survival gameplay in Neinar Worm Arena feels interesting because players need to pay attention to nearby worms while collecting food. The collision mechanic adds a strategic challenge and encourages careful movement. The compact score panel and improved screen visibility help players observe their surroundings. Colorful enemy worms and attractive animations make each round visually engaging.`,
 
-`The colorful screw designs are visually appealing and make Neinar Screw Jam interesting to explore. I liked the variety of screw colors and how they contrast with the wooden puzzle pieces. The visual distinction between different colors is helpful when planning matching combinations. The graphics support the gameplay concept nicely and create a cheerful appearance that makes solving puzzles more enjoyable.`
+`I appreciate the compact mini map included in Neinar Worm Arena. Its position in the upper-right corner keeps it accessible without covering too much of the gameplay area. The joystick, pause button, and speed boost controls are arranged conveniently. Together with the colorful arena graphics, these design choices make the gameplay interface feel organized and easy to understand.`
 
 ]
 
@@ -500,13 +513,13 @@ drafts: [
 
 id: "fifth",
 
-name: "FIFTH — Board Textures & Button Designs",
+name: "FIFTH — English & Hinglish",
 
 drafts: [
 
-`I appreciated the different wooden board shapes and textures used in Neinar Screw Jam. The arrangement of wooden pieces gives the puzzles an interesting visual structure and encourages careful observation. The combination of natural wooden colors and bright screws looks attractive. These design elements give the game its own personality and make the puzzle environment pleasant to look at while playing.`,
+`The worm animations and character designs give Neinar Worm Arena an entertaining visual identity. I liked the expressive eyes, rounded body segments, and different worm colors. The movement animations make exploring the arena enjoyable, while the glowing food particles add visual excitement. The combination of character graphics and simple controls creates a pleasant arcade gaming experience.`,
 
-`The button designs and color combinations in Neinar Screw Jam create an attractive and understandable interface. I liked how the gameplay controls are visually separated from the wooden puzzle area. The bright colors help distinguish important buttons and matching screws. The overall visual arrangement feels consistent with the game theme, making the interface pleasant to use and easy to explore.`
+`Neinar Worm Arena ka updated full-screen gameplay layout mujhe bahut accha laga. Ab arena mein worms aur food particles dekhne ke liye zyada jagah milti hai. Joystick aur boost button ka compact design bhi convenient hai. Colorful 3D worms, glowing effects aur dark background game ko attractive banate hain. Overall gameplay interface pehle se zyada organized lagta hai.`
 
 ]
 
@@ -516,19 +529,43 @@ drafts: [
 
 id: "sixth",
 
-name: "SIXTH — Animations & Overall Visual Quality",
+name: "SIXTH — English",
 
 drafts: [
 
-`The visual presentation of screw removal in Neinar Screw Jam makes the puzzle experience satisfying. I enjoyed seeing the screws being removed and the wooden pieces gradually clearing as the puzzle progresses. These visual interactions complement the gameplay and help communicate progress. The combination of colorful screws, wooden textures, and movement creates an engaging experience that suits the puzzle concept nicely.`,
+`The visual quality of Neinar Worm Arena is appealing, especially the combination of bright worm colors and the dark grid-based arena. The shadows beneath the worms create a nice sense of depth, while the glowing food particles make the environment lively. I also appreciate the clean interface and compact controls, which allow the colorful gameplay graphics to remain clearly visible.`,
 
-`Neinar Screw Jam has a pleasant visual style that combines colorful puzzle elements with attractive wooden graphics. I liked the consistent appearance of the gameplay screen, buttons, and popup designs. The visual presentation makes important information easy to identify without distracting from the puzzles. Overall, the graphics and interface create an enjoyable atmosphere that complements the game's strategic and relaxing gameplay.`
+`My experience exploring the gameplay and graphics of Neinar Worm Arena was enjoyable. The combination of joystick movement, speed boost, food collection, worm growth, and survival challenges makes the game interesting. I particularly liked the colorful three-dimensional characters, glowing particles, and compact gameplay interface. These features work together to create an attractive and entertaining arcade gaming experience.`
 
 ]
 
 }
 
 ];
+
+
+// BACK TO TOP FUNCTION
+
+const backToTopButton =
+document.getElementById("backToTop");
+
+backToTopButton.addEventListener("click", () => {
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+
+        top: 0,
+
+        left: 0,
+
+        behavior: reducedMotion ? "auto" : "smooth"
+
+    });
+
+});
 
 
 // COPY FUNCTION
