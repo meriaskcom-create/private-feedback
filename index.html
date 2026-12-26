@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar MineRush - Day 7 Feedback</title>
+<title>Connect Four - Day 3 &amp; Day 5 Feedback</title>
 
 <style>
 
@@ -148,13 +147,15 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 25px 90px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
-/* QUICK NAVIGATION BUTTONS */
+/* ==================================
+   QUICK NAVIGATION - SIX BUTTONS
+================================== */
 
 .quick-navigation {
     background: #182442;
@@ -173,7 +174,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
 }
 
@@ -213,49 +214,48 @@ footer {
 }
 
 
-/* FLOATING BACK TO TOP BUTTON */
+/* ==================================
+   FLOATING BACK TO TOP BUTTON
+================================== */
 
 .back-to-top {
     position: fixed;
-    right: 20px;
-    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+
     width: 56px;
     height: 56px;
-    margin: 0;
-    padding: 0;
-    border-radius: 50%;
-    border: 2px solid #a5b4fc;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: white;
-    font-size: 30px;
-    font-weight: bold;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-    cursor: pointer;
-    z-index: 9999;
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transform: translateY(15px);
-    transition: 0.25s ease;
-}
 
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateY(0);
+    padding: 0;
+    margin: 0;
+
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+
+    border: 2px solid #a5b4fc;
+    border-radius: 50%;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+
+    cursor: pointer;
+    transition: 0.2s;
 }
 
 .back-to-top:hover {
     background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-3px);
+    transform: translateY(-4px);
 }
 
 .back-to-top:active {
-    transform: scale(0.95);
+    transform: scale(0.92);
 }
 
 .back-to-top:focus-visible {
@@ -264,18 +264,9 @@ footer {
 }
 
 
-/* TABLET RESPONSIVE DESIGN */
-
-@media(max-width:850px) {
-
-    .navigation-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-}
-
-
-/* MOBILE RESPONSIVE DESIGN */
+/* ==================================
+   MOBILE RESPONSIVE DESIGN
+================================== */
 
 @media(max-width:600px) {
 
@@ -306,10 +297,10 @@ footer {
 
     .back-to-top {
         right: 14px;
-        bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+        bottom: 18px;
         width: 48px;
         height: 48px;
-        font-size: 26px;
+        font-size: 27px;
     }
 
 }
@@ -320,27 +311,29 @@ footer {
         scroll-behavior: auto;
     }
 
-    .back-to-top,
-    .navigation-button {
+    button,
+    .navigation-button,
+    .back-to-top {
         transition: none;
     }
 
 }
 
 </style>
+
 </head>
 
 <body>
 
 <header id="top">
 
-<h1>NEINAR MINERUSH</h1>
+<h1>CONNECT FOUR</h1>
 
-<p>Explore • Build • Survive</p>
+<p>4 in a Row</p>
 
-<p>Closed Testing — Day 7</p>
+<p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Game Modes, Difficulty, Graphics, Animation &amp; UI</h2>
+<h2>Gameplay &amp; Controls · Two-Player Mode</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -357,16 +350,18 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.minerush"
+href="https://play.google.com/store/apps/details?id=com.meriask.connectfour"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar MineRush on Google Play
+Open Connect Four on Google Play
 
 </a>
 
 
-<!-- QUICK NAVIGATION START -->
+<!-- ==================================
+     SIX QUICK NAVIGATION BUTTONS
+=================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -435,19 +430,19 @@ Open Neinar MineRush on Google Play
 
 <footer>
 
-Neinar MineRush – Explore • Build • Survive | Closed Testing Day 7
+Connect Four – 4 in a Row | Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
 
-<!-- FLOATING BACK TO TOP BUTTON -->
+<!-- FLOATING BACK TO TOP ARROW -->
 
 <button
     type="button"
     id="backToTop"
     class="back-to-top"
     title="Back to Top"
-    aria-label="Scroll back to top">
+    aria-label="Scroll to top of page">
 
     ↑
 
@@ -457,121 +452,108 @@ Neinar MineRush – Explore • Build • Survive | Closed Testing Day 7
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.minerush";
+"https://play.google.com/store/apps/details?id=com.meriask.connectfour";
+
+
+/* ==================================
+   ALL 13 ORIGINAL FEEDBACK DRAFTS
+================================== */
 
 const groups = [
-
-
-// FIRST GROUP — FEEDBACK 1, 2, 3
 
 {
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`The combination of Survival, Creative and Classic Minesweeper modes makes Neinar MineRush an interesting gaming experience. Each mode offers a different style of gameplay, allowing players to explore, build or solve puzzles according to their preferences. The colourful environments and attractive character designs complement the gameplay nicely. I particularly appreciate the variety of activities available within a single game.`,
+`The disc dropping mechanism in Connect Four makes the gameplay interesting and easy to understand. I especially liked the simple column selection controls and the attractive red and yellow discs. The board design makes planning each move convenient. The combination of straightforward controls and strategic challenges provides an enjoyable experience for both beginners and experienced puzzle players.`,
 
-`The isometric voxel graphics give Neinar MineRush a distinctive and attractive appearance. The detailed trees, grassy landscapes, water areas and snowy environments make world exploration visually enjoyable. The combination of purple and cyan interface elements creates a modern gaming atmosphere. Character designs and environmental details work nicely together, making the world feel colourful, engaging and interesting to explore.`,
+`The gravity-based disc movement is a pleasant part of the gameplay experience. The glossy appearance of the discs and their dropping animations give the traditional Connect Four concept a modern presentation. Watching the board gradually fill creates an exciting strategic challenge. Overall, the visual presentation and simple gameplay mechanics make the game enjoyable and engaging.`,
 
-`Survival Mode provides an engaging combination of exploration, resource collection, crafting and survival challenges. Managing resources while discovering different environments adds purpose to the gameplay. The difficulty encourages players to develop their skills gradually. The character animations, environmental graphics and accessible control buttons complement the survival experience, making exploration and resource management interesting activities throughout the game.`
+`I liked the variety of winning possibilities available in Connect Four. Creating horizontal, vertical, and diagonal combinations encourages players to think carefully before placing each disc. Planning moves while blocking the opponent adds an interesting strategic element. The highlighted winning combination also makes understanding the result easier. It is a pleasant game for practicing logical thinking.`
 
 ]
 
 },
-
-
-// SECOND GROUP — FEEDBACK 4, 5
 
 {
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`Creative Mode is an enjoyable addition for players who prefer exploring and building at their own pace. The attractive voxel environments provide a pleasant setting for creative activities. The inventory layout, crafting interface and action buttons have a consistent visual appearance. The combination of creative freedom and colourful graphics gives Neinar MineRush an appealing sandbox gaming experience.`,
+`The Undo and Hint options are useful additions to the classic Connect Four experience. These features can help beginners understand different strategies and learn from their decisions. I appreciate having extra assistance while practicing regular matches. The clearly arranged controls make the gameplay approachable, while the strategic board encourages players to improve their skills over time.`,
 
-`Neinar MineRush mein different biomes explore karna kaafi interesting experience hai. Green forest, snowy areas, trees aur water environments game ko attractive banate hain. World generation ki wajah se exploration mein variety milti hai. Character design aur colourful voxel graphics bhi kaafi appealing hain. Survival aur Creative Mode dono alag gameplay experience provide karte hain, jo game ko interesting banata hai.`
+`The gameplay screen has an attractive and organized appearance. The blue board, colorful discs, player scorecards, and turn indicator work well together visually. I particularly like how the interface keeps attention focused on the main board. The simple presentation makes it convenient to understand the rules, plan moves, and enjoy the competitive nature of the game.`
 
 ]
 
 },
-
-
-// THIRD GROUP — FEEDBACK 6, 7
 
 {
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — Day 3: Gameplay & Controls",
 
 drafts: [
 
-`Game ka purple aur cyan colour combination kaafi premium look deta hai. Joystick, mining button, attack button aur inventory controls ka design attractive hai. Character movement aur environmental animations gameplay ko visually engaging banate hain. Snow aur rain effects world exploration mein variety add karte hain. Overall graphics aur interface ka combination Neinar MineRush ko ek interesting sandbox game banata hai.`,
+`The match result system adds an enjoyable sense of accomplishment to Connect Four. The victory presentation and highlighted winning discs make successful combinations rewarding. Having a dedicated New Game option also makes starting another match convenient. I like the overall concept of repeated strategic challenges, where each new match provides another opportunity to improve decision-making skills.`,
 
-`Mujhe Neinar MineRush ka Classic Minesweeper Mode include karne ka concept kaafi achha laga. Survival aur Creative Mode ke saath puzzle gameplay bhi available hona game ki variety badhata hai. Different challenges players ko apni preference ke according mode choose karne ka option dete hain. Main menu aur colourful graphics bhi game ki overall presentation ko attractive banate hain.`
+`Connect Four offers an interesting combination of classic puzzle mechanics and modern visual design. The disc placement controls, turn indicators, colorful board, and strategic winning combinations make the gameplay appealing. I also appreciate the availability of helpful controls such as Undo and Hint in regular matches. It is an entertaining concept for short gaming sessions and logical thinking practice.`
 
 ]
 
 },
-
-
-// FOURTH GROUP — FEEDBACK 8, 9
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`Neinar MineRush के रंगीन 2.5D वॉक्सेल ग्राफिक्स गेम को एक आकर्षक पहचान देते हैं। हरे-भरे जंगल, बर्फीले क्षेत्र, पेड़, पानी और अलग-अलग प्राकृतिक वातावरण देखने में सुंदर लगते हैं। कैरेक्टर का डिजाइन और गेम के रंगों का संयोजन भी अच्छा है। अलग-अलग क्षेत्रों की खोज करने का अनुभव गेमप्ले में विविधता और रोमांच जोड़ता है।`,
+`The local two-player mode is one of the most appealing features of Connect Four. Playing against another person on the same device creates a fun competitive experience without requiring complicated multiplayer arrangements. Taking turns placing red and yellow discs encourages both players to plan their strategies carefully. This mode is especially suitable for enjoying quick matches with friends or family members.`,
 
-`इस गेम में सर्वाइवल, क्रिएटिव और क्लासिक माइनस्वीपर मोड का संयोजन काफी दिलचस्प है। प्रत्येक मोड खिलाड़ियों को अलग प्रकार का अनुभव प्रदान करता है। सर्वाइवल मोड में संसाधन जुटाने और चुनौतियों का सामना करने का अवसर मिलता है, जबकि क्रिएटिव मोड निर्माण और खोज के लिए अच्छा विकल्प है। अलग-अलग गेम मोड गेम को अधिक मनोरंजक बनाते हैं।`
+`I like the clear distinction between the red and yellow players in Two-Player Mode. The different disc colors and visible turn indicator make following the progress of a match straightforward. The organized board layout helps both players focus on their next moves. This simple approach provides an enjoyable experience while maintaining the strategic challenge of the traditional game.`
 
 ]
 
 },
-
-
-// FIFTH GROUP — FEEDBACK 10, 11
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`गेम में बारिश, बर्फ और दिन-रात के बदलाव जैसे पर्यावरणीय प्रभाव दुनिया को अधिक जीवंत बनाते हैं। कैरेक्टर डिजाइन, पेड़ों की बनावट और प्राकृतिक क्षेत्रों के ग्राफिक्स आकर्षक हैं। जॉयस्टिक और एक्शन बटन का रंगीन डिजाइन गेम की थीम से मेल खाता है। इन्वेंट्री और क्राफ्टिंग इंटरफेस भी गेम की समग्र प्रस्तुति को बेहतर बनाते हैं।`,
+`The score tracking feature is a nice addition to the local multiplayer experience. Displaying red wins, yellow wins, and draws allows players to follow their competition across multiple rounds. I appreciate the organized presentation of these details above the game board. It creates an interesting reason to play additional matches and improve strategies against friends and family.`,
 
-`The inventory and crafting interfaces have an attractive visual style that complements the overall theme of Neinar MineRush. Resource categories, equipment slots and tool designs help present the available items in an organised manner. The purple borders and cyan highlights give the interface a distinctive appearance. These features add depth to the exploration, resource collection and crafting experience.`
+`Two-Player Mode makes Connect Four particularly interesting because both participants can develop their own strategies. Players must carefully balance creating winning combinations with preventing their opponent from connecting four discs. The combination of horizontal, vertical, and diagonal opportunities adds variety to each match. I like how such a simple concept can encourage thoughtful and competitive gameplay.`
 
 ]
 
 },
 
-
-// SIXTH GROUP — FEEDBACK 12, 13
-
 {
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — Day 5: Two-Player Mode",
 
 drafts: [
 
-`Neinar MineRush ka visual environment aur audio presentation game ki adventure theme ko complement karte hain. Background music, sound effects, weather changes aur colourful landscapes exploration ko engaging banate hain. Snowy environments aur green forest areas ka visual difference bhi attractive hai. Character design aur premium interface elements milkar game ko ek distinctive aur enjoyable gaming experience dete hain.`,
+`The option to start another match makes the two-player experience more convenient and enjoyable. Friends can challenge each other repeatedly, experiment with different strategies, and compare their results. The attractive board and easily distinguishable player colors complement the competitive gameplay. I particularly appreciate the simple approach to multiplayer gaming on a single mobile device.`,
 
-`Neinar MineRush offers an appealing combination of sandbox exploration, survival challenges, creative building and classic puzzle gameplay. The colourful voxel graphics, character designs, different biomes and weather effects provide an attractive visual experience. The inventory, crafting menus and action controls complement the overall gaming theme. Having multiple gameplay styles within one game makes its concept particularly interesting and enjoyable.`
+`Connect Four is an appealing strategy game for spending time with friends and family. The local Two-Player Mode offers an opportunity to enjoy friendly competition while developing logical thinking and planning skills. The colorful discs, attractive board, visible player turns, and score tracking create a well-organized experience. It is a simple yet engaging concept for players of different skill levels.`
 
 ]
 
@@ -580,7 +562,34 @@ drafts: [
 ];
 
 
-// COPY FUNCTION
+/* ==================================
+   BACK TO TOP FUNCTION
+================================== */
+
+const backToTop = document.getElementById("backToTop");
+
+backToTop.addEventListener("click", () => {
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+
+        top: 0,
+
+        left: 0,
+
+        behavior: reducedMotion ? "auto" : "smooth"
+
+    });
+
+});
+
+
+/* ==================================
+   COPY FUNCTION
+================================== */
 
 async function copyFeedback(value) {
 
@@ -641,21 +650,21 @@ async function copyFeedback(value) {
 }
 
 
-// CREATE FEEDBACK CARDS
+/* ==================================
+   CREATE ALL FEEDBACK CARDS
+================================== */
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+// CONTINUOUS NUMBERING FROM 1 TO 13
 
 let feedbackNumber = 0;
 
-groups.forEach((group, g) => {
+groups.forEach((group) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
-    // NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -663,7 +672,7 @@ groups.forEach((group, g) => {
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft, i) => {
+    group.drafts.forEach((draft) => {
 
         feedbackNumber++;
 
@@ -682,8 +691,11 @@ groups.forEach((group, g) => {
         area.value = draft.trim();
 
         area.setAttribute(
+
             "aria-label",
+
             "Edit Feedback " + feedbackNumber
+
         );
 
 
@@ -730,6 +742,8 @@ groups.forEach((group, g) => {
         status.setAttribute("aria-live", "polite");
 
 
+        /* WORD COUNTER */
+
         function update() {
 
             const value = area.value.trim();
@@ -769,7 +783,7 @@ groups.forEach((group, g) => {
         confirm.addEventListener("change", update);
 
 
-        // COPY AND OPEN GOOGLE PLAY
+        /* COPY FEEDBACK AND OPEN GOOGLE PLAY */
 
         button.addEventListener("click", async () => {
 
@@ -840,8 +854,6 @@ groups.forEach((group, g) => {
 
             } else {
 
-                button.disabled = false;
-
                 button.textContent =
 
                     "Copy Feedback & Open Play Store";
@@ -855,6 +867,8 @@ groups.forEach((group, g) => {
                 area.focus();
 
                 area.select();
+
+                update();
 
             }
 
@@ -885,69 +899,8 @@ groups.forEach((group, g) => {
 
 });
 
-
-// FLOATING BACK TO TOP FUNCTIONALITY
-
-const backToTop = document.getElementById("backToTop");
-
-
-// SHOW ARROW WHEN USER SCROLLS DOWN
-
-function updateBackToTop() {
-
-    if (window.scrollY > 200) {
-
-        backToTop.classList.add("show");
-
-    } else {
-
-        backToTop.classList.remove("show");
-
-    }
-
-}
-
-
-// DETECT PAGE SCROLL
-
-window.addEventListener(
-
-    "scroll",
-
-    updateBackToTop,
-
-    { passive: true }
-
-);
-
-
-// SCROLL DIRECTLY TO PAGE TOP
-
-backToTop.addEventListener("click", () => {
-
-    const reduceMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reduceMotion ? "instant" : "smooth"
-
-    });
-
-});
-
-
-// INITIAL ARROW VISIBILITY
-
-updateBackToTop();
-
-
 </script>
 
 </body>
+
 </html>
