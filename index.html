@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Worm Arena - Day 3 &amp; Day 5 Feedback</title>
+<title>Neinar Car Jam - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -172,7 +172,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 12px;
 }
 
@@ -212,49 +212,6 @@ footer {
 }
 
 
-/* FLOATING BACK TO TOP ARROW */
-
-.back-to-top {
-    position: fixed;
-    right: 20px;
-    bottom: 25px;
-    bottom: calc(25px + env(safe-area-inset-bottom, 0px));
-    width: 56px;
-    height: 56px;
-    padding: 0;
-    margin: 0;
-    border: 2px solid #a5b4fc;
-    border-radius: 50%;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: #ffffff;
-    font-size: 30px;
-    font-weight: bold;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 9999;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-    transition: 0.2s;
-}
-
-.back-to-top:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-4px);
-}
-
-.back-to-top:active {
-    transform: scale(0.95);
-}
-
-.back-to-top:focus-visible {
-    outline: 3px solid #fbbf24;
-    outline-offset: 3px;
-}
-
-
-/* MOBILE RESPONSIVE DESIGN */
-
 @media(max-width:600px) {
 
     main {
@@ -282,29 +239,12 @@ footer {
         font-size: 16px;
     }
 
-    .back-to-top {
-        right: 12px;
-        bottom: 18px;
-        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-        width: 48px;
-        height: 48px;
-        font-size: 26px;
-    }
-
 }
 
 @media(prefers-reduced-motion: reduce) {
 
     html {
         scroll-behavior: auto;
-    }
-
-    .back-to-top {
-        transition: none;
-    }
-
-    .navigation-button {
-        transition: none;
     }
 
 }
@@ -314,15 +254,17 @@ footer {
 
 <body>
 
-<header id="page-top">
+<header>
 
-<h1>NEINAR WORM ARENA</h1>
+<h1>NEINAR CAR JAM</h1>
 
-<p>Snake IO — Eat, Grow, Rule</p>
+<p>Bus Escape</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Graphics &amp; Visual Experience</h2>
+<h2>Gameplay, Controls, Graphics &amp; UI/UX</h2>
+
+<p>V16 — Version 1.1.1 (4)</p>
 
 <p>13 Feedback Drafts</p>
 
@@ -339,11 +281,11 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.wormarena"
+href="https://play.google.com/store/apps/details?id=com.neinar.carjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Worm Arena on Google Play
+Open Neinar Car Jam on Google Play
 
 </a>
 
@@ -360,7 +302,7 @@ Open Neinar Worm Arena on Google Play
 
             FIRST ↓
 
-            <span>Feedback 1 - 3</span>
+            <span>Feedback 1 - 4</span>
 
         </a>
 
@@ -368,7 +310,7 @@ Open Neinar Worm Arena on Google Play
 
             SECOND ↓
 
-            <span>Feedback 4 - 5</span>
+            <span>Feedback 5 - 7</span>
 
         </a>
 
@@ -376,7 +318,7 @@ Open Neinar Worm Arena on Google Play
 
             THIRD ↓
 
-            <span>Feedback 6 - 7</span>
+            <span>Feedback 8 - 10</span>
 
         </a>
 
@@ -384,23 +326,7 @@ Open Neinar Worm Arena on Google Play
 
             FOURTH ↓
 
-            <span>Feedback 8 - 9</span>
-
-        </a>
-
-        <a href="#fifth" class="navigation-button">
-
-            FIFTH ↓
-
-            <span>Feedback 10 - 11</span>
-
-        </a>
-
-        <a href="#sixth" class="navigation-button">
-
-            SIXTH ↓
-
-            <span>Feedback 12 - 13</span>
+            <span>Feedback 11 - 13</span>
 
         </a>
 
@@ -417,29 +343,17 @@ Open Neinar Worm Arena on Google Play
 
 <footer>
 
-Neinar Worm Arena – Snake IO | Closed Testing Day 3 &amp; Day 5
+Neinar Car Jam – Bus Escape |
+Closed Testing Day 3 &amp; Day 5 |
+V16 (1.1.1)
 
 </footer>
-
-
-<!-- FLOATING BACK TO TOP BUTTON -->
-
-<button
-    type="button"
-    id="backToTop"
-    class="back-to-top"
-    title="Back to Top"
-    aria-label="Back to Top">
-
-    ↑
-
-</button>
-
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.wormarena";
+"https://play.google.com/store/apps/details?id=com.neinar.carjam";
+
 
 const groups = [
 
@@ -451,11 +365,13 @@ name: "FIRST — English",
 
 drafts: [
 
-`The joystick controls in Neinar Worm Arena feel comfortable and easy to understand. Moving the worm in different directions makes collecting food and avoiding other worms enjoyable. I particularly liked the compact gameplay interface because it provides more space to observe the arena. The colorful graphics and smooth worm movement create an engaging and entertaining arcade experience.`,
+`The gameplay of Neinar Car Jam is enjoyable and engaging. The vehicle movement feels natural, and the tap controls are easy to understand. Matching passengers with the correct vehicle colors makes every puzzle interesting. The Emerald Fresh theme gives the game a clean and refreshing appearance. The combination of attractive graphics and strategic gameplay creates an entertaining puzzle experience.`,
 
-`I really liked the updated gameplay layout of Neinar Worm Arena. The smaller score panel and removal of the large leaderboard provide a much clearer view of the arena. It is easier to observe nearby worms and colorful food particles. The joystick and speed boost buttons are conveniently positioned, making the overall gameplay experience more comfortable and enjoyable.`,
+`The visual design of the cars, vans, and buses is impressive. The different vehicle colors make the parking area attractive and help players identify matching passengers easily. The detailed vehicle graphics give the game a premium appearance. I particularly like the combination of colorful vehicles, stylish buttons, and the refreshing green theme, which makes the overall gaming experience visually enjoyable.`,
 
-`The speed boost feature adds an exciting element to Neinar Worm Arena. It makes moving around the arena and escaping nearby enemy worms more interesting. I appreciate the simple joystick controls and the attractive orange boost button. The colorful food particles and detailed worm designs complement the gameplay nicely, creating a visually appealing and entertaining experience.`
+`The tap controls are simple and user-friendly, making the game easy to learn. Selecting vehicles and planning their movement provides an interesting strategic challenge. The pickup parking slots add another enjoyable element to the gameplay. The interface is well organized, and the colorful icons make different functions easy to recognize. Overall, the controls and gameplay design work nicely together.`,
+
+`The passenger color-matching system is one of the most interesting features of this game. Choosing the correct vehicles according to the passenger queue encourages careful planning and strategic thinking. The colorful passenger graphics make matching easier and more enjoyable. The parking board layout is attractive, and the combination of different vehicle types keeps the puzzle experience fresh and entertaining.`
 
 ]
 
@@ -469,9 +385,11 @@ name: "SECOND — English",
 
 drafts: [
 
-`The three-dimensional worm graphics are one of my favorite aspects of Neinar Worm Arena. The segmented bodies, colorful designs, expressive eyes, and realistic-looking shadows give each worm an attractive appearance. The dark arena background makes the characters stand out clearly. I also liked how the worm changes direction while maintaining its distinctive shape during gameplay.`,
+`The Emerald Fresh theme gives Neinar Car Jam a modern and refreshing look. The green color combination, shiny buttons, and clean interface create an attractive visual experience. The colorful cars and passenger graphics complement the background nicely. Navigation is straightforward, and the gameplay screen presents important information clearly. The overall design feels welcoming and suitable for a casual puzzle game.`,
 
-`Collecting colorful food particles and watching the worm grow is an enjoyable part of Neinar Worm Arena. The glowing food items are easy to recognize against the dark arena background. The growth system provides a satisfying sense of progression during each round. Combined with the simple movement controls and attractive graphics, this makes the gameplay engaging and rewarding.`
+`The parking board is designed in an interesting and visually appealing way. Different vehicle arrangements encourage players to think carefully before making their next move. The pickup parking slots and passenger queue are clearly presented, making the gameplay easier to understand. The colorful vehicles and attractive background create a pleasant gaming environment that makes solving parking puzzles enjoyable and rewarding.`,
+
+`The vehicle movement and animation effects make the gameplay more engaging. Watching vehicles leave the parking area and interact with the passenger queue adds excitement to each puzzle. The combination of attractive vehicle graphics and simple tap controls creates an enjoyable experience. The animations complement the overall game design and make the process of completing parking challenges feel more satisfying.`
 
 ]
 
@@ -481,13 +399,15 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — English & Hinglish",
+name: "THIRD — English",
 
 drafts: [
 
-`The new compact gameplay HUD makes Neinar Worm Arena look cleaner and more organized. The score, mass, survival time, and knockout information are displayed without occupying unnecessary screen space. I particularly appreciate the removal of the large leaderboard panel. The improved arena visibility allows players to concentrate more on movement, food collection, and avoiding other worms.`,
+`The shiny buttons and colorful icons give Neinar Car Jam a stylish and premium appearance. The interface makes important gameplay options easy to identify without unnecessary complexity. I like how the buttons match the Emerald Fresh theme and complement the detailed vehicle graphics. The organized layout provides a comfortable gaming experience while keeping the focus on solving interesting parking puzzles.`,
 
-`Neinar Worm Arena ka graphical design mujhe kaafi attractive laga. Colorful worms, glowing food particles aur dark arena background ka combination bahut accha hai. Worm bodies par lighting aur shadow effects game ko premium appearance dete hain. Compact controls ki wajah se gameplay screen bhi clean lagti hai. Overall graphics aur gameplay presentation ka experience enjoyable hai.`
+`The variety of twelve vehicle colors adds an attractive visual element to the game. Different colored cars, vans, and buses make passenger matching interesting and encourage players to plan their moves carefully. The vehicle designs are appealing, and the colorful parking board creates a lively atmosphere. This combination of visual variety and strategic gameplay makes the puzzles entertaining and engaging.`,
+
+`The pickup parking slot system adds an enjoyable strategic challenge to Neinar Car Jam. Players need to consider passenger colors and available parking spaces before selecting vehicles. This makes the gameplay more thoughtful and interesting. The clearly arranged slots, colorful passenger graphics, and attractive vehicle designs help players understand the puzzle mechanics while enjoying the premium visual presentation of the game.`
 
 ]
 
@@ -501,71 +421,17 @@ name: "FOURTH — English",
 
 drafts: [
 
-`The survival gameplay in Neinar Worm Arena feels interesting because players need to pay attention to nearby worms while collecting food. The collision mechanic adds a strategic challenge and encourages careful movement. The compact score panel and improved screen visibility help players observe their surroundings. Colorful enemy worms and attractive animations make each round visually engaging.`,
+`Completing parking puzzles in Neinar Car Jam provides a satisfying gaming experience. The combination of vehicle selection, passenger matching, and parking space management makes every successful solution feel rewarding. The attractive graphics and colorful animations add enjoyment to the gameplay. The simple controls and organized interface make the game approachable while still offering interesting opportunities for planning and problem-solving.`,
 
-`I appreciate the compact mini map included in Neinar Worm Arena. Its position in the upper-right corner keeps it accessible without covering too much of the gameplay area. The joystick, pause button, and speed boost controls are arranged conveniently. Together with the colorful arena graphics, these design choices make the gameplay interface feel organized and easy to understand.`
+`The user interface of Neinar Car Jam looks clean, modern, and well organized. The Emerald Fresh theme creates a pleasant atmosphere, while the colorful vehicles and shiny icons make the gameplay screen attractive. Important elements such as the passenger queue and pickup slots are easy to identify. The straightforward navigation and accessible controls contribute to an enjoyable casual gaming experience.`,
 
-]
-
-},
-
-{
-
-id: "fifth",
-
-name: "FIFTH — English & Hinglish",
-
-drafts: [
-
-`The worm animations and character designs give Neinar Worm Arena an entertaining visual identity. I liked the expressive eyes, rounded body segments, and different worm colors. The movement animations make exploring the arena enjoyable, while the glowing food particles add visual excitement. The combination of character graphics and simple controls creates a pleasant arcade gaming experience.`,
-
-`Neinar Worm Arena ka updated full-screen gameplay layout mujhe bahut accha laga. Ab arena mein worms aur food particles dekhne ke liye zyada jagah milti hai. Joystick aur boost button ka compact design bhi convenient hai. Colorful 3D worms, glowing effects aur dark background game ko attractive banate hain. Overall gameplay interface pehle se zyada organized lagta hai.`
-
-]
-
-},
-
-{
-
-id: "sixth",
-
-name: "SIXTH — English",
-
-drafts: [
-
-`The visual quality of Neinar Worm Arena is appealing, especially the combination of bright worm colors and the dark grid-based arena. The shadows beneath the worms create a nice sense of depth, while the glowing food particles make the environment lively. I also appreciate the clean interface and compact controls, which allow the colorful gameplay graphics to remain clearly visible.`,
-
-`My experience exploring the gameplay and graphics of Neinar Worm Arena was enjoyable. The combination of joystick movement, speed boost, food collection, worm growth, and survival challenges makes the game interesting. I particularly liked the colorful three-dimensional characters, glowing particles, and compact gameplay interface. These features work together to create an attractive and entertaining arcade gaming experience.`
+`Neinar Car Jam offers an enjoyable combination of strategic parking puzzles and attractive visual design. The tap controls, passenger color matching, and vehicle exit mechanics create an interesting gameplay experience. The detailed cars, vans, buses, and colorful passenger graphics give the game a distinctive appearance. The premium theme, stylish buttons, and animations complement the puzzle mechanics and make the overall experience entertaining.`
 
 ]
 
 }
 
 ];
-
-
-// BACK TO TOP FUNCTION
-
-const backToTopButton =
-document.getElementById("backToTop");
-
-backToTopButton.addEventListener("click", () => {
-
-    const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reducedMotion ? "auto" : "smooth"
-
-    });
-
-});
 
 
 // COPY FUNCTION
@@ -633,9 +499,11 @@ async function copyFeedback(value) {
 
 const root = document.getElementById("feedback");
 
+
 // CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
+
 
 groups.forEach((group, g) => {
 
@@ -650,6 +518,7 @@ groups.forEach((group, g) => {
     heading.className = "feedback-heading";
 
     root.appendChild(heading);
+
 
     group.drafts.forEach((draft, i) => {
 
@@ -742,7 +611,6 @@ groups.forEach((group, g) => {
             confirm.checked = false;
 
             button.textContent =
-
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -768,7 +636,6 @@ groups.forEach((group, g) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -781,7 +648,6 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -810,7 +676,6 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -818,7 +683,6 @@ groups.forEach((group, g) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -831,13 +695,11 @@ groups.forEach((group, g) => {
                 button.disabled = false;
 
                 button.textContent =
-
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -864,6 +726,7 @@ groups.forEach((group, g) => {
             status
 
         );
+
 
         root.appendChild(card);
 
