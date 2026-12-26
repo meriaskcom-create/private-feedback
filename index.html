@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Prism Pulse - Day 3 &amp; Day 5 Feedback</title>
+<title>SKY HOP - Day 3, 5 & 7 Feedback</title>
 
 <style>
 
@@ -148,14 +147,14 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px 25px 85px;
+    padding: 25px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
 /* =========================================
-   SIX QUICK NAVIGATION BUTTONS
+   QUICK NAVIGATION - 6 BUTTONS
 ========================================= */
 
 .quick-navigation {
@@ -216,45 +215,71 @@ footer {
 
 
 /* =========================================
-   FLOATING BACK TO TOP ARROW
+   FLOATING BACK TO TOP BUTTON
 ========================================= */
 
-#backToTop {
+.back-to-top {
     position: fixed;
-    right: 20px;
     bottom: 25px;
-    width: 52px;
-    height: 52px;
-    padding: 0;
-    margin: 0;
+    right: 25px;
+    z-index: 9999;
+
+    width: 58px;
+    height: 58px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: #ffffff;
-    border: 2px solid #a78bfa;
+
+    padding: 0;
+    margin: 0;
+
+    border: 2px solid #6ee7b7;
     border-radius: 50%;
-    font-size: 30px;
+
+    background: linear-gradient(135deg,#059669,#10b981);
+    color: #ffffff;
+
+    font-size: 32px;
     font-weight: bold;
     line-height: 1;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
+
     cursor: pointer;
-    z-index: 9999;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
-    transition: 0.2s;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.25s,
+        visibility 0.25s,
+        transform 0.25s,
+        background 0.25s;
 }
 
-#backToTop:hover {
-    background: #6d28d9;
-    transform: translateY(-3px);
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
 }
 
-#backToTop:active {
-    transform: scale(0.95);
+.back-to-top:hover {
+    background: linear-gradient(135deg,#047857,#059669);
+    transform: translateY(-4px);
 }
 
-#backToTop:focus-visible {
-    outline: 3px solid #22d3ee;
-    outline-offset: 3px;
+.back-to-top:active {
+    transform: scale(0.92);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 4px;
 }
 
 
@@ -289,12 +314,12 @@ footer {
         font-size: 16px;
     }
 
-    #backToTop {
-        right: 14px;
-        bottom: 20px;
-        width: 48px;
-        height: 48px;
-        font-size: 27px;
+    .back-to-top {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        right: 15px;
+        font-size: 28px;
     }
 
     footer {
@@ -309,9 +334,8 @@ footer {
         scroll-behavior: auto;
     }
 
-    button,
-    .navigation-button,
-    #backToTop {
+    .back-to-top,
+    .navigation-button {
         transition: none;
     }
 
@@ -322,19 +346,19 @@ footer {
 
 <body>
 
-<header id="pageTop">
+<header id="page-top">
 
-<h1>NEINAR PRISM PULSE</h1>
+<h1>SKY HOP</h1>
 
-<p>Match Colors. Feel the Pulse.</p>
+<p>Neinar Games</p>
 
-<p>Version V26 (1.0.1)</p>
+<p>Closed Testing — Day 3, Day 5 &amp; Day 7</p>
 
-<p>Closed Testing — Day 3 &amp; Day 5</p>
+<h2>UI, Graphics &amp; Design</h2>
 
-<h2>Controls &amp; Core Gameplay</h2>
+<h2>Gameplay &amp; Controls</h2>
 
-<h2>Graphics, Animation &amp; Audio</h2>
+<h2>Game Modes &amp; Adventure Levels</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -346,17 +370,16 @@ footer {
 
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-problems experienced during gameplay testing.
+results before submitting private feedback.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.prismpulse"
+href="https://play.google.com/store/apps/details?id=com.neinar.skyhop"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Prism Pulse on Google Play
+Open SKY HOP on Google Play
 
 </a>
 
@@ -430,167 +453,133 @@ Open Neinar Prism Pulse on Google Play
 
 </main>
 
-
 <footer>
 
-Neinar Prism Pulse | V26 (1.0.1) | Closed Testing Day 3 &amp; Day 5
+SKY HOP – Neinar Games | Closed Testing Day 3, 5 &amp; 7
 
 </footer>
 
 
-<!-- FLOATING BACK TO TOP BUTTON -->
+<!-- =====================================
+     FLOATING BACK TO TOP BUTTON
+====================================== -->
 
 <button
-    id="backToTop"
     type="button"
+    id="backToTop"
+    class="back-to-top"
     title="Back to Top"
-    aria-label="Back to Top">
-
+    aria-label="Back to Top"
+>
     ↑
-
 </button>
 
 
 <script>
 
-
-// =========================================
-// GOOGLE PLAY STORE LINK
-// =========================================
-
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.prismpulse";
+"https://play.google.com/store/apps/details?id=com.neinar.skyhop";
 
 
-// =========================================
-// ALL 13 FEEDBACKS IN SIX GROUPS
-// =========================================
+/* =========================================
+   ALL 13 FEEDBACKS - 6 GROUPS
+========================================= */
 
 const groups = [
-
-
-// =========================================
-// FIRST — FEEDBACK 1, 2, 3
-// =========================================
 
 {
 
 id: "first",
 
-name: "FIRST — Controls & V26 Gameplay Improvements",
+name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The updated ball controls in Neinar Prism Pulse feel much more comfortable and enjoyable. The jumping mechanism provides better control over the ball, making it easier to approach obstacles and understand the correct timing. The colorful graphics and attractive ring designs make every challenge visually interesting. The combination of balanced movement and beautiful animations creates an engaging arcade gaming experience.`,
+`The colorful graphics and premium 2.5D visual style make SKY HOP look attractive and enjoyable. The character designs are creative, and the different world backgrounds add variety to the game. I particularly like the gaming buttons, icons, and animations. The overall interface feels well organized, making it easy to explore different features and start playing.`,
 
-`Neinar Prism Pulse offers an enjoyable gameplay experience with responsive tap controls and colorful obstacles. Controlling the ball feels natural, and the jumping mechanism makes the gameplay interesting. The neon graphics complement the arcade environment beautifully. I particularly appreciate the combination of attractive visual effects, smooth movement, and straightforward controls, which makes the game enjoyable for casual players.`,
+`The jumping mechanics in SKY HOP are enjoyable and make the gameplay interesting. Character movement and platform landing require good timing, which adds a satisfying challenge. The touch controls are easy to understand, and the upward camera movement creates a nice sense of progression. The pause and resume options are also useful during longer gaming sessions.`,
 
-`The V26 update of Neinar Prism Pulse provides a more approachable gameplay experience for beginners. The balanced ball movement and improved obstacle designs make the early challenges easier to understand. The colorful rings look attractive, and the gameplay encourages players to improve their timing gradually. The updated mechanics and vibrant visual presentation make the game more entertaining and enjoyable.`
+`I really like the concept of Adventure Mode in SKY HOP. Having 200 adventure levels gives players plenty of content to explore. The level selection system, adventure map, and different objectives make progression more interesting. Unlocking new levels provides motivation to continue playing, while the increasing difficulty adds excitement and encourages players to improve their jumping skills.`
 
 ]
 
 },
-
-
-// =========================================
-// SECOND — FEEDBACK 4, 5
-// =========================================
 
 {
 
 id: "second",
 
-name: "SECOND — Ring Rotation & Color Matching",
+name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`The colorful rotating rings are one of my favorite features of Neinar Prism Pulse. Their attractive designs and balanced movement make the color matching challenges interesting. The ball controls complement the obstacle mechanics nicely, while the neon graphics create an exciting arcade atmosphere. The combination of timing, concentration, and colorful animations makes each gameplay session engaging and rewarding.`,
+`SKY HOP has a charming visual style with attractive characters and colorful environments. The character animations give the game personality, while the platform designs complement the different worlds nicely. I appreciate the attention given to buttons, icons, and visual effects. These graphical elements make the overall gaming experience feel more engaging and entertaining for casual players.`,
 
-`I enjoyed the creative color matching concept in Neinar Prism Pulse. Matching the ball with the correct obstacle color provides an interesting challenge that encourages concentration and timing. The vibrant color combinations make the gameplay visually appealing and easy to understand. The smooth ball movement, attractive backgrounds, and colorful effects work together to create a refreshing arcade puzzle experience.`
+`Endless Mode is an interesting feature because it allows players to keep jumping and challenge their previous scores. The changing platform arrangements make each attempt feel different. Character movement, jumping timing, and platform selection create an enjoyable combination of skill and strategy. The mode is particularly suitable for quick gaming sessions and improving personal high scores.`
 
 ]
 
 },
-
-
-// =========================================
-// THIRD — FEEDBACK 6, 7
-// =========================================
 
 {
 
 id: "third",
 
-name: "THIRD — Ball Movement & Collision",
+name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`The ball movement and gravity mechanics in Neinar Prism Pulse create an interesting gameplay experience. The balanced jumping controls help players understand how to approach different obstacles. I appreciate the colorful environment and attractive animations that accompany the movement of the ball. The combination of physics, timing, and color matching makes the game entertaining while encouraging players to develop their skills.`,
+`The Daily Challenge and Time Rush modes provide an enjoyable alternative to regular gameplay. Daily objectives give players something new to attempt, while Time Rush adds excitement through time based challenges. I like having multiple gameplay options within the same game. These modes encourage players to return regularly and improve their performance through different types of challenges.`,
 
-`Neinar Prism Pulse provides an engaging challenge through its color matching and obstacle collision mechanics. The gameplay encourages players to improve their timing and carefully control the ball. The game over and restart features make it convenient to attempt challenges again. I also enjoyed the colorful particle effects and attractive animations, which add excitement to the overall arcade experience.`
+`The gaming interface of SKY HOP looks colorful, creative, and suitable for a casual jumping game. The buttons and icons are easy to recognize, and the home screen presents the available modes clearly. I particularly appreciate the visual presentation of the character selection and gameplay screens. The interface makes exploring the game straightforward and enjoyable.`
 
 ]
 
 },
-
-
-// =========================================
-// FOURTH — FEEDBACK 8, 9
-// =========================================
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Neon Graphics & Animations",
+name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`The neon graphics in Neinar Prism Pulse create a beautiful and modern arcade gaming environment. The glowing rings, colorful ball designs, and vibrant backgrounds complement each other very well. I particularly like how the visual presentation makes the color matching concept more interesting. The attractive animations and creative obstacle designs give the game a distinctive appearance and an enjoyable atmosphere.`,
+`The platform jumping system is one of the most interesting parts of SKY HOP. Timing each movement and choosing the next platform makes the gameplay engaging. The combination of jumping physics, character movement, and camera progression creates a satisfying challenge. Different platform arrangements encourage players to concentrate and develop better control over their character with practice.`,
 
-`The animations and particle effects in Neinar Prism Pulse make the gameplay visually exciting. The colorful effects during ball movement and obstacle interactions add personality to the game. I appreciate the attention given to the glowing visuals and animated elements. These features complement the responsive controls and color matching challenges, creating an attractive and entertaining arcade gaming experience.`
+`The adventure level progression is an appealing feature of SKY HOP. Different objectives and increasing difficulty provide players with opportunities to develop their skills gradually. The level unlocking system creates a sense of achievement, while the next level option encourages continued gameplay. Having a large collection of adventure levels makes the game suitable for longer term entertainment.`
 
 ]
 
 },
-
-
-// =========================================
-// FIFTH — FEEDBACK 10, 11
-// =========================================
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Backgrounds, Music & Sound Effects",
+name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Neinar Prism Pulse features attractive backgrounds and creative obstacle designs that make the gameplay visually engaging. The combination of bright neon colors and darker backgrounds creates a pleasant contrast. The colorful rings and ball designs suit the arcade theme nicely. I enjoyed the overall visual presentation, which makes the different challenges interesting and encourages players to continue exploring the game.`,
+`The different world backgrounds give SKY HOP a refreshing and colorful appearance. Each environment contributes to the adventurous atmosphere, while the character designs and platform graphics fit the overall theme nicely. The animations and visual effects make jumping more entertaining. I appreciate the bright graphical presentation, which gives the game a cheerful and appealing identity.`,
 
-`The background music and sound effects in Neinar Prism Pulse complement its colorful arcade gameplay nicely. The audio feedback adds excitement to ball movement, color matching, and obstacle interactions. The combination of attractive graphics, animated effects, and enjoyable sounds creates an engaging gaming atmosphere. I appreciate how the audio elements contribute to the overall presentation and entertainment value of the game.`
+`The pause, resume, and restart features are useful additions to SKY HOP. They give players more flexibility during gameplay and make it convenient to attempt a challenge again. The gameplay interface presents important controls clearly, while the jumping mechanics keep the experience entertaining. I also appreciate the combination of straightforward controls and increasingly challenging platform arrangements.`
 
 ]
 
 },
 
-
-// =========================================
-// SIXTH — FEEDBACK 12, 13
-// =========================================
-
 {
 
 id: "sixth",
 
-name: "SIXTH — Vibration & Overall Experience",
+name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Neinar Prism Pulse offers an interesting combination of colorful visuals, responsive controls, and audio feedback. The sound effects and vibration features add another dimension to the gameplay experience. The glowing obstacles and animated ball movement make the challenges visually attractive. I particularly enjoy the combination of timing based gameplay and creative presentation, which makes the game engaging and enjoyable.`,
+`Having Endless, Adventure, Daily Challenge, and Time Rush modes makes SKY HOP an interesting casual game. Each mode offers a different reason to play, whether it is improving a high score, completing objectives, or progressing through adventure levels. The variety of gameplay options adds replay value and gives players the freedom to choose their preferred challenge.`,
 
-`The combination of improved gameplay mechanics and vibrant neon graphics makes Neinar Prism Pulse an enjoyable arcade game. The ball controls, rotating obstacles, color matching challenges, and attractive animations work together to create an engaging experience. The sound effects and colorful particle animations add excitement to each attempt. The V26 gameplay improvements provide a promising experience for both beginners and experienced players.`
+`SKY HOP offers an enjoyable combination of colorful graphics, creative characters, interesting jumping mechanics, and multiple gameplay modes. The adventure map and level progression provide long term goals, while Endless Mode and Daily Challenge offer opportunities for regular entertainment. The attractive interface, visual effects, and straightforward controls contribute to a pleasant casual gaming experience with plenty of variety.`
 
 ]
 
@@ -599,9 +588,9 @@ drafts: [
 ];
 
 
-// =========================================
-// COPY FEEDBACK FUNCTION
-// =========================================
+/* =========================================
+   COPY FEEDBACK FUNCTION
+========================================= */
 
 async function copyFeedback(value) {
 
@@ -662,9 +651,9 @@ async function copyFeedback(value) {
 }
 
 
-// =========================================
-// CREATE ALL FEEDBACK CARDS
-// =========================================
+/* =========================================
+   CREATE FEEDBACK CARDS
+========================================= */
 
 const root = document.getElementById("feedback");
 
@@ -680,7 +669,8 @@ groups.forEach((group) => {
 
     heading.textContent = group.name;
 
-    // QUICK NAVIGATION TARGET ID
+
+    // NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -693,20 +683,15 @@ groups.forEach((group) => {
 
         feedbackNumber++;
 
-
         const card = document.createElement("section");
 
         card.className = "card";
 
 
-        // FEEDBACK TITLE
-
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
-
-        // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
@@ -717,8 +702,6 @@ groups.forEach((group) => {
             "Edit Feedback " + feedbackNumber
         );
 
-
-        // AUTOMATIC WORD COUNTER
 
         const counter = document.createElement("small");
 
@@ -749,16 +732,13 @@ groups.forEach((group) => {
         );
 
 
-        // COPY AND OPEN PLAY STORE BUTTON
-
         const button = document.createElement("button");
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
-
-        // STATUS MESSAGE
 
         const status = document.createElement("p");
 
@@ -767,16 +747,16 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
-        // UPDATE WORD COUNT AND BUTTON STATUS
+        /* =================================
+           AUTOMATIC WORD COUNTER
+        ================================= */
 
         function update() {
 
             const value = area.value.trim();
 
             const words = value
-
                 ? value.split(/\s+/).length
-
                 : 0;
 
             counter.textContent = words + " words";
@@ -793,7 +773,6 @@ groups.forEach((group) => {
             confirm.checked = false;
 
             button.textContent =
-
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -808,7 +787,9 @@ groups.forEach((group) => {
         confirm.addEventListener("change", update);
 
 
-        // COPY AND OPEN GOOGLE PLAY
+        /* =================================
+           COPY AND OPEN GOOGLE PLAY
+        ================================= */
 
         button.addEventListener("click", async () => {
 
@@ -820,7 +801,6 @@ groups.forEach((group) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -833,7 +813,6 @@ groups.forEach((group) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -862,7 +841,6 @@ groups.forEach((group) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -870,7 +848,6 @@ groups.forEach((group) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -883,13 +860,11 @@ groups.forEach((group) => {
                 button.disabled = false;
 
                 button.textContent =
-
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -900,8 +875,6 @@ groups.forEach((group) => {
 
         });
 
-
-        // ADD ALL ELEMENTS TO FEEDBACK CARD
 
         card.append(
 
@@ -929,20 +902,48 @@ groups.forEach((group) => {
 });
 
 
-// =========================================
-// FLOATING BACK TO TOP ARROW FUNCTION
-// =========================================
+/* =========================================
+   FLOATING BACK TO TOP FUNCTIONALITY
+========================================= */
 
 const backToTop = document.getElementById("backToTop");
 
-backToTop.addEventListener("click", function () {
 
-    const reducedMotion = window.matchMedia(
+function updateBackToTop() {
 
+    const scrollPosition =
+        window.scrollY ||
+        document.documentElement.scrollTop;
+
+    if (scrollPosition > 250) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+}
+
+
+// SHOW BUTTON WHEN PAGE IS SCROLLED DOWN
+
+window.addEventListener(
+    "scroll",
+    updateBackToTop,
+    { passive: true }
+);
+
+
+// SCROLL DIRECTLY TO THE TOP
+
+backToTop.addEventListener("click", () => {
+
+    const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
-
     ).matches;
-
 
     window.scrollTo({
 
@@ -950,11 +951,18 @@ backToTop.addEventListener("click", function () {
 
         left: 0,
 
-        behavior: reducedMotion ? "auto" : "smooth"
+        behavior: reduceMotion ? "auto" : "smooth"
 
     });
 
 });
+
+
+// INITIAL BUTTON VISIBILITY
+
+updateBackToTop();
+
+window.addEventListener("pageshow", updateBackToTop);
 
 </script>
 
