@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>SKY HOP - Day 3, 5 & 7 Feedback</title>
+<title>Neinar DocMaster - Day 3 Feedback</title>
 
 <style>
 
@@ -153,9 +154,7 @@ footer {
 }
 
 
-/* =========================================
-   QUICK NAVIGATION - 6 BUTTONS
-========================================= */
+/* QUICK NAVIGATION BUTTONS */
 
 .quick-navigation {
     background: #182442;
@@ -214,78 +213,51 @@ footer {
 }
 
 
-/* =========================================
-   FLOATING BACK TO TOP BUTTON
-========================================= */
+/* FLOATING BACK TO TOP BUTTON */
 
 .back-to-top {
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    z-index: 9999;
-
-    width: 58px;
-    height: 58px;
-
+    right: 22px;
+    bottom: 22px;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    width: 55px;
+    height: 55px;
+    padding: 0;
+    margin: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-
-    padding: 0;
-    margin: 0;
-
-    border: 2px solid #6ee7b7;
-    border-radius: 50%;
-
-    background: linear-gradient(135deg,#059669,#10b981);
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
     color: #ffffff;
-
-    font-size: 32px;
+    border: 2px solid #818cf8;
+    border-radius: 50%;
+    font-size: 30px;
     font-weight: bold;
     line-height: 1;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.45);
     cursor: pointer;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transform: translateY(15px);
-
-    transition:
-        opacity 0.25s,
-        visibility 0.25s,
-        transform 0.25s,
-        background 0.25s;
-}
-
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateY(0);
+    z-index: 9999;
+    transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#047857,#059669);
-    transform: translateY(-4px);
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(99,102,241,0.5);
 }
 
 .back-to-top:active {
-    transform: scale(0.92);
+    transform: scale(0.95);
 }
 
 .back-to-top:focus-visible {
-    outline: 3px solid #fbbf24;
+    outline: 3px solid #22d3ee;
     outline-offset: 4px;
 }
 
 
-/* =========================================
-   MOBILE RESPONSIVE DESIGN
-========================================= */
+/* MOBILE RESPONSIVE DESIGN */
 
 @media(max-width:600px) {
 
@@ -315,15 +287,16 @@ footer {
     }
 
     .back-to-top {
-        width: 50px;
-        height: 50px;
-        bottom: 18px;
-        right: 15px;
-        font-size: 28px;
+        right: 12px;
+        bottom: 15px;
+        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+        width: 48px;
+        height: 48px;
+        font-size: 26px;
     }
 
     footer {
-        padding-bottom: 85px;
+        padding-bottom: 80px;
     }
 
 }
@@ -344,21 +317,17 @@ footer {
 </style>
 </head>
 
-<body>
+<body id="top">
 
-<header id="page-top">
+<header>
 
-<h1>SKY HOP</h1>
+<h1>NEINAR DOCMASTER</h1>
 
-<p>Neinar Games</p>
+<p>PDF Scanner &amp; Document Manager</p>
 
-<p>Closed Testing — Day 3, Day 5 &amp; Day 7</p>
+<p>Closed Testing — Day 3</p>
 
-<h2>UI, Graphics &amp; Design</h2>
-
-<h2>Gameplay &amp; Controls</h2>
-
-<h2>Game Modes &amp; Adventure Levels</h2>
+<h2>Camera Scanner &amp; Image Enhancement</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -372,21 +341,23 @@ These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
 
+Please test the latest application version and report
+any scanning problems, crashes, freezing, or ANR issues
+that you actually experience.
+
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.skyhop"
+href="https://play.google.com/store/apps/details?id=com.neinar.docmaster"
 target="_blank"
 rel="noopener noreferrer">
 
-Open SKY HOP on Google Play
+Open Neinar DocMaster on Google Play
 
 </a>
 
 
-<!-- =====================================
-     QUICK NAVIGATION START
-====================================== -->
+<!-- QUICK NAVIGATION START -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -453,37 +424,29 @@ Open SKY HOP on Google Play
 
 </main>
 
+
+<!-- FLOATING BACK TO TOP BUTTON -->
+
+<a href="#top"
+   class="back-to-top"
+   title="Back to Top"
+   aria-label="Back to Top">
+
+    ↑
+
+</a>
+
+
 <footer>
 
-SKY HOP – Neinar Games | Closed Testing Day 3, 5 &amp; 7
+Neinar DocMaster – PDF Scanner | Closed Testing Day 3
 
 </footer>
-
-
-<!-- =====================================
-     FLOATING BACK TO TOP BUTTON
-====================================== -->
-
-<button
-    type="button"
-    id="backToTop"
-    class="back-to-top"
-    title="Back to Top"
-    aria-label="Back to Top"
->
-    ↑
-</button>
-
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.skyhop";
-
-
-/* =========================================
-   ALL 13 FEEDBACKS - 6 GROUPS
-========================================= */
+"https://play.google.com/store/apps/details?id=com.neinar.docmaster";
 
 const groups = [
 
@@ -491,15 +454,15 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — Document Scanning",
 
 drafts: [
 
-`The colorful graphics and premium 2.5D visual style make SKY HOP look attractive and enjoyable. The character designs are creative, and the different world backgrounds add variety to the game. I particularly like the gaming buttons, icons, and animations. The overall interface feels well organized, making it easy to explore different features and start playing.`,
+`The document scanning feature of Neinar DocMaster provides a convenient way to digitize everyday documents. I particularly liked the organized scanning interface and the clearly presented editing options. Capturing documents and preparing them for digital use feels straightforward. The combination of scanning and image enhancement tools makes the application a useful solution for managing educational, personal, and professional documents.`,
 
-`The jumping mechanics in SKY HOP are enjoyable and make the gameplay interesting. Character movement and platform landing require good timing, which adds a satisfying challenge. The touch controls are easy to understand, and the upward camera movement creates a nice sense of progression. The pause and resume options are also useful during longer gaming sessions.`,
+`The single page scanning feature is thoughtfully designed and easy to understand. Neinar DocMaster provides useful options for adjusting captured documents before saving them. I appreciate the simple arrangement of cropping, rotation, and enhancement controls. The overall scanning workflow feels practical for digitizing individual documents, receipts, notes, and important papers without requiring complicated editing procedures or additional applications.`,
 
-`I really like the concept of Adventure Mode in SKY HOP. Having 200 adventure levels gives players plenty of content to explore. The level selection system, adventure map, and different objectives make progression more interesting. Unlocking new levels provides motivation to continue playing, while the increasing difficulty adds excitement and encourages players to improve their jumping skills.`
+`I appreciate the multiple page scanning functionality available in Neinar DocMaster. Having the ability to prepare several document pages within one application is particularly useful for students and office workers. The scanning workflow and document editing options are conveniently organized. This feature has great potential for managing lengthy notes, reports, assignments, and other documents that contain multiple pages.`
 
 ]
 
@@ -509,13 +472,13 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — Image Quality & Manual Crop",
 
 drafts: [
 
-`SKY HOP has a charming visual style with attractive characters and colorful environments. The character animations give the game personality, while the platform designs complement the different worlds nicely. I appreciate the attention given to buttons, icons, and visual effects. These graphical elements make the overall gaming experience feel more engaging and entertaining for casual players.`,
+`Neinar DocMaster offers a useful collection of image enhancement tools for improving scanned documents. I particularly appreciate the options for adjusting image appearance and preparing readable digital copies. The document preview provides a convenient opportunity to review captured content before saving. These features make the application suitable for digitizing printed notes, receipts, office documents, and other important paperwork.`,
 
-`Endless Mode is an interesting feature because it allows players to keep jumping and challenge their previous scores. The changing platform arrangements make each attempt feel different. Character movement, jumping timing, and platform selection create an enjoyable combination of skill and strategy. The mode is particularly suitable for quick gaming sessions and improving personal high scores.`
+`The manual cropping feature in Neinar DocMaster is a valuable addition to the document scanner. It provides useful control over the visible document area and helps remove unnecessary surroundings from captured images. I liked the straightforward arrangement of editing controls and the document preview. This functionality is particularly helpful when preparing clean digital copies of differently sized documents and handwritten notes.`
 
 ]
 
@@ -525,13 +488,13 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — Auto Crop, Brightness & Contrast",
 
 drafts: [
 
-`The Daily Challenge and Time Rush modes provide an enjoyable alternative to regular gameplay. Daily objectives give players something new to attempt, while Time Rush adds excitement through time based challenges. I like having multiple gameplay options within the same game. These modes encourage players to return regularly and improve their performance through different types of challenges.`,
+`I appreciate the inclusion of automatic cropping in Neinar DocMaster because it can simplify document preparation and reduce manual editing effort. Having automatic and manual cropping options together provides useful flexibility for different scanning situations. The organized editing interface makes these features easy to locate. This combination is a thoughtful addition for users who regularly digitize documents and important papers.`,
 
-`The gaming interface of SKY HOP looks colorful, creative, and suitable for a casual jumping game. The buttons and icons are easy to recognize, and the home screen presents the available modes clearly. I particularly appreciate the visual presentation of the character selection and gameplay screens. The interface makes exploring the game straightforward and enjoyable.`
+`The brightness and contrast adjustment options make Neinar DocMaster a practical document scanning application. These controls provide flexibility when preparing documents captured under different lighting conditions. I particularly liked the ability to review the document appearance while making adjustments. Having image enhancement tools within the scanner is convenient and can help users prepare clearer digital copies of their everyday documents.`
 
 ]
 
@@ -541,13 +504,13 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — Black & White Filter and Rotation",
 
 drafts: [
 
-`The platform jumping system is one of the most interesting parts of SKY HOP. Timing each movement and choosing the next platform makes the gameplay engaging. The combination of jumping physics, character movement, and camera progression creates a satisfying challenge. Different platform arrangements encourage players to concentrate and develop better control over their character with practice.`,
+`The black and white filter is one of the useful image enhancement features offered by Neinar DocMaster. It provides an additional option for preparing scanned text documents and printed notes. I appreciate having different image processing choices within the document editor. The clear arrangement of filter controls makes the feature approachable, especially for users who regularly work with educational and office documents.`,
 
-`The adventure level progression is an appealing feature of SKY HOP. Different objectives and increasing difficulty provide players with opportunities to develop their skills gradually. The level unlocking system creates a sense of achievement, while the next level option encourages continued gameplay. Having a large collection of adventure levels makes the game suitable for longer term entertainment.`
+`Neinar DocMaster includes a practical document rotation feature that complements its scanning and cropping tools. I liked having the option to adjust document orientation before preparing the final digital copy. The editing controls are presented in an understandable manner, making the overall workflow convenient. This functionality is especially useful when working with documents captured from different angles or in different orientations.`
 
 ]
 
@@ -557,13 +520,13 @@ drafts: [
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — Document Saving & Scanner Performance",
 
 drafts: [
 
-`The different world backgrounds give SKY HOP a refreshing and colorful appearance. Each environment contributes to the adventurous atmosphere, while the character designs and platform graphics fit the overall theme nicely. The animations and visual effects make jumping more entertaining. I appreciate the bright graphical presentation, which gives the game a cheerful and appealing identity.`,
+`The scanned document saving workflow is an important part of Neinar DocMaster, and I appreciate its integration with the document editing tools. Being able to prepare, review, and organize scanned content within the same application is convenient. The combination of scanning and PDF management features makes this application a promising choice for handling personal records, assignments, receipts, and professional paperwork.`,
 
-`The pause, resume, and restart features are useful additions to SKY HOP. They give players more flexibility during gameplay and make it convenient to attempt a challenge again. The gameplay interface presents important controls clearly, while the jumping mechanics keep the experience entertaining. I also appreciate the combination of straightforward controls and increasingly challenging platform arrangements.`
+`The updated scanning workflow of Neinar DocMaster includes improvements focused on image processing and editor responsiveness. I appreciate the attention given to performance because document scanning applications need to handle captured images efficiently. The organized editing controls and document preview are useful additions. Continued optimization of repeated scanning and larger documents would make the application even more valuable for regular use.`
 
 ]
 
@@ -573,13 +536,13 @@ drafts: [
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — Image Editor & Overall Experience",
 
 drafts: [
 
-`Having Endless, Adventure, Daily Challenge, and Time Rush modes makes SKY HOP an interesting casual game. Each mode offers a different reason to play, whether it is improving a high score, completing objectives, or progressing through adventure levels. The variety of gameplay options adds replay value and gives players the freedom to choose their preferred challenge.`,
+`The document image editor in Neinar DocMaster brings several useful enhancement features together in one place. Cropping, rotation, brightness, contrast, and image filters provide flexibility when preparing digital documents. I particularly liked the thoughtful organization of these editing options. Having a dedicated document editor alongside scanning functionality makes the application a practical solution for users who frequently manage printed documents.`,
 
-`SKY HOP offers an enjoyable combination of colorful graphics, creative characters, interesting jumping mechanics, and multiple gameplay modes. The adventure map and level progression provide long term goals, while Endless Mode and Daily Challenge offer opportunities for regular entertainment. The attractive interface, visual effects, and straightforward controls contribute to a pleasant casual gaming experience with plenty of variety.`
+`Neinar DocMaster offers a promising combination of document scanning and image enhancement functionality. The availability of single page scanning, multiple page preparation, cropping, rotation, and image adjustment tools makes the application versatile. I appreciate the focus on providing a complete document preparation workflow within one interface. The scanner and editor are valuable features for everyday educational, personal, and professional document management.`
 
 ]
 
@@ -588,9 +551,7 @@ drafts: [
 ];
 
 
-/* =========================================
-   COPY FEEDBACK FUNCTION
-========================================= */
+// COPY FUNCTION
 
 async function copyFeedback(value) {
 
@@ -651,24 +612,19 @@ async function copyFeedback(value) {
 }
 
 
-/* =========================================
-   CREATE FEEDBACK CARDS
-========================================= */
+// CREATE FEEDBACK CARDS
 
 const root = document.getElementById("feedback");
-
 
 // CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
 
-
-groups.forEach((group) => {
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
 
     // NAVIGATION TARGET ID
 
@@ -678,8 +634,7 @@ groups.forEach((group) => {
 
     root.appendChild(heading);
 
-
-    group.drafts.forEach((draft) => {
+    group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
 
@@ -736,8 +691,7 @@ groups.forEach((group) => {
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -747,16 +701,14 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
-        /* =================================
-           AUTOMATIC WORD COUNTER
-        ================================= */
-
         function update() {
 
             const value = area.value.trim();
 
             const words = value
+
                 ? value.split(/\s+/).length
+
                 : 0;
 
             counter.textContent = words + " words";
@@ -773,6 +725,7 @@ groups.forEach((group) => {
             confirm.checked = false;
 
             button.textContent =
+
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -787,20 +740,18 @@ groups.forEach((group) => {
         confirm.addEventListener("change", update);
 
 
-        /* =================================
-           COPY AND OPEN GOOGLE PLAY
-        ================================= */
+        // COPY AND OPEN GOOGLE PLAY
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
-
 
             if (!value) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Feedback is empty.";
 
                 return;
@@ -813,6 +764,7 @@ groups.forEach((group) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
+
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -841,6 +793,7 @@ groups.forEach((group) => {
             if (copied) {
 
                 button.textContent =
+
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -848,6 +801,7 @@ groups.forEach((group) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
+
                     "Feedback copied. Opening Google Play...";
 
 
@@ -860,11 +814,13 @@ groups.forEach((group) => {
                 button.disabled = false;
 
                 button.textContent =
+
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -892,7 +848,6 @@ groups.forEach((group) => {
 
         );
 
-
         root.appendChild(card);
 
         update();
@@ -900,69 +855,6 @@ groups.forEach((group) => {
     });
 
 });
-
-
-/* =========================================
-   FLOATING BACK TO TOP FUNCTIONALITY
-========================================= */
-
-const backToTop = document.getElementById("backToTop");
-
-
-function updateBackToTop() {
-
-    const scrollPosition =
-        window.scrollY ||
-        document.documentElement.scrollTop;
-
-    if (scrollPosition > 250) {
-
-        backToTop.classList.add("show");
-
-    } else {
-
-        backToTop.classList.remove("show");
-
-    }
-
-}
-
-
-// SHOW BUTTON WHEN PAGE IS SCROLLED DOWN
-
-window.addEventListener(
-    "scroll",
-    updateBackToTop,
-    { passive: true }
-);
-
-
-// SCROLL DIRECTLY TO THE TOP
-
-backToTop.addEventListener("click", () => {
-
-    const reduceMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reduceMotion ? "auto" : "smooth"
-
-    });
-
-});
-
-
-// INITIAL BUTTON VISIBILITY
-
-updateBackToTop();
-
-window.addEventListener("pageshow", updateBackToTop);
 
 </script>
 
