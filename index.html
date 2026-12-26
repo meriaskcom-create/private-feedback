@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar DocMaster - Day 3 Feedback</title>
+<title>Breakout – Brick Breaker - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -148,13 +147,15 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 25px 85px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
-/* QUICK NAVIGATION BUTTONS */
+/* =====================================
+   SIX QUICK NAVIGATION BUTTONS
+===================================== */
 
 .quick-navigation {
     background: #182442;
@@ -213,46 +214,52 @@ footer {
 }
 
 
-/* FLOATING BACK TO TOP BUTTON */
+/* =====================================
+   FLOATING BACK TO TOP ARROW
+===================================== */
 
 .back-to-top {
     position: fixed;
-    right: 22px;
-    bottom: 22px;
-    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
-    width: 55px;
-    height: 55px;
-    padding: 0;
-    margin: 0;
+    right: 20px;
+    bottom: 20px;
+    bottom: max(20px, env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+
+    background: linear-gradient(135deg,#6366f1,#7c3aed);
     color: #ffffff;
-    border: 2px solid #818cf8;
+
+    border: 2px solid #a5b4fc;
     border-radius: 50%;
+
     font-size: 30px;
     font-weight: bold;
-    line-height: 1;
     text-decoration: none;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.45);
+    line-height: 1;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+
     cursor: pointer;
     z-index: 9999;
+
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    background: linear-gradient(135deg,#4f46e5,#6d28d9);
     transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(99,102,241,0.5);
 }
 
 .back-to-top:active {
-    transform: scale(0.95);
+    transform: scale(0.93);
 }
 
 .back-to-top:focus-visible {
-    outline: 3px solid #22d3ee;
+    outline: 3px solid #fbbf24;
     outline-offset: 4px;
 }
 
@@ -287,16 +294,12 @@ footer {
     }
 
     .back-to-top {
-        right: 12px;
-        bottom: 15px;
-        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
         width: 48px;
         height: 48px;
-        font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 80px;
+        right: 12px;
+        bottom: 16px;
+        bottom: max(16px, env(safe-area-inset-bottom));
+        font-size: 27px;
     }
 
 }
@@ -321,13 +324,13 @@ footer {
 
 <header>
 
-<h1>NEINAR DOCMASTER</h1>
+<h1>BREAKOUT – BRICK BREAKER</h1>
 
-<p>PDF Scanner &amp; Document Manager</p>
+<p>Classic Arcade Action</p>
 
-<p>Closed Testing — Day 3</p>
+<p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Camera Scanner &amp; Image Enhancement</h2>
+<h2>Gameplay, Controls, Graphics, Animation &amp; Sound</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -341,23 +344,21 @@ These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
 
-Please test the latest application version and report
-any scanning problems, crashes, freezing, or ANR issues
-that you actually experience.
-
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.docmaster"
+href="https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar DocMaster on Google Play
+Open Breakout – Brick Breaker on Google Play
 
 </a>
 
 
-<!-- QUICK NAVIGATION START -->
+<!-- =====================================
+     SIX QUICK NAVIGATION BUTTONS
+===================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -428,121 +429,144 @@ Open Neinar DocMaster on Google Play
 <!-- FLOATING BACK TO TOP BUTTON -->
 
 <a href="#top"
-   class="back-to-top"
-   title="Back to Top"
-   aria-label="Back to Top">
+class="back-to-top"
+title="Back to Top"
+aria-label="Go back to the top of the page">
 
-    ↑
+↑
 
 </a>
 
 
 <footer>
 
-Neinar DocMaster – PDF Scanner | Closed Testing Day 3
+Breakout – Brick Breaker | MeriAsk Games | Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.docmaster";
+"https://play.google.com/store/apps/details?id=com.meriask.breakoutbrickbreaker";
+
+
+/* =====================================
+   ALL 13 FEEDBACKS IN SIX GROUPS
+===================================== */
 
 const groups = [
+
+
+// FIRST GROUP — FEEDBACK 1, 2, 3
 
 {
 
 id: "first",
 
-name: "FIRST — Document Scanning",
+name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The document scanning feature of Neinar DocMaster provides a convenient way to digitize everyday documents. I particularly liked the organized scanning interface and the clearly presented editing options. Capturing documents and preparing them for digital use feels straightforward. The combination of scanning and image enhancement tools makes the application a useful solution for managing educational, personal, and professional documents.`,
+`The new Sunset Warm design gives Breakout a refreshing and attractive appearance. The colorful glossy bricks and smooth paddle movement make the gameplay enjoyable. I particularly liked the simple ball launching mechanism and the easy-to-understand controls. The combination of warm background colors, brick-breaking animations, and clear gameplay information makes this game appealing for casual arcade players.`,
 
-`The single page scanning feature is thoughtfully designed and easy to understand. Neinar DocMaster provides useful options for adjusting captured documents before saving them. I appreciate the simple arrangement of cropping, rotation, and enhancement controls. The overall scanning workflow feels practical for digitizing individual documents, receipts, notes, and important papers without requiring complicated editing procedures or additional applications.`,
+`Breakout offers an interesting combination of classic brick-breaking gameplay and modern graphics. The touch controls are easy to understand, and controlling the paddle feels natural. The ball bounce mechanism adds a satisfying challenge to each level. The colorful bricks, attractive animations, and redesigned interface give the game a polished appearance that makes playing more enjoyable.`,
 
-`I appreciate the multiple page scanning functionality available in Neinar DocMaster. Having the ability to prepare several document pages within one application is particularly useful for students and office workers. The scanning workflow and document editing options are conveniently organized. This feature has great potential for managing lengthy notes, reports, assignments, and other documents that contain multiple pages.`
+`The updated graphics are one of my favorite aspects of Breakout. The shiny 3D-style bricks, attractive ball effects, and beautiful Sunset Warm background create a pleasant gaming atmosphere. The brick-breaking animations make successful hits feel rewarding. I also appreciate the clean arrangement of the score, remaining lives, level information, and pause button on the gameplay screen.`
 
 ]
 
 },
+
+
+// SECOND GROUP — FEEDBACK 4, 5
 
 {
 
 id: "second",
 
-name: "SECOND — Image Quality & Manual Crop",
+name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Neinar DocMaster offers a useful collection of image enhancement tools for improving scanned documents. I particularly appreciate the options for adjusting image appearance and preparing readable digital copies. The document preview provides a convenient opportunity to review captured content before saving. These features make the application suitable for digitizing printed notes, receipts, office documents, and other important paperwork.`,
+`I like how Breakout combines simple controls with engaging arcade gameplay. Moving the paddle and launching the ball are easy to understand, even for beginners. The lives system adds an interesting challenge, while the restart option encourages another attempt. The updated visual design, colorful bricks, and smooth animations make the overall gaming experience more attractive and enjoyable.`,
 
-`The manual cropping feature in Neinar DocMaster is a valuable addition to the document scanner. It provides useful control over the visible document area and helps remove unnecessary surroundings from captured images. I liked the straightforward arrangement of editing controls and the document preview. This functionality is particularly helpful when preparing clean digital copies of differently sized documents and handwritten notes.`
+`Breakout ka naya Sunset Warm theme kaafi attractive lagta hai. Pink, orange aur teal color combination game ko premium appearance deta hai. Paddle controls samajhna easy hai aur ball bounce gameplay ko interesting banata hai. Bricks tootne ke animations aur particle effects bhi satisfying lagte hain. Overall game ka design aur gameplay combination casual gaming ke liye achha hai.`
 
 ]
 
 },
+
+
+// THIRD GROUP — FEEDBACK 6, 7
 
 {
 
 id: "third",
 
-name: "THIRD — Auto Crop, Brightness & Contrast",
+name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`I appreciate the inclusion of automatic cropping in Neinar DocMaster because it can simplify document preparation and reduce manual editing effort. Having automatic and manual cropping options together provides useful flexibility for different scanning situations. The organized editing interface makes these features easy to locate. This combination is a thoughtful addition for users who regularly digitize documents and important papers.`,
+`Mujhe is game ka simple gameplay aur updated graphics kaafi pasand aaye. Paddle ko control karna easy hai aur ball ko correct direction mein bounce karwana interesting challenge deta hai. Shining bricks aur colorful background game ko attractive banate hain. Sound effects aur vibration settings ka option bhi achha hai, kyunki players apne experience ko customize kar sakte hain.`,
 
-`The brightness and contrast adjustment options make Neinar DocMaster a practical document scanning application. These controls provide flexibility when preparing documents captured under different lighting conditions. I particularly liked the ability to review the document appearance while making adjustments. Having image enhancement tools within the scanner is convenient and can help users prepare clearer digital copies of their everyday documents.`
+`Breakout ka gameplay classic arcade games ki achhi yaad dilata hai, lekin iska modern UI ise ek fresh look deta hai. Ball launching, paddle movement aur brick breaking mechanics samajhne mein easy hain. Lives aur score ka display bhi clearly arranged hai. Naye graphics, animations aur warm color theme ke saath game khelna kaafi interesting lagta hai.`
 
 ]
 
 },
+
+
+// FOURTH GROUP — FEEDBACK 8, 9
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Black & White Filter and Rotation",
+name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`The black and white filter is one of the useful image enhancement features offered by Neinar DocMaster. It provides an additional option for preparing scanned text documents and printed notes. I appreciate having different image processing choices within the document editor. The clear arrangement of filter controls makes the feature approachable, especially for users who regularly work with educational and office documents.`,
+`ब्रेकआउट गेम का नया डिजाइन काफी आकर्षक और आधुनिक लगता है। चमकदार रंगीन ब्रिक्स, सुंदर बैकग्राउंड और पैडल की डिजाइन गेम को शानदार बनाती है। गेंद को पैडल से सही दिशा में भेजना एक दिलचस्प चुनौती है। ब्रिक्स टूटने के एनिमेशन और स्कोर बढ़ने का अनुभव गेम को मनोरंजक बनाता है। नए खिलाड़ियों के लिए इसके नियंत्रण समझना भी आसान है।`,
 
-`Neinar DocMaster includes a practical document rotation feature that complements its scanning and cropping tools. I liked having the option to adjust document orientation before preparing the final digital copy. The editing controls are presented in an understandable manner, making the overall workflow convenient. This functionality is especially useful when working with documents captured from different angles or in different orientations.`
+`इस गेम में पुराने क्लासिक ब्रिक ब्रेकर गेमप्ले को आधुनिक ग्राफिक्स के साथ बहुत अच्छे तरीके से प्रस्तुत किया गया है। गेंद को लॉन्च करने और पैडल को नियंत्रित करने की प्रक्रिया सरल है। रंगीन ब्रिक्स और शानदार एनिमेशन गेम का आकर्षण बढ़ाते हैं। लाइफ सिस्टम, स्कोर और रीस्टार्ट का विकल्प गेम को अधिक चुनौतीपूर्ण और दिलचस्प बनाते हैं।`
 
 ]
 
 },
+
+
+// FIFTH GROUP — FEEDBACK 10, 11
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Document Saving & Scanner Performance",
+name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`The scanned document saving workflow is an important part of Neinar DocMaster, and I appreciate its integration with the document editing tools. Being able to prepare, review, and organize scanned content within the same application is convenient. The combination of scanning and PDF management features makes this application a promising choice for handling personal records, assignments, receipts, and professional paperwork.`,
+`मुझे ब्रेकआउट का नया सनसेट कलर थीम बहुत पसंद आया। गुलाबी, नारंगी और हरे रंग की चमकदार ब्रिक्स गेम को सुंदर बनाती हैं। पैडल और गेंद का डिजाइन भी आकर्षक है। साउंड इफेक्ट्स, म्यूजिक और वाइब्रेशन को अपनी पसंद के अनुसार नियंत्रित करने का विकल्प अच्छा है। इसका सरल इंटरफेस और मनोरंजक गेमप्ले एक अच्छा आर्केड अनुभव प्रदान करते हैं।`,
 
-`The updated scanning workflow of Neinar DocMaster includes improvements focused on image processing and editor responsiveness. I appreciate the attention given to performance because document scanning applications need to handle captured images efficiently. The organized editing controls and document preview are useful additions. Continued optimization of repeated scanning and larger documents would make the application even more valuable for regular use.`
+`The updated Breakout game has a really attractive visual style. Naya Sunset Warm background aur glossy bricks gameplay ko fresh appearance dete hain. I appreciate the straightforward paddle controls and the challenge of keeping the ball in play. The brick-breaking effects, clear score display, and customizable sound settings make the overall experience more interesting and enjoyable.`
 
 ]
 
 },
 
+
+// SIXTH GROUP — FEEDBACK 12, 13
+
 {
 
 id: "sixth",
 
-name: "SIXTH — Image Editor & Overall Experience",
+name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`The document image editor in Neinar DocMaster brings several useful enhancement features together in one place. Cropping, rotation, brightness, contrast, and image filters provide flexibility when preparing digital documents. I particularly liked the thoughtful organization of these editing options. Having a dedicated document editor alongside scanning functionality makes the application a practical solution for users who frequently manage printed documents.`,
+`Breakout provides a nice balance between relaxing visuals and challenging gameplay. Paddle movement aur ball bouncing mechanics game ko engaging banate hain. The new 3D-style bricks look attractive against the warm background, while the clean interface makes navigation easy to understand. I also like the availability of pause, resume, and restart options for a convenient gaming experience.`,
 
-`Neinar DocMaster offers a promising combination of document scanning and image enhancement functionality. The availability of single page scanning, multiple page preparation, cropping, rotation, and image adjustment tools makes the application versatile. I appreciate the focus on providing a complete document preparation workflow within one interface. The scanner and editor are valuable features for everyday educational, personal, and professional document management.`
+`The combination of colorful graphics, classic arcade mechanics, and modern interface design makes Breakout an enjoyable casual game. Bricks todne ke animations aur ball ke visual effects kaafi appealing lagte hain. The simple controls allow players to focus on their score and improve their timing. Sound, music, and vibration preferences are useful additions to the overall gameplay experience.`
 
 ]
 
@@ -551,7 +575,9 @@ drafts: [
 ];
 
 
-// COPY FUNCTION
+/* =====================================
+   COPY FEEDBACK FUNCTION
+===================================== */
 
 async function copyFeedback(value) {
 
@@ -572,6 +598,7 @@ async function copyFeedback(value) {
         }
 
     }
+
 
     // Fallback clipboard method
 
@@ -612,13 +639,17 @@ async function copyFeedback(value) {
 }
 
 
-// CREATE FEEDBACK CARDS
+/* =====================================
+   CREATE FEEDBACK CARDS
+===================================== */
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+
+// CONTINUOUS NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
+
 
 groups.forEach((group, g) => {
 
@@ -626,7 +657,8 @@ groups.forEach((group, g) => {
 
     heading.textContent = group.name;
 
-    // NAVIGATION TARGET ID
+
+    // QUICK NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -634,9 +666,11 @@ groups.forEach((group, g) => {
 
     root.appendChild(heading);
 
+
     group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
+
 
         const card = document.createElement("section");
 
@@ -691,7 +725,8 @@ groups.forEach((group, g) => {
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -700,6 +735,8 @@ groups.forEach((group, g) => {
 
         status.setAttribute("aria-live", "polite");
 
+
+        // WORD COUNTER AND BUTTON STATUS
 
         function update() {
 
@@ -725,7 +762,6 @@ groups.forEach((group, g) => {
             confirm.checked = false;
 
             button.textContent =
-
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -746,12 +782,12 @@ groups.forEach((group, g) => {
 
             const value = area.value.trim();
 
+
             if (!value) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -764,7 +800,6 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -793,7 +828,6 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -801,7 +835,6 @@ groups.forEach((group, g) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -809,18 +842,17 @@ groups.forEach((group, g) => {
 
                 window.location.assign(playUrl);
 
+
             } else {
 
                 button.disabled = false;
 
                 button.textContent =
-
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -831,6 +863,8 @@ groups.forEach((group, g) => {
 
         });
 
+
+        // APPEND ALL ELEMENTS
 
         card.append(
 
