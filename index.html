@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Color Quest - Day 3 & Day 5 Feedback</title>
+<title>Neinar Screw Jam - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -217,47 +217,36 @@ footer {
 
 .back-to-top {
     position: fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index: 9999;
-
+    bottom: 24px;
+    right: 24px;
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    right: calc(24px + env(safe-area-inset-right, 0px));
     width: 56px;
     height: 56px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background: linear-gradient(135deg,#6366f1,#7c3aed);
     color: #ffffff;
-
     border: 2px solid #a5b4fc;
     border-radius: 50%;
-
-    font-size: 30px;
+    font-size: 32px;
     font-weight: bold;
-    line-height: 1;
-
     text-decoration: none;
+    line-height: 1;
+    box-shadow: 0 5px 20px rgba(99,102,241,0.45);
     cursor: pointer;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-
-    transition: transform 0.2s, background 0.2s;
+    z-index: 9999;
+    transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-4px);
+    background: linear-gradient(135deg,#4f46e5,#6d28d9);
+    transform: translateY(-3px);
 }
 
 .back-to-top:active {
     transform: scale(0.92);
-}
-
-.back-to-top:focus-visible {
-    outline: 3px solid #fbbf24;
-    outline-offset: 4px;
 }
 
 
@@ -294,27 +283,18 @@ footer {
         width: 48px;
         height: 48px;
         right: 14px;
-        bottom: 16px;
-        font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 75px;
+        bottom: 18px;
+        right: calc(14px + env(safe-area-inset-right, 0px));
+        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+        font-size: 28px;
     }
 
 }
 
 @media(prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
-
-    .back-to-top,
-    .navigation-button {
-        transition: none;
-    }
-
 }
 
 </style>
@@ -324,13 +304,13 @@ footer {
 
 <header>
 
-<h1>NEINAR COLOR QUEST</h1>
+<h1>NEINAR SCREW JAM</h1>
 
-<p>Memory Game</p>
+<p>Nuts &amp; Bolts Puzzle</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Game Modes &amp; Difficulty Levels</h2>
+<h2>Gameplay, Controls, Graphics &amp; Animations</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -347,11 +327,11 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.colorquest"
+href="https://play.google.com/store/apps/details?id=com.neinar.screwjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Color Quest on Google Play
+Open Neinar Screw Jam on Google Play
 
 </a>
 
@@ -425,7 +405,8 @@ Open Neinar Color Quest on Google Play
 
 <footer>
 
-Neinar Color Quest – Memory Game | Closed Testing Day 3 &amp; Day 5
+Neinar Screw Jam – Nuts &amp; Bolts Puzzle |
+Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
@@ -435,7 +416,7 @@ Neinar Color Quest – Memory Game | Closed Testing Day 3 &amp; Day 5
 <a href="#top"
 class="back-to-top"
 title="Back to Top"
-aria-label="Scroll back to top">
+aria-label="Scroll back to the top of the page">
 
 ↑
 
@@ -445,7 +426,7 @@ aria-label="Scroll back to top">
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.colorquest";
+"https://play.google.com/store/apps/details?id=com.neinar.screwjam";
 
 const groups = [
 
@@ -453,15 +434,15 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — Gameplay & Controls",
 
 drafts: [
 
-`Neinar Color Quest offers an interesting memory-based gameplay experience through its colourful pattern system. I enjoyed observing the sequences and repeating them using the red, green, yellow, and blue buttons. The gameplay becomes increasingly engaging as the patterns grow longer. It provides a pleasant combination of concentration, memory practice, and entertainment, making each round feel interesting and rewarding.`,
+`The screw removal mechanism in Neinar Screw Jam is interesting and enjoyable. I liked how removing different screws requires careful planning to clear the wooden boards. The controls are easy to understand, and the puzzle concept feels engaging. Matching screws of the same color adds another interesting challenge. Overall, the gameplay provides a satisfying combination of logical thinking and relaxation.`,
 
-`I particularly enjoyed the simple touch controls in Neinar Color Quest. The four colourful buttons are easy to recognise, and their visual highlighting helps players follow the patterns. Repeating the sequences feels natural and engaging. The straightforward control system makes the game accessible to beginners while allowing experienced players to concentrate on completing more challenging memory sequences.`,
+`I enjoyed the simple touch controls in Neinar Screw Jam. Selecting and removing screws feels intuitive, making the game comfortable to play. The arrangement of gameplay buttons is convenient, and the controls are easy to understand without complicated instructions. I particularly liked how the game encourages players to think before selecting screws. The overall control system suits casual puzzle gameplay nicely.`,
 
-`Classic Mode is one of my favourite features in Neinar Color Quest. The concept of remembering and repeating increasingly challenging colour sequences makes the gameplay enjoyable. I appreciate how the mode encourages concentration without making the controls complicated. Completing each round creates a satisfying sense of achievement, and the opportunity to improve my previous performance motivates me to continue playing.`
+`The color matching system is one of my favorite features in Neinar Screw Jam. Collecting three screws of the same color makes the gameplay interesting and encourages strategic planning. Managing different colored screws while clearing wooden boards adds a satisfying challenge. The colorful design also helps identify matching screws easily. This combination of screw removal and color sorting makes the puzzles enjoyable.`
 
 ]
 
@@ -471,13 +452,13 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — Screw Slots & Wooden Board Removal",
 
 drafts: [
 
-`The Speed Mode in Neinar Color Quest adds an exciting challenge to the traditional memory gameplay. Remembering colour patterns while responding quickly makes every round more engaging. I liked the combination of concentration, reaction speed, and decision-making involved in this mode. It provides an enjoyable change from Classic Mode and encourages players to improve both their memory and response skills.`,
+`The temporary screw slot system adds an interesting strategic element to Neinar Screw Jam. Players need to consider which screws to remove while managing the available space carefully. I liked how this feature encourages planning instead of simply tapping random screws. It makes each puzzle more engaging and rewarding. The slot arrangement is also easy to understand and visually organized.`,
 
-`Neinar Color Quest ka Reverse Mode mujhe kaafi interesting laga. Colour sequence ko reverse order mein repeat karna normal gameplay se alag aur challenging experience deta hai. Is mode mein concentration aur memory dono ka achha combination dekhne ko milta hai. Different colour buttons aur simple controls ki wajah se gameplay samajhna easy hai, lekin higher rounds complete karna kaafi rewarding lagta hai.`
+`I particularly enjoyed the wooden board removal concept in Neinar Screw Jam. Removing screws and gradually clearing the different wooden pieces creates a satisfying puzzle experience. The arrangement of boards encourages players to observe the puzzle carefully before making decisions. The gameplay concept is creative and easy to understand. It provides a pleasant balance between entertainment, strategy, and logical thinking.`
 
 ]
 
@@ -487,13 +468,13 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — Restart & Level Completion",
 
 drafts: [
 
-`Neinar Color Quest ka Daily Challenge feature game ko regularly explore karne ke liye motivate karta hai. Daily memory patterns complete karne ka concept mujhe kaafi enjoyable laga. Classic gameplay ke saath ek dedicated challenge option hone se variety milti hai. Colourful interface, simple controls aur apni performance improve karne ka experience game ko aur interesting banata hai.`,
+`Neinar Screw Jam provides an approachable gameplay experience with an easy-to-understand puzzle concept. I liked how the basic mechanics encourage players to learn through interaction. The restart option is useful when trying a different strategy or correcting an earlier decision. Having straightforward controls and accessible gameplay options makes the game comfortable for beginners while still offering interesting challenges for puzzle enthusiasts.`,
 
-`Mujhe Neinar Color Quest mein Easy aur Medium difficulty options ka concept bahut pasand aaya. Easy difficulty naye players ko colour patterns samajhne ka achha opportunity deti hai, jabki Medium difficulty concentration aur memory ko challenge karti hai. Different difficulty options ki wajah se players apne experience ke according gameplay select kar sakte hain aur gradually apni performance improve kar sakte hain.`
+`The level completion system in Neinar Screw Jam makes solving puzzles feel rewarding. I liked the satisfaction of clearing the wooden boards and progressing toward the next challenge. The limited screw slots encourage careful decisions and make unsuccessful attempts a useful learning experience. The result screens provide a clear conclusion to each puzzle. Overall, the gameplay feels engaging and encourages continued improvement.`
 
 ]
 
@@ -503,13 +484,13 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — Wooden Graphics & Colorful Screws",
 
 drafts: [
 
-`Neinar Color Quest में Hard और Expert difficulty का विकल्प गेम को काफी चुनौतीपूर्ण और मनोरंजक बनाता है। लंबे रंगों के क्रम को याद रखना और सही तरीके से दोहराना एक दिलचस्प अनुभव है। कठिन स्तरों पर अधिक ध्यान और एकाग्रता की आवश्यकता होती है। अपनी पिछली उपलब्धियों से बेहतर प्रदर्शन करने का प्रयास गेम खेलने की उत्सुकता को बनाए रखता है।`,
+`The wooden graphics in Neinar Screw Jam give the game a distinctive and attractive appearance. I particularly liked the warm wooden textures and the visual arrangement of the puzzle boards. The colorful screws stand out nicely against the wooden background, making them easier to identify. The overall design creates a relaxing atmosphere that complements the logical puzzle gameplay very well.`,
 
-`इस गेम में रंगों के पैटर्न को ध्यान से देखकर याद करने का अनुभव मुझे काफी पसंद आया। Countdown system गेमप्ले की तैयारी करने में मदद करता है और चुनौती को अधिक रोमांचक बनाता है। लाल, हरे, पीले और नीले रंगों के बटन आसानी से पहचाने जा सकते हैं। यह गेम मनोरंजन के साथ याददाश्त और एकाग्रता का अभ्यास करने का अच्छा अवसर देता है।`
+`The colorful screw designs are visually appealing and make Neinar Screw Jam interesting to explore. I liked the variety of screw colors and how they contrast with the wooden puzzle pieces. The visual distinction between different colors is helpful when planning matching combinations. The graphics support the gameplay concept nicely and create a cheerful appearance that makes solving puzzles more enjoyable.`
 
 ]
 
@@ -519,13 +500,13 @@ drafts: [
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — Board Textures & Button Designs",
 
 drafts: [
 
-`Neinar Color Quest में स्कोर के माध्यम से अपनी गेमप्ले प्रगति देखने का विकल्प मुझे अच्छा लगा। प्रत्येक सही पैटर्न पूरा करने के बाद बेहतर प्रदर्शन करने की प्रेरणा मिलती है। Restart functionality दोबारा प्रयास करने का सुविधाजनक तरीका प्रदान करती है। रंगों को याद करने, सही बटन चुनने और अपना पिछला प्रदर्शन सुधारने का अनुभव गेम को काफी दिलचस्प बनाता है।`,
+`I appreciated the different wooden board shapes and textures used in Neinar Screw Jam. The arrangement of wooden pieces gives the puzzles an interesting visual structure and encourages careful observation. The combination of natural wooden colors and bright screws looks attractive. These design elements give the game its own personality and make the puzzle environment pleasant to look at while playing.`,
 
-`The difficulty progression in Neinar Color Quest makes the memory gameplay particularly enjoyable. Having Easy, Medium, Hard, and Expert options allows players to choose challenges according to their comfort level. I appreciate the opportunity to practise simpler sequences before attempting more demanding patterns. This variety creates a satisfying learning experience and encourages players to gradually improve their concentration and gameplay performance.`
+`The button designs and color combinations in Neinar Screw Jam create an attractive and understandable interface. I liked how the gameplay controls are visually separated from the wooden puzzle area. The bright colors help distinguish important buttons and matching screws. The overall visual arrangement feels consistent with the game theme, making the interface pleasant to use and easy to explore.`
 
 ]
 
@@ -535,13 +516,13 @@ drafts: [
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — Animations & Overall Visual Quality",
 
 drafts: [
 
-`Neinar Color Quest mein Classic, Speed, Reverse aur Daily Challenge jaise different game modes hona mujhe kaafi pasand aaya. Har mode memory gameplay ko ek alag experience deta hai. Mode selection ka concept simple aur interesting hai, jisse players apni preference ke according challenge choose kar sakte hain. Multiple difficulty options game ki replay value ko bhi badhate hain.`,
+`The visual presentation of screw removal in Neinar Screw Jam makes the puzzle experience satisfying. I enjoyed seeing the screws being removed and the wooden pieces gradually clearing as the puzzle progresses. These visual interactions complement the gameplay and help communicate progress. The combination of colorful screws, wooden textures, and movement creates an engaging experience that suits the puzzle concept nicely.`,
 
-`Neinar Color Quest provides an enjoyable combination of colourful gameplay, straightforward controls, and interesting memory challenges. The availability of multiple game modes and difficulty levels makes the experience more varied. I particularly liked the concept of remembering colour sequences and improving my performance through repeated attempts. Overall, the gameplay design encourages concentration, quick thinking, and continued exploration of different challenges.`
+`Neinar Screw Jam has a pleasant visual style that combines colorful puzzle elements with attractive wooden graphics. I liked the consistent appearance of the gameplay screen, buttons, and popup designs. The visual presentation makes important information easy to identify without distracting from the puzzles. Overall, the graphics and interface create an enjoyable atmosphere that complements the game's strategic and relaxing gameplay.`
 
 ]
 
@@ -724,6 +705,7 @@ groups.forEach((group, g) => {
             confirm.checked = false;
 
             button.textContent =
+
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -749,6 +731,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Feedback is empty.";
 
                 return;
@@ -761,6 +744,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
+
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -789,6 +773,7 @@ groups.forEach((group, g) => {
             if (copied) {
 
                 button.textContent =
+
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -796,6 +781,7 @@ groups.forEach((group, g) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
+
                     "Feedback copied. Opening Google Play...";
 
 
@@ -808,11 +794,13 @@ groups.forEach((group, g) => {
                 button.disabled = false;
 
                 button.textContent =
+
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
+
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
