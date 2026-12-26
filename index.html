@@ -148,13 +148,15 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 25px 85px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
-/* QUICK NAVIGATION BUTTONS */
+/* =========================================
+   SIX QUICK NAVIGATION BUTTONS
+========================================= */
 
 .quick-navigation {
     background: #182442;
@@ -173,7 +175,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
 }
 
@@ -213,7 +215,52 @@ footer {
 }
 
 
-/* MOBILE RESPONSIVE DESIGN */
+/* =========================================
+   FLOATING BACK TO TOP ARROW
+========================================= */
+
+#backToTop {
+    position: fixed;
+    right: 20px;
+    bottom: 25px;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: #ffffff;
+    border: 2px solid #a78bfa;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: 0.2s;
+}
+
+#backToTop:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+#backToTop:active {
+    transform: scale(0.95);
+}
+
+#backToTop:focus-visible {
+    outline: 3px solid #22d3ee;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
 
 @media(max-width:600px) {
 
@@ -242,12 +289,32 @@ footer {
         font-size: 16px;
     }
 
+    #backToTop {
+        right: 14px;
+        bottom: 20px;
+        width: 48px;
+        height: 48px;
+        font-size: 27px;
+    }
+
+    footer {
+        padding-bottom: 85px;
+    }
+
 }
 
 @media(prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
+
+    button,
+    .navigation-button,
+    #backToTop {
+        transition: none;
+    }
+
 }
 
 </style>
@@ -255,7 +322,7 @@ footer {
 
 <body>
 
-<header>
+<header id="pageTop">
 
 <h1>NEINAR PRISM PULSE</h1>
 
@@ -294,7 +361,9 @@ Open Neinar Prism Pulse on Google Play
 </a>
 
 
-<!-- QUICK NAVIGATION START -->
+<!-- =====================================
+     QUICK NAVIGATION START
+====================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -306,7 +375,7 @@ Open Neinar Prism Pulse on Google Play
 
             FIRST ↓
 
-            <span>Feedback 1 - 4</span>
+            <span>Feedback 1 - 3</span>
 
         </a>
 
@@ -314,7 +383,7 @@ Open Neinar Prism Pulse on Google Play
 
             SECOND ↓
 
-            <span>Feedback 5 - 7</span>
+            <span>Feedback 4 - 5</span>
 
         </a>
 
@@ -322,7 +391,7 @@ Open Neinar Prism Pulse on Google Play
 
             THIRD ↓
 
-            <span>Feedback 8 - 10</span>
+            <span>Feedback 6 - 7</span>
 
         </a>
 
@@ -330,7 +399,23 @@ Open Neinar Prism Pulse on Google Play
 
             FOURTH ↓
 
-            <span>Feedback 11 - 13</span>
+            <span>Feedback 8 - 9</span>
+
+        </a>
+
+        <a href="#fifth" class="navigation-button">
+
+            FIFTH ↓
+
+            <span>Feedback 10 - 11</span>
+
+        </a>
+
+        <a href="#sixth" class="navigation-button">
+
+            SIXTH ↓
+
+            <span>Feedback 12 - 13</span>
 
         </a>
 
@@ -345,18 +430,48 @@ Open Neinar Prism Pulse on Google Play
 
 </main>
 
+
 <footer>
 
 Neinar Prism Pulse | V26 (1.0.1) | Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
+
+<!-- FLOATING BACK TO TOP BUTTON -->
+
+<button
+    id="backToTop"
+    type="button"
+    title="Back to Top"
+    aria-label="Back to Top">
+
+    ↑
+
+</button>
+
+
 <script>
+
+
+// =========================================
+// GOOGLE PLAY STORE LINK
+// =========================================
 
 const playUrl =
 "https://play.google.com/store/apps/details?id=com.neinar.prismpulse";
 
+
+// =========================================
+// ALL 13 FEEDBACKS IN SIX GROUPS
+// =========================================
+
 const groups = [
+
+
+// =========================================
+// FIRST — FEEDBACK 1, 2, 3
+// =========================================
 
 {
 
@@ -370,23 +485,45 @@ drafts: [
 
 `Neinar Prism Pulse offers an enjoyable gameplay experience with responsive tap controls and colorful obstacles. Controlling the ball feels natural, and the jumping mechanism makes the gameplay interesting. The neon graphics complement the arcade environment beautifully. I particularly appreciate the combination of attractive visual effects, smooth movement, and straightforward controls, which makes the game enjoyable for casual players.`,
 
-`The V26 update of Neinar Prism Pulse provides a more approachable gameplay experience for beginners. The balanced ball movement and improved obstacle designs make the early challenges easier to understand. The colorful rings look attractive, and the gameplay encourages players to improve their timing gradually. The updated mechanics and vibrant visual presentation make the game more entertaining and enjoyable.`,
-
-`The colorful rotating rings are one of my favorite features of Neinar Prism Pulse. Their attractive designs and balanced movement make the color matching challenges interesting. The ball controls complement the obstacle mechanics nicely, while the neon graphics create an exciting arcade atmosphere. The combination of timing, concentration, and colorful animations makes each gameplay session engaging and rewarding.`
+`The V26 update of Neinar Prism Pulse provides a more approachable gameplay experience for beginners. The balanced ball movement and improved obstacle designs make the early challenges easier to understand. The colorful rings look attractive, and the gameplay encourages players to improve their timing gradually. The updated mechanics and vibrant visual presentation make the game more entertaining and enjoyable.`
 
 ]
 
 },
 
+
+// =========================================
+// SECOND — FEEDBACK 4, 5
+// =========================================
+
 {
 
 id: "second",
 
-name: "SECOND — Color Matching & Core Gameplay",
+name: "SECOND — Ring Rotation & Color Matching",
 
 drafts: [
 
-`I enjoyed the creative color matching concept in Neinar Prism Pulse. Matching the ball with the correct obstacle color provides an interesting challenge that encourages concentration and timing. The vibrant color combinations make the gameplay visually appealing and easy to understand. The smooth ball movement, attractive backgrounds, and colorful effects work together to create a refreshing arcade puzzle experience.`,
+`The colorful rotating rings are one of my favorite features of Neinar Prism Pulse. Their attractive designs and balanced movement make the color matching challenges interesting. The ball controls complement the obstacle mechanics nicely, while the neon graphics create an exciting arcade atmosphere. The combination of timing, concentration, and colorful animations makes each gameplay session engaging and rewarding.`,
+
+`I enjoyed the creative color matching concept in Neinar Prism Pulse. Matching the ball with the correct obstacle color provides an interesting challenge that encourages concentration and timing. The vibrant color combinations make the gameplay visually appealing and easy to understand. The smooth ball movement, attractive backgrounds, and colorful effects work together to create a refreshing arcade puzzle experience.`
+
+]
+
+},
+
+
+// =========================================
+// THIRD — FEEDBACK 6, 7
+// =========================================
+
+{
+
+id: "third",
+
+name: "THIRD — Ball Movement & Collision",
+
+drafts: [
 
 `The ball movement and gravity mechanics in Neinar Prism Pulse create an interesting gameplay experience. The balanced jumping controls help players understand how to approach different obstacles. I appreciate the colorful environment and attractive animations that accompany the movement of the ball. The combination of physics, timing, and color matching makes the game entertaining while encouraging players to develop their skills.`,
 
@@ -396,33 +533,60 @@ drafts: [
 
 },
 
-{
 
-id: "third",
-
-name: "THIRD — Graphics, Animation & Visual Effects",
-
-drafts: [
-
-`The neon graphics in Neinar Prism Pulse create a beautiful and modern arcade gaming environment. The glowing rings, colorful ball designs, and vibrant backgrounds complement each other very well. I particularly like how the visual presentation makes the color matching concept more interesting. The attractive animations and creative obstacle designs give the game a distinctive appearance and an enjoyable atmosphere.`,
-
-`The animations and particle effects in Neinar Prism Pulse make the gameplay visually exciting. The colorful effects during ball movement and obstacle interactions add personality to the game. I appreciate the attention given to the glowing visuals and animated elements. These features complement the responsive controls and color matching challenges, creating an attractive and entertaining arcade gaming experience.`,
-
-`Neinar Prism Pulse features attractive backgrounds and creative obstacle designs that make the gameplay visually engaging. The combination of bright neon colors and darker backgrounds creates a pleasant contrast. The colorful rings and ball designs suit the arcade theme nicely. I enjoyed the overall visual presentation, which makes the different challenges interesting and encourages players to continue exploring the game.`
-
-]
-
-},
+// =========================================
+// FOURTH — FEEDBACK 8, 9
+// =========================================
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Audio, Vibration & Overall Experience",
+name: "FOURTH — Neon Graphics & Animations",
 
 drafts: [
 
-`The background music and sound effects in Neinar Prism Pulse complement its colorful arcade gameplay nicely. The audio feedback adds excitement to ball movement, color matching, and obstacle interactions. The combination of attractive graphics, animated effects, and enjoyable sounds creates an engaging gaming atmosphere. I appreciate how the audio elements contribute to the overall presentation and entertainment value of the game.`,
+`The neon graphics in Neinar Prism Pulse create a beautiful and modern arcade gaming environment. The glowing rings, colorful ball designs, and vibrant backgrounds complement each other very well. I particularly like how the visual presentation makes the color matching concept more interesting. The attractive animations and creative obstacle designs give the game a distinctive appearance and an enjoyable atmosphere.`,
+
+`The animations and particle effects in Neinar Prism Pulse make the gameplay visually exciting. The colorful effects during ball movement and obstacle interactions add personality to the game. I appreciate the attention given to the glowing visuals and animated elements. These features complement the responsive controls and color matching challenges, creating an attractive and entertaining arcade gaming experience.`
+
+]
+
+},
+
+
+// =========================================
+// FIFTH — FEEDBACK 10, 11
+// =========================================
+
+{
+
+id: "fifth",
+
+name: "FIFTH — Backgrounds, Music & Sound Effects",
+
+drafts: [
+
+`Neinar Prism Pulse features attractive backgrounds and creative obstacle designs that make the gameplay visually engaging. The combination of bright neon colors and darker backgrounds creates a pleasant contrast. The colorful rings and ball designs suit the arcade theme nicely. I enjoyed the overall visual presentation, which makes the different challenges interesting and encourages players to continue exploring the game.`,
+
+`The background music and sound effects in Neinar Prism Pulse complement its colorful arcade gameplay nicely. The audio feedback adds excitement to ball movement, color matching, and obstacle interactions. The combination of attractive graphics, animated effects, and enjoyable sounds creates an engaging gaming atmosphere. I appreciate how the audio elements contribute to the overall presentation and entertainment value of the game.`
+
+]
+
+},
+
+
+// =========================================
+// SIXTH — FEEDBACK 12, 13
+// =========================================
+
+{
+
+id: "sixth",
+
+name: "SIXTH — Vibration & Overall Experience",
+
+drafts: [
 
 `Neinar Prism Pulse offers an interesting combination of colorful visuals, responsive controls, and audio feedback. The sound effects and vibration features add another dimension to the gameplay experience. The glowing obstacles and animated ball movement make the challenges visually attractive. I particularly enjoy the combination of timing based gameplay and creative presentation, which makes the game engaging and enjoyable.`,
 
@@ -435,7 +599,9 @@ drafts: [
 ];
 
 
-// COPY FUNCTION
+// =========================================
+// COPY FEEDBACK FUNCTION
+// =========================================
 
 async function copyFeedback(value) {
 
@@ -496,13 +662,17 @@ async function copyFeedback(value) {
 }
 
 
-// CREATE FEEDBACK CARDS
+// =========================================
+// CREATE ALL FEEDBACK CARDS
+// =========================================
 
 const root = document.getElementById("feedback");
+
 
 // CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
+
 
 groups.forEach((group) => {
 
@@ -510,7 +680,7 @@ groups.forEach((group) => {
 
     heading.textContent = group.name;
 
-    // NAVIGATION TARGET ID
+    // QUICK NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -518,19 +688,25 @@ groups.forEach((group) => {
 
     root.appendChild(heading);
 
+
     group.drafts.forEach((draft) => {
 
         feedbackNumber++;
+
 
         const card = document.createElement("section");
 
         card.className = "card";
 
 
+        // FEEDBACK TITLE
+
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
+
+        // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
@@ -541,6 +717,8 @@ groups.forEach((group) => {
             "Edit Feedback " + feedbackNumber
         );
 
+
+        // AUTOMATIC WORD COUNTER
 
         const counter = document.createElement("small");
 
@@ -571,6 +749,8 @@ groups.forEach((group) => {
         );
 
 
+        // COPY AND OPEN PLAY STORE BUTTON
+
         const button = document.createElement("button");
 
         button.type = "button";
@@ -578,12 +758,16 @@ groups.forEach((group) => {
         button.textContent = "Copy Feedback & Open Play Store";
 
 
+        // STATUS MESSAGE
+
         const status = document.createElement("p");
 
         status.className = "status";
 
         status.setAttribute("aria-live", "polite");
 
+
+        // UPDATE WORD COUNT AND BUTTON STATUS
 
         function update() {
 
@@ -629,6 +813,7 @@ groups.forEach((group) => {
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
+
 
             if (!value) {
 
@@ -716,6 +901,8 @@ groups.forEach((group) => {
         });
 
 
+        // ADD ALL ELEMENTS TO FEEDBACK CARD
+
         card.append(
 
             title,
@@ -732,9 +919,38 @@ groups.forEach((group) => {
 
         );
 
+
         root.appendChild(card);
 
         update();
+
+    });
+
+});
+
+
+// =========================================
+// FLOATING BACK TO TOP ARROW FUNCTION
+// =========================================
+
+const backToTop = document.getElementById("backToTop");
+
+backToTop.addEventListener("click", function () {
+
+    const reducedMotion = window.matchMedia(
+
+        "(prefers-reduced-motion: reduce)"
+
+    ).matches;
+
+
+    window.scrollTo({
+
+        top: 0,
+
+        left: 0,
+
+        behavior: reducedMotion ? "auto" : "smooth"
 
     });
 
