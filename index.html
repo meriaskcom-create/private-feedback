@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Bus Go - Day 3 &amp; Day 5 Feedback</title>
+<title>Neinar Rope Escape - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -148,15 +147,14 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 25px 85px;
     color: #94a3b8;
     background: #080d1c;
 }
 
-
-/* =========================================
+/* =====================================
    QUICK NAVIGATION - SIX BUTTONS
-========================================= */
+===================================== */
 
 .quick-navigation {
     background: #182442;
@@ -175,7 +173,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 12px;
 }
 
@@ -214,39 +212,45 @@ footer {
     scroll-margin-top: 20px;
 }
 
-
-/* =========================================
+/* =====================================
    FLOATING BACK TO TOP BUTTON
-========================================= */
+===================================== */
 
 .back-to-top {
     position: fixed;
-    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
     right: 22px;
-    width: 56px;
-    height: 56px;
-    margin: 0;
-    padding: 0;
+    bottom: 22px;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    z-index: 9999;
+
+    width: 58px;
+    height: 58px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
+
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
     color: #ffffff;
+
     border: 2px solid #a5b4fc;
     border-radius: 50%;
+
+    text-decoration: none;
     font-size: 30px;
     font-weight: bold;
-    text-decoration: none;
     line-height: 1;
+
+    box-shadow: 0 5px 20px rgba(99,102,241,0.45);
+
     cursor: pointer;
-    box-shadow: 0 6px 22px rgba(0,0,0,0.45);
-    z-index: 9999;
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4f46e5,#6d28d9);
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
     transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(99,102,241,0.65);
 }
 
 .back-to-top:active {
@@ -258,10 +262,21 @@ footer {
     outline-offset: 4px;
 }
 
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
 
-/* =========================================
+@media(max-width:850px) {
+
+    .navigation-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* =====================================
    MOBILE RESPONSIVE DESIGN
-========================================= */
+===================================== */
 
 @media(max-width:600px) {
 
@@ -278,7 +293,7 @@ footer {
     }
 
     .navigation-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .quick-navigation {
@@ -291,15 +306,12 @@ footer {
     }
 
     .back-to-top {
-        width: 48px;
-        height: 48px;
-        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-        right: 16px;
-        font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 80px;
+        width: 52px;
+        height: 52px;
+        right: 15px;
+        bottom: 15px;
+        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+        font-size: 27px;
     }
 
 }
@@ -310,9 +322,9 @@ footer {
         scroll-behavior: auto;
     }
 
-    button,
+    .back-to-top,
     .navigation-button,
-    .back-to-top {
+    button {
         transition: none;
     }
 
@@ -325,13 +337,13 @@ footer {
 
 <header id="top">
 
-<h1>NEINAR BUS GO</h1>
+<h1>NEINAR ROPE ESCAPE</h1>
 
-<p>Traffic Puzzle</p>
+<p>Puzzle — Untangle. Relax. Repeat.</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Graphics, UI &amp; Animations</h2>
+<h2>Gameplay, Rope Controls, Graphics &amp; Animation</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -343,24 +355,22 @@ footer {
 
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-issues or suggestions you genuinely experienced.
+results before submitting private feedback.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.busgo"
+href="https://play.google.com/store/apps/details?id=com.neinar.ropeescape"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Bus Go on Google Play
+Open Neinar Rope Escape on Google Play
 
 </a>
 
-
 <!-- =====================================
      QUICK NAVIGATION START
-====================================== -->
+===================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -422,157 +432,156 @@ Open Neinar Bus Go on Google Play
 
 <!-- QUICK NAVIGATION END -->
 
-
 <div id="feedback"></div>
 
 </main>
 
 <footer>
 
-Neinar Bus Go – Traffic Puzzle | Closed Testing Day 3 &amp; Day 5
+Neinar Rope Escape – Puzzle | Closed Testing Day 3 &amp; Day 5
 
 </footer>
 
+<!-- FLOATING BACK TO TOP BUTTON -->
 
-<!-- =====================================
-     FLOATING BACK TO TOP ARROW
-====================================== -->
-
-<a
-    href="#top"
-    class="back-to-top"
-    title="Back to Top"
-    aria-label="Back to Top"
->
+<a href="#top"
+   class="back-to-top"
+   title="Back to Top"
+   aria-label="Back to top of page">
 
     ↑
 
 </a>
 
-
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.busgo";
+"https://play.google.com/store/apps/details?id=com.neinar.ropeescape";
 
-
-/* =========================================
-   ALL 13 FEEDBACKS - SIX GROUPS
-========================================= */
+/* =====================================
+   ALL 13 FEEDBACK DRAFTS
+   DIVIDED INTO SIX GROUPS
+===================================== */
 
 const groups = [
 
-
-/* FIRST - FEEDBACK 1, 2, 3 */
+/* =====================================
+   FIRST - FEEDBACK 1, 2, 3
+===================================== */
 
 {
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — English",
 
 drafts: [
 
-`The new premium home screen gives Neinar Bus Go a colorful and welcoming appearance. The tap controls are easy to understand, and matching buses with passengers makes the gameplay interesting. I particularly like the vehicle movement, boarding bays, and direction indicators. The attractive graphics and smooth screen transitions make the overall puzzle experience enjoyable and engaging.`,
+`The rope dragging controls are intuitive and easy to understand. Moving the rope endpoints between different pegs makes the gameplay interesting and enjoyable. The curved rope designs add a fresh visual experience to the puzzles. I particularly like the colorful ropes, golden borders, and attractive booster buttons. The combination of puzzle solving and responsive controls makes the game entertaining.`,
 
-`Neinar Bus Go offers an interesting combination of traffic puzzles and passenger color matching. The colorful bus designs make it easy to identify different vehicles, while the direction arrows help with planning each move. The updated home screen looks attractive, and the button layout is convenient. I appreciate the simple controls and creative gameplay concept.`,
+`The new curved rope graphics make Neinar Rope Escape look much more attractive. The colorful ropes crossing each other create an interesting puzzle board that encourages careful thinking. The braided textures, shadows, and highlights give the ropes a beautiful appearance. I also appreciate the golden borders and premium interface, which complement the overall gameplay design very nicely.`,
 
-`The gameplay concept is simple to understand but provides an enjoyable strategic challenge. Moving buses in the correct direction and managing available boarding bays makes every decision meaningful. The colorful backgrounds, passenger designs, and vehicle graphics complement the puzzle mechanics nicely. The updated interface also makes navigating between the home screen and gameplay more convenient.`
+`I like the simple concept of dragging rope endpoints to different pegs and removing tangles. The controls are easy to learn, while the puzzles encourage players to think carefully before making a move. The colorful graphics and attractive board design make the experience enjoyable. The visible tangle counter is also helpful for understanding progress toward completing each puzzle.`
 
 ]
 
 },
 
-
-/* SECOND - FEEDBACK 4, 5 */
+/* =====================================
+   SECOND - FEEDBACK 4, 5
+===================================== */
 
 {
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — English",
 
 drafts: [
 
-`I like the visual improvements introduced in Neinar Bus Go. The premium home screen gives the game a professional appearance, while the colorful buses and passenger designs make the gameplay visually appealing. The tap controls are straightforward, and the vehicle direction indicators are helpful. The combination of puzzle solving and attractive animations creates an enjoyable gaming experience.`,
+`The visual presentation of Neinar Rope Escape is impressive, especially the colorful braided ropes and golden board borders. The glossy buttons and attractive background give the game a premium appearance. The curved rope patterns make the puzzles visually interesting, and the clear arrangement of controls helps players focus on solving them. It is a pleasant combination of attractive graphics and puzzle gameplay.`,
 
-`Neinar Bus Go has a creative gameplay system that encourages players to think before moving vehicles. Matching passengers with the correct bus colors and managing parking spaces adds an interesting challenge. The new home screen, attractive buttons, and colorful graphics give the game a refreshing appearance. The interface feels organized and makes the different gameplay options easy to understand.`
+`Moving rope endpoints from one peg to another is an interesting gameplay mechanic. I enjoy planning different moves and finding ways to separate the overlapping ropes. The curved shapes make the puzzles more engaging than simple straight lines. The move counter and remaining tangle indicator provide useful information, while the colorful graphics make the entire puzzle-solving experience more enjoyable.`
 
 ]
 
 },
 
-
-/* THIRD - FEEDBACK 6, 7 */
+/* =====================================
+   THIRD - FEEDBACK 6, 7
+===================================== */
 
 {
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — English",
 
 drafts: [
 
-`The updated graphics and user interface make Neinar Bus Go an attractive traffic puzzle game. I especially appreciate the colorful vehicle designs, passenger terminal, and clearly displayed boarding bays. The tap based controls are convenient, and the movement animations add visual appeal. The overall presentation complements the gameplay and encourages players to explore more challenging levels.`,
+`The rope movement and changing shapes are interesting features of this puzzle game. I like how the colorful ropes are presented with braided textures, highlights, and shadows. The golden pegs and glossy interface create a consistent visual theme. The puzzle completion screen with stars and a trophy adds a satisfying finishing touch and encourages players to continue exploring additional levels.`,
 
-`The passenger matching system is one of the most interesting aspects of Neinar Bus Go. Selecting vehicles carefully and managing the available boarding spaces makes the puzzle engaging. The premium home screen looks impressive, and the colorful backgrounds create a cheerful atmosphere. The clear buttons, direction arrows, and attractive vehicle designs contribute to a pleasant gameplay experience.`
+`Neinar Rope Escape offers an enjoyable combination of relaxing gameplay and logical thinking. The rope dragging concept is straightforward, and the colorful curved ropes make each puzzle visually appealing. I appreciate the clear board layout, attractive buttons, and simple navigation. The game encourages players to experiment with different rope positions and discover solutions at their own pace.`
 
 ]
 
 },
 
-
-/* FOURTH - FEEDBACK 8, 9 */
+/* =====================================
+   FOURTH - FEEDBACK 8, 9
+===================================== */
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — English",
 
 drafts: [
 
-`Neinar Bus Go combines enjoyable puzzle mechanics with an attractive visual design. The vehicle exit directions help players understand possible movements, while the passenger color matching system adds variety to the challenges. The updated home screen and button animations give the interface a polished appearance. I like how the graphics and controls complement the overall traffic puzzle concept.`,
+`The braided rope textures are one of the most attractive visual features of this game. The different rope colors make it easier to distinguish individual ropes, while the golden pegs provide clear endpoint positions. The curved rope designs add variety to the puzzle board. I also like the coordinated background colors and premium button designs throughout the gameplay screen.`,
 
-`The new home screen design makes a positive first impression with its colorful buses, attractive branding, and organized menu options. The gameplay encourages careful planning when moving vehicles and matching passengers. The boarding bays add another interesting element to the puzzles. The visual effects, clear controls, and screen transitions make the game appealing to casual puzzle players.`
+`The peg selection system makes the rope puzzle concept easy to understand. Dragging an endpoint to another available peg creates interesting opportunities to untangle the ropes. The clearly visible endpoints and different rope colors help players plan their next moves. I also appreciate the restart option and helpful booster controls, which complement the main gameplay experience without making the interface complicated.`
 
 ]
 
 },
 
-
-/* FIFTH - FEEDBACK 10, 11 */
+/* =====================================
+   FIFTH - FEEDBACK 10, 11
+===================================== */
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — English",
 
 drafts: [
 
-`I appreciate the attention given to graphics and interface design in Neinar Bus Go. The colorful vehicles and passenger designs make the puzzle board easy to understand. The tap controls and direction indicators support strategic decision making during gameplay. The premium home screen and animated buttons add personality to the game, making the overall experience more visually engaging.`,
+`I like the progressive difficulty concept in Neinar Rope Escape, where additional ropes create more challenging puzzles as players advance. The combination of curved ropes and overlapping patterns encourages logical thinking. The colorful graphics and clear controls make the gameplay approachable for beginners. The level completion stars also provide a nice sense of achievement and motivation to continue playing.`,
 
-`Neinar Bus Go presents a refreshing traffic puzzle experience with colorful graphics and interesting gameplay mechanics. Moving buses, matching passenger colors, and managing limited boarding spaces require thoughtful decisions. The new home screen gives the game a distinctive identity, while the organized interface makes navigation convenient. The animations and attractive backgrounds enhance the presentation of the puzzle challenges.`
+`The overall graphics and interface design are very attractive. The golden borders, colorful ropes, polished buttons, and decorative highlights work well together. The gameplay screen displays coins, moves, and remaining tangles clearly, making important information easy to understand. I particularly appreciate the balance between the decorative visual elements and the practical controls needed for solving rope puzzles.`
 
 ]
 
 },
 
-
-/* SIXTH - FEEDBACK 12, 13 */
+/* =====================================
+   SIXTH - FEEDBACK 12, 13
+===================================== */
 
 {
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — English",
 
 drafts: [
 
-`The combination of simple tap controls and strategic vehicle movement makes Neinar Bus Go an enjoyable puzzle concept. The passenger matching system is interesting, and the boarding bays encourage players to plan their moves carefully. The updated graphics, colorful backgrounds, and premium home screen provide a welcoming appearance. The button designs and screen transitions complement the overall user interface nicely.`,
+`The combination of rope dragging and helpful boosters makes the puzzle experience interesting. Features such as Undo, Hint, Shuffle, Cut, Freeze, and Extra Slot provide different options when approaching challenging puzzles. The booster buttons are colorful and clearly organized. Together with the curved rope graphics and attractive board design, these features create an enjoyable and engaging puzzle-solving experience.`,
 
-`Neinar Bus Go offers a creative mix of traffic management, color matching, and strategic puzzle solving. The attractive bus graphics and passenger designs make the gameplay visually interesting. I particularly like the updated premium home screen, clear navigation buttons, and vehicle direction indicators. The combination of engaging mechanics and colorful animations gives the game a distinctive and enjoyable identity.`
+`Neinar Rope Escape combines an interesting untangling concept with colorful graphics and an attractive interface. The curved ropes, braided textures, golden borders, and glossy buttons give the game a distinctive appearance. I enjoy the idea of carefully moving rope endpoints and reducing the remaining tangles. The achievement system and puzzle completion screen provide additional motivation to explore more levels.`
 
 ]
 
@@ -580,10 +589,9 @@ drafts: [
 
 ];
 
-
-/* =========================================
+/* =====================================
    COPY FEEDBACK FUNCTION
-========================================= */
+===================================== */
 
 async function copyFeedback(value) {
 
@@ -643,25 +651,21 @@ async function copyFeedback(value) {
 
 }
 
-
-/* =========================================
+/* =====================================
    CREATE FEEDBACK CARDS
-========================================= */
+===================================== */
 
 const root = document.getElementById("feedback");
-
 
 // CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
 
-
-groups.forEach((group) => {
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
 
     // NAVIGATION TARGET ID
 
@@ -671,27 +675,17 @@ groups.forEach((group) => {
 
     root.appendChild(heading);
 
-
-    group.drafts.forEach((draft) => {
+    group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
-
-
-        // CREATE FEEDBACK CARD
 
         const card = document.createElement("section");
 
         card.className = "card";
 
-
-        // FEEDBACK TITLE
-
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
-
-
-        // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
@@ -702,11 +696,7 @@ groups.forEach((group) => {
             "Edit Feedback " + feedbackNumber
         );
 
-
-        // WORD COUNTER
-
         const counter = document.createElement("small");
-
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
 
@@ -717,7 +707,6 @@ groups.forEach((group) => {
         confirm.checked = false;
 
         confirm.defaultChecked = false;
-
 
         const label = document.createElement("label");
 
@@ -733,17 +722,11 @@ groups.forEach((group) => {
 
         );
 
-
-        // COPY BUTTON
-
         const button = document.createElement("button");
 
         button.type = "button";
 
         button.textContent = "Copy Feedback & Open Play Store";
-
-
-        // STATUS MESSAGE
 
         const status = document.createElement("p");
 
@@ -751,10 +734,9 @@ groups.forEach((group) => {
 
         status.setAttribute("aria-live", "polite");
 
-
-        /* =================================
-           UPDATE WORD COUNT AND BUTTON
-        ================================= */
+        /* =====================================
+           WORD COUNTER AND BUTTON STATUS
+        ===================================== */
 
         function update() {
 
@@ -771,7 +753,6 @@ groups.forEach((group) => {
             button.disabled = !value || !confirm.checked;
 
         }
-
 
         // REVIEW UPDATED FEEDBACK AFTER EDITING
 
@@ -790,18 +771,15 @@ groups.forEach((group) => {
 
         });
 
-
         confirm.addEventListener("change", update);
 
-
-        /* =================================
+        /* =====================================
            COPY AND OPEN GOOGLE PLAY
-        ================================= */
+        ===================================== */
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
-
 
             if (!value) {
 
@@ -814,7 +792,6 @@ groups.forEach((group) => {
 
             }
 
-
             if (!confirm.checked) {
 
                 status.style.color = "#fbbf24";
@@ -826,14 +803,11 @@ groups.forEach((group) => {
 
             }
 
-
             button.disabled = true;
 
             button.textContent = "Copying...";
 
-
             let copied = false;
-
 
             try {
 
@@ -844,7 +818,6 @@ groups.forEach((group) => {
                 copied = false;
 
             }
-
 
             if (copied) {
 
@@ -857,7 +830,6 @@ groups.forEach((group) => {
 
                 status.textContent =
                     "Feedback copied. Opening Google Play...";
-
 
                 // OPEN GOOGLE PLAY AUTOMATICALLY
 
@@ -883,9 +855,6 @@ groups.forEach((group) => {
 
         });
 
-
-        // ADD ALL ELEMENTS TO CARD
-
         card.append(
 
             title,
@@ -902,13 +871,7 @@ groups.forEach((group) => {
 
         );
 
-
-        // ADD CARD TO PAGE
-
         root.appendChild(card);
-
-
-        // INITIAL UPDATE
 
         update();
 
