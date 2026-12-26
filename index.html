@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Expense Tracker - Day 3 &amp; Day 5 Feedback</title>
+<title>Neinar Car Jam - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -154,7 +153,9 @@ footer {
 }
 
 
-/* QUICK NAVIGATION BUTTONS */
+/* ===================================
+   QUICK NAVIGATION - SIX BUTTONS
+=================================== */
 
 .quick-navigation {
     background: #182442;
@@ -213,19 +214,21 @@ footer {
 }
 
 
-/* FLOATING BACK TO TOP BUTTON */
+/* ===================================
+   FLOATING BACK TO TOP BUTTON
+=================================== */
 
 .back-to-top {
     position: fixed;
     right: 22px;
     bottom: 22px;
     bottom: calc(22px + env(safe-area-inset-bottom, 0px));
-    width: 56px;
-    height: 56px;
+    width: 58px;
+    height: 58px;
     padding: 0;
     margin: 0;
-    border: 2px solid #fbbf24;
     border-radius: 50%;
+    border: 2px solid #a5b4fc;
     background: linear-gradient(135deg,#4f46e5,#7c3aed);
     color: #ffffff;
     font-size: 30px;
@@ -233,7 +236,7 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
+    box-shadow: 0 6px 22px rgba(99,102,241,0.45);
     cursor: pointer;
     z-index: 9999;
     transition: 0.2s;
@@ -245,11 +248,11 @@ footer {
 }
 
 .back-to-top:active {
-    transform: scale(0.94);
+    transform: scale(0.92);
 }
 
 .back-to-top:focus-visible {
-    outline: 3px solid #22d3ee;
+    outline: 3px solid #fbbf24;
     outline-offset: 4px;
 }
 
@@ -284,16 +287,16 @@ footer {
     }
 
     .back-to-top {
+        width: 50px;
+        height: 50px;
         right: 14px;
-        bottom: 18px;
-        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-        width: 48px;
-        height: 48px;
+        bottom: 16px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
         font-size: 26px;
     }
 
     footer {
-        padding-bottom: 80px;
+        padding-bottom: 85px;
     }
 
 }
@@ -318,16 +321,15 @@ footer {
 
 <header id="top">
 
-<h1>EXPENSE TRACKER</h1>
+<h1>NEINAR CAR JAM</h1>
 
-<p>Personal Finance &amp; Budget Manager</p>
+<p>Bus Escape</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>
-Income &amp; Expense Tracking<br>
-Transaction History &amp; Search
-</h2>
+<h2>Gameplay, Controls, Graphics &amp; UI/UX</h2>
+
+<p>V16 — Version 1.1.1 (4)</p>
 
 <p>13 Feedback Drafts</p>
 
@@ -340,21 +342,22 @@ Transaction History &amp; Search
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
-Report any issues encountered during testing.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+href="https://play.google.com/store/apps/details?id=com.neinar.carjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Expense Tracker on Google Play
+Open Neinar Car Jam on Google Play
 
 </a>
 
 
-<!-- QUICK NAVIGATION START -->
+<!-- ===================================
+     QUICK NAVIGATION START
+=================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -423,7 +426,9 @@ Open Expense Tracker on Google Play
 
 <footer>
 
-Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
+Neinar Car Jam – Bus Escape |
+Closed Testing Day 3 &amp; Day 5 |
+V16 (1.1.1)
 
 </footer>
 
@@ -435,7 +440,7 @@ Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
     id="backToTop"
     class="back-to-top"
     title="Back to Top"
-    aria-label="Scroll back to the top of the page">
+    aria-label="Scroll back to top">
 
     ↑
 
@@ -445,103 +450,126 @@ Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+"https://play.google.com/store/apps/details?id=com.neinar.carjam";
+
+
+// ===================================
+// SIX FEEDBACK GROUPS
+// ===================================
 
 const groups = [
+
+
+// FIRST - FEEDBACK 1, 2, 3
 
 {
 
 id: "first",
 
-name: "FIRST — English",
+name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The income and expense tracking system in Expense Tracker is well organised and easy to understand. I particularly liked the step-by-step transaction entry process, which makes recording financial activities convenient. The options for entering amounts, selecting categories, choosing payment methods, and adding notes are useful. The transaction history also provides a clear overview of previously recorded financial activities.`,
+`The gameplay of Neinar Car Jam is enjoyable and engaging. The vehicle movement feels natural, and the tap controls are easy to understand. Matching passengers with the correct vehicle colors makes every puzzle interesting. The Emerald Fresh theme gives the game a clean and refreshing appearance. The combination of attractive graphics and strategic gameplay creates an entertaining puzzle experience.`,
 
-`I found the Add Income and Add Expense features convenient for managing everyday financial records. The transaction entry screens have a clean layout, and the fields are clearly labelled. Selecting categories and payment methods feels straightforward. I also appreciate the transaction history section, where income and expense records can be reviewed easily without making the interface feel complicated.`,
+`The visual design of the cars, vans, and buses is impressive. The different vehicle colors make the parking area attractive and help players identify matching passengers easily. The detailed vehicle graphics give the game a premium appearance. I particularly like the combination of colorful vehicles, stylish buttons, and the refreshing green theme, which makes the overall gaming experience visually enjoyable.`,
 
-`The transaction management system provides a practical experience for recording daily income and expenses. I liked the ability to enter transaction titles, amounts, dates, and additional notes. These details help keep financial records organised. The history section presents transactions in a readable format, while the search and filtering options make finding specific financial entries more convenient.`
+`The tap controls are simple and user-friendly, making the game easy to learn. Selecting vehicles and planning their movement provides an interesting strategic challenge. The pickup parking slots add another enjoyable element to the gameplay. The interface is well organized, and the colorful icons make different functions easy to recognize. Overall, the controls and gameplay design work nicely together.`
 
 ]
 
 },
+
+
+// SECOND - FEEDBACK 4, 5
 
 {
 
 id: "second",
 
-name: "SECOND — English",
+name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Expense Tracker offers a simple and thoughtful approach to personal financial tracking. The separate options for adding income and expenses make recording transactions easy to understand. I appreciate the category selection feature because it helps organise different types of spending. The transaction history and filtering options are also helpful for reviewing financial activities and understanding daily spending patterns.`,
+`The passenger color-matching system is one of the most interesting features of this game. Choosing the correct vehicles according to the passenger queue encourages careful planning and strategic thinking. The colorful passenger graphics make matching easier and more enjoyable. The parking board layout is attractive, and the combination of different vehicle types keeps the puzzle experience fresh and entertaining.`,
 
-`I liked the structured transaction entry process in Expense Tracker. Entering financial amounts, selecting suitable categories, and choosing payment methods feels intuitive. The option to include transaction dates and notes adds useful flexibility. The history screen complements these features nicely by presenting recorded transactions in an organised manner, making it convenient to review previous income and expense entries.`
+`The Emerald Fresh theme gives Neinar Car Jam a modern and refreshing look. The green color combination, shiny buttons, and clean interface create an attractive visual experience. The colorful cars and passenger graphics complement the background nicely. Navigation is straightforward, and the gameplay screen presents important information clearly. The overall design feels welcoming and suitable for a casual puzzle game.`
 
 ]
 
 },
+
+
+// THIRD - FEEDBACK 6, 7
 
 {
 
 id: "third",
 
-name: "THIRD — English",
+name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`The transaction history section is one of the features I particularly appreciate in Expense Tracker. Its organised layout makes financial records easy to read and understand. The search functionality is useful for locating specific transactions, while income and expense filters help separate different financial activities. Together with the transaction entry system, these features provide a convenient personal finance management experience.`,
+`The parking board is designed in an interesting and visually appealing way. Different vehicle arrangements encourage players to think carefully before making their next move. The pickup parking slots and passenger queue are clearly presented, making the gameplay easier to understand. The colorful vehicles and attractive background create a pleasant gaming environment that makes solving parking puzzles enjoyable and rewarding.`,
 
-`Expense Tracker makes recording everyday financial activities feel straightforward through its clearly designed transaction forms. I liked how the application separates income and expenses and provides relevant fields for each entry. The category and payment method options are practical additions. Reviewing recorded transactions through the history section also helps users maintain a better understanding of their personal financial records.`
+`The vehicle movement and animation effects make the gameplay more engaging. Watching vehicles leave the parking area and interact with the passenger queue adds excitement to each puzzle. The combination of attractive vehicle graphics and simple tap controls creates an enjoyable experience. The animations complement the overall game design and make the process of completing parking challenges feel more satisfying.`
 
 ]
 
 },
+
+
+// FOURTH - FEEDBACK 8, 9
 
 {
 
 id: "fourth",
 
-name: "FOURTH — English",
+name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`The combination of transaction tracking and history management makes Expense Tracker a useful application for everyday financial organisation. I appreciate the ability to provide detailed information while recording income and expenses. The search option helps locate relevant entries, and the filtering system makes reviewing different transaction types convenient. The overall layout is clean, readable, and suitable for regular use.`,
+`The shiny buttons and colorful icons give Neinar Car Jam a stylish and premium appearance. The interface makes important gameplay options easy to identify without unnecessary complexity. I like how the buttons match the Emerald Fresh theme and complement the detailed vehicle graphics. The organized layout provides a comfortable gaming experience while keeping the focus on solving interesting parking puzzles.`,
 
-`I found the transaction entry interface thoughtfully designed, especially the options for entering amounts, choosing categories, and adding personal notes. These features make it easier to maintain meaningful financial records. The transaction history provides a convenient place to review previous activities, and its clear presentation helps distinguish income from expenses without requiring unnecessary effort from the user.`
+`The variety of twelve vehicle colors adds an attractive visual element to the game. Different colored cars, vans, and buses make passenger matching interesting and encourage players to plan their moves carefully. The vehicle designs are appealing, and the colorful parking board creates a lively atmosphere. This combination of visual variety and strategic gameplay makes the puzzles entertaining and engaging.`
 
 ]
 
 },
+
+
+// FIFTH - FEEDBACK 10, 11
 
 {
 
 id: "fifth",
 
-name: "FIFTH — English",
+name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`The income and expense management features are presented in a simple and user-friendly manner. I particularly liked the transaction date and payment method selection options because they help maintain detailed financial records. The history screen provides useful access to previous transactions, while search and filtering make financial information easier to explore. Overall, the experience feels practical and well organised.`,
+`The pickup parking slot system adds an enjoyable strategic challenge to Neinar Car Jam. Players need to consider passenger colors and available parking spaces before selecting vehicles. This makes the gameplay more thoughtful and interesting. The clearly arranged slots, colorful passenger graphics, and attractive vehicle designs help players understand the puzzle mechanics while enjoying the premium visual presentation of the game.`,
 
-`Expense Tracker provides a convenient way to maintain personal financial records through its structured income and expense entry system. The transaction title, amount, category, and notes fields are useful for keeping information organised. I also appreciate the readable transaction history and separate income and expense filters, which make reviewing financial activities more comfortable and help users understand their spending habits.`
+`Completing parking puzzles in Neinar Car Jam provides a satisfying gaming experience. The combination of vehicle selection, passenger matching, and parking space management makes every successful solution feel rewarding. The attractive graphics and colorful animations add enjoyment to the gameplay. The simple controls and organized interface make the game approachable while still offering interesting opportunities for planning and problem-solving.`
 
 ]
 
 },
 
+
+// SIXTH - FEEDBACK 12, 13
+
 {
 
 id: "sixth",
 
-name: "SIXTH — English",
+name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`I appreciate how Expense Tracker combines straightforward transaction recording with an organised financial history. The step-by-step entry process makes the different transaction fields easy to understand. Having options for categories, payment methods, dates, and notes adds flexibility to financial tracking. The history search feature is another useful addition for finding particular records when reviewing previous financial activities.`,
+`The user interface of Neinar Car Jam looks clean, modern, and well organized. The Emerald Fresh theme creates a pleasant atmosphere, while the colorful vehicles and shiny icons make the gameplay screen attractive. Important elements such as the passenger queue and pickup slots are easy to identify. The straightforward navigation and accessible controls contribute to an enjoyable casual gaming experience.`,
 
-`The overall income and expense tracking experience in Expense Tracker feels practical and accessible. The transaction entry screens provide useful options without making the process unnecessarily complicated. I liked the clear presentation of financial records in the history section and the ability to filter different transaction types. These features work together to support organised and convenient everyday personal finance management.`
+`Neinar Car Jam offers an enjoyable combination of strategic parking puzzles and attractive visual design. The tap controls, passenger color matching, and vehicle exit mechanics create an interesting gameplay experience. The detailed cars, vans, buses, and colorful passenger graphics give the game a distinctive appearance. The premium theme, stylish buttons, and animations complement the puzzle mechanics and make the overall experience entertaining.`
 
 ]
 
@@ -550,7 +578,9 @@ drafts: [
 ];
 
 
+// ===================================
 // COPY FUNCTION
+// ===================================
 
 async function copyFeedback(value) {
 
@@ -571,6 +601,7 @@ async function copyFeedback(value) {
         }
 
     }
+
 
     // Fallback clipboard method
 
@@ -611,21 +642,23 @@ async function copyFeedback(value) {
 }
 
 
+// ===================================
 // CREATE FEEDBACK CARDS
+// ===================================
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+
+// CONTINUOUS NUMBERING FROM 1 TO 13
 
 let feedbackNumber = 0;
 
-groups.forEach((group) => {
+
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
     heading.textContent = group.name;
-
-    // NAVIGATION TARGET ID
 
     heading.id = group.id;
 
@@ -633,7 +666,8 @@ groups.forEach((group) => {
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft) => {
+
+    group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
 
@@ -700,6 +734,8 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
+        // LIVE WORD COUNTER
+
         function update() {
 
             const value = area.value.trim();
@@ -724,7 +760,6 @@ groups.forEach((group) => {
             confirm.checked = false;
 
             button.textContent =
-
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -750,7 +785,6 @@ groups.forEach((group) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -763,7 +797,6 @@ groups.forEach((group) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -792,7 +825,6 @@ groups.forEach((group) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -800,7 +832,6 @@ groups.forEach((group) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -813,13 +844,11 @@ groups.forEach((group) => {
                 button.disabled = false;
 
                 button.textContent =
-
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
@@ -847,6 +876,7 @@ groups.forEach((group) => {
 
         );
 
+
         root.appendChild(card);
 
         update();
@@ -856,7 +886,9 @@ groups.forEach((group) => {
 });
 
 
+// ===================================
 // FLOATING BACK TO TOP FUNCTION
+// ===================================
 
 const backToTop = document.getElementById("backToTop");
 
