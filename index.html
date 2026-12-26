@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Color Quest - Day 3 & Day 5 Feedback</title>
+<title>Neinar Rope Escape - Day 3 & Day 5 Feedback</title>
 
 <style>
 
@@ -148,13 +147,14 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 25px 85px;
     color: #94a3b8;
     background: #080d1c;
 }
 
-
-/* QUICK NAVIGATION BUTTONS */
+/* =====================================
+   QUICK NAVIGATION - SIX BUTTONS
+===================================== */
 
 .quick-navigation {
     background: #182442;
@@ -173,7 +173,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 12px;
 }
 
@@ -212,43 +212,45 @@ footer {
     scroll-margin-top: 20px;
 }
 
-
-/* FLOATING BACK TO TOP BUTTON */
+/* =====================================
+   FLOATING BACK TO TOP BUTTON
+===================================== */
 
 .back-to-top {
     position: fixed;
     right: 22px;
     bottom: 22px;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
     z-index: 9999;
 
-    width: 56px;
-    height: 56px;
+    width: 58px;
+    height: 58px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
     color: #ffffff;
 
     border: 2px solid #a5b4fc;
     border-radius: 50%;
 
+    text-decoration: none;
     font-size: 30px;
     font-weight: bold;
     line-height: 1;
 
-    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(99,102,241,0.45);
+
     cursor: pointer;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-
-    transition: transform 0.2s, background 0.2s;
+    transition: 0.2s;
 }
 
 .back-to-top:hover {
     background: linear-gradient(135deg,#4338ca,#6d28d9);
     transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(99,102,241,0.65);
 }
 
 .back-to-top:active {
@@ -260,8 +262,21 @@ footer {
     outline-offset: 4px;
 }
 
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
 
-/* MOBILE RESPONSIVE DESIGN */
+@media(max-width:850px) {
+
+    .navigation-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
 
 @media(max-width:600px) {
 
@@ -278,7 +293,7 @@ footer {
     }
 
     .navigation-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .quick-navigation {
@@ -291,15 +306,12 @@ footer {
     }
 
     .back-to-top {
-        width: 48px;
-        height: 48px;
-        right: 14px;
-        bottom: 16px;
-        font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 75px;
+        width: 52px;
+        height: 52px;
+        right: 15px;
+        bottom: 15px;
+        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+        font-size: 27px;
     }
 
 }
@@ -311,7 +323,8 @@ footer {
     }
 
     .back-to-top,
-    .navigation-button {
+    .navigation-button,
+    button {
         transition: none;
     }
 
@@ -320,17 +333,17 @@ footer {
 </style>
 </head>
 
-<body id="top">
+<body>
 
-<header>
+<header id="top">
 
-<h1>NEINAR COLOR QUEST</h1>
+<h1>NEINAR ROPE ESCAPE</h1>
 
-<p>Memory Game</p>
+<p>Puzzle — Untangle. Relax. Repeat.</p>
 
 <p>Closed Testing — Day 3 &amp; Day 5</p>
 
-<h2>Gameplay, Controls, Game Modes &amp; Difficulty Levels</h2>
+<h2>Gameplay, Rope Controls, Graphics &amp; Animation</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -347,16 +360,17 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.colorquest"
+href="https://play.google.com/store/apps/details?id=com.neinar.ropeescape"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar Color Quest on Google Play
+Open Neinar Rope Escape on Google Play
 
 </a>
 
-
-<!-- QUICK NAVIGATION START -->
+<!-- =====================================
+     QUICK NAVIGATION START
+===================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -418,130 +432,156 @@ Open Neinar Color Quest on Google Play
 
 <!-- QUICK NAVIGATION END -->
 
-
 <div id="feedback"></div>
 
 </main>
 
 <footer>
 
-Neinar Color Quest – Memory Game | Closed Testing Day 3 &amp; Day 5
+Neinar Rope Escape – Puzzle | Closed Testing Day 3 &amp; Day 5
 
 </footer>
-
 
 <!-- FLOATING BACK TO TOP BUTTON -->
 
 <a href="#top"
-class="back-to-top"
-title="Back to Top"
-aria-label="Scroll back to top">
+   class="back-to-top"
+   title="Back to Top"
+   aria-label="Back to top of page">
 
-↑
+    ↑
 
 </a>
-
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.colorquest";
+"https://play.google.com/store/apps/details?id=com.neinar.ropeescape";
+
+/* =====================================
+   ALL 13 FEEDBACK DRAFTS
+   DIVIDED INTO SIX GROUPS
+===================================== */
 
 const groups = [
+
+/* =====================================
+   FIRST - FEEDBACK 1, 2, 3
+===================================== */
 
 {
 
 id: "first",
 
-name: "FIRST — Feedback 1 to 3",
+name: "FIRST — English",
 
 drafts: [
 
-`Neinar Color Quest offers an interesting memory-based gameplay experience through its colourful pattern system. I enjoyed observing the sequences and repeating them using the red, green, yellow, and blue buttons. The gameplay becomes increasingly engaging as the patterns grow longer. It provides a pleasant combination of concentration, memory practice, and entertainment, making each round feel interesting and rewarding.`,
+`The rope dragging controls are intuitive and easy to understand. Moving the rope endpoints between different pegs makes the gameplay interesting and enjoyable. The curved rope designs add a fresh visual experience to the puzzles. I particularly like the colorful ropes, golden borders, and attractive booster buttons. The combination of puzzle solving and responsive controls makes the game entertaining.`,
 
-`I particularly enjoyed the simple touch controls in Neinar Color Quest. The four colourful buttons are easy to recognise, and their visual highlighting helps players follow the patterns. Repeating the sequences feels natural and engaging. The straightforward control system makes the game accessible to beginners while allowing experienced players to concentrate on completing more challenging memory sequences.`,
+`The new curved rope graphics make Neinar Rope Escape look much more attractive. The colorful ropes crossing each other create an interesting puzzle board that encourages careful thinking. The braided textures, shadows, and highlights give the ropes a beautiful appearance. I also appreciate the golden borders and premium interface, which complement the overall gameplay design very nicely.`,
 
-`Classic Mode is one of my favourite features in Neinar Color Quest. The concept of remembering and repeating increasingly challenging colour sequences makes the gameplay enjoyable. I appreciate how the mode encourages concentration without making the controls complicated. Completing each round creates a satisfying sense of achievement, and the opportunity to improve my previous performance motivates me to continue playing.`
+`I like the simple concept of dragging rope endpoints to different pegs and removing tangles. The controls are easy to learn, while the puzzles encourage players to think carefully before making a move. The colorful graphics and attractive board design make the experience enjoyable. The visible tangle counter is also helpful for understanding progress toward completing each puzzle.`
 
 ]
 
 },
+
+/* =====================================
+   SECOND - FEEDBACK 4, 5
+===================================== */
 
 {
 
 id: "second",
 
-name: "SECOND — Feedback 4 to 5",
+name: "SECOND — English",
 
 drafts: [
 
-`The Speed Mode in Neinar Color Quest adds an exciting challenge to the traditional memory gameplay. Remembering colour patterns while responding quickly makes every round more engaging. I liked the combination of concentration, reaction speed, and decision-making involved in this mode. It provides an enjoyable change from Classic Mode and encourages players to improve both their memory and response skills.`,
+`The visual presentation of Neinar Rope Escape is impressive, especially the colorful braided ropes and golden board borders. The glossy buttons and attractive background give the game a premium appearance. The curved rope patterns make the puzzles visually interesting, and the clear arrangement of controls helps players focus on solving them. It is a pleasant combination of attractive graphics and puzzle gameplay.`,
 
-`Neinar Color Quest ka Reverse Mode mujhe kaafi interesting laga. Colour sequence ko reverse order mein repeat karna normal gameplay se alag aur challenging experience deta hai. Is mode mein concentration aur memory dono ka achha combination dekhne ko milta hai. Different colour buttons aur simple controls ki wajah se gameplay samajhna easy hai, lekin higher rounds complete karna kaafi rewarding lagta hai.`
+`Moving rope endpoints from one peg to another is an interesting gameplay mechanic. I enjoy planning different moves and finding ways to separate the overlapping ropes. The curved shapes make the puzzles more engaging than simple straight lines. The move counter and remaining tangle indicator provide useful information, while the colorful graphics make the entire puzzle-solving experience more enjoyable.`
 
 ]
 
 },
+
+/* =====================================
+   THIRD - FEEDBACK 6, 7
+===================================== */
 
 {
 
 id: "third",
 
-name: "THIRD — Feedback 6 to 7",
+name: "THIRD — English",
 
 drafts: [
 
-`Neinar Color Quest ka Daily Challenge feature game ko regularly explore karne ke liye motivate karta hai. Daily memory patterns complete karne ka concept mujhe kaafi enjoyable laga. Classic gameplay ke saath ek dedicated challenge option hone se variety milti hai. Colourful interface, simple controls aur apni performance improve karne ka experience game ko aur interesting banata hai.`,
+`The rope movement and changing shapes are interesting features of this puzzle game. I like how the colorful ropes are presented with braided textures, highlights, and shadows. The golden pegs and glossy interface create a consistent visual theme. The puzzle completion screen with stars and a trophy adds a satisfying finishing touch and encourages players to continue exploring additional levels.`,
 
-`Mujhe Neinar Color Quest mein Easy aur Medium difficulty options ka concept bahut pasand aaya. Easy difficulty naye players ko colour patterns samajhne ka achha opportunity deti hai, jabki Medium difficulty concentration aur memory ko challenge karti hai. Different difficulty options ki wajah se players apne experience ke according gameplay select kar sakte hain aur gradually apni performance improve kar sakte hain.`
+`Neinar Rope Escape offers an enjoyable combination of relaxing gameplay and logical thinking. The rope dragging concept is straightforward, and the colorful curved ropes make each puzzle visually appealing. I appreciate the clear board layout, attractive buttons, and simple navigation. The game encourages players to experiment with different rope positions and discover solutions at their own pace.`
 
 ]
 
 },
+
+/* =====================================
+   FOURTH - FEEDBACK 8, 9
+===================================== */
 
 {
 
 id: "fourth",
 
-name: "FOURTH — Feedback 8 to 9",
+name: "FOURTH — English",
 
 drafts: [
 
-`Neinar Color Quest में Hard और Expert difficulty का विकल्प गेम को काफी चुनौतीपूर्ण और मनोरंजक बनाता है। लंबे रंगों के क्रम को याद रखना और सही तरीके से दोहराना एक दिलचस्प अनुभव है। कठिन स्तरों पर अधिक ध्यान और एकाग्रता की आवश्यकता होती है। अपनी पिछली उपलब्धियों से बेहतर प्रदर्शन करने का प्रयास गेम खेलने की उत्सुकता को बनाए रखता है।`,
+`The braided rope textures are one of the most attractive visual features of this game. The different rope colors make it easier to distinguish individual ropes, while the golden pegs provide clear endpoint positions. The curved rope designs add variety to the puzzle board. I also like the coordinated background colors and premium button designs throughout the gameplay screen.`,
 
-`इस गेम में रंगों के पैटर्न को ध्यान से देखकर याद करने का अनुभव मुझे काफी पसंद आया। Countdown system गेमप्ले की तैयारी करने में मदद करता है और चुनौती को अधिक रोमांचक बनाता है। लाल, हरे, पीले और नीले रंगों के बटन आसानी से पहचाने जा सकते हैं। यह गेम मनोरंजन के साथ याददाश्त और एकाग्रता का अभ्यास करने का अच्छा अवसर देता है।`
+`The peg selection system makes the rope puzzle concept easy to understand. Dragging an endpoint to another available peg creates interesting opportunities to untangle the ropes. The clearly visible endpoints and different rope colors help players plan their next moves. I also appreciate the restart option and helpful booster controls, which complement the main gameplay experience without making the interface complicated.`
 
 ]
 
 },
+
+/* =====================================
+   FIFTH - FEEDBACK 10, 11
+===================================== */
 
 {
 
 id: "fifth",
 
-name: "FIFTH — Feedback 10 to 11",
+name: "FIFTH — English",
 
 drafts: [
 
-`Neinar Color Quest में स्कोर के माध्यम से अपनी गेमप्ले प्रगति देखने का विकल्प मुझे अच्छा लगा। प्रत्येक सही पैटर्न पूरा करने के बाद बेहतर प्रदर्शन करने की प्रेरणा मिलती है। Restart functionality दोबारा प्रयास करने का सुविधाजनक तरीका प्रदान करती है। रंगों को याद करने, सही बटन चुनने और अपना पिछला प्रदर्शन सुधारने का अनुभव गेम को काफी दिलचस्प बनाता है।`,
+`I like the progressive difficulty concept in Neinar Rope Escape, where additional ropes create more challenging puzzles as players advance. The combination of curved ropes and overlapping patterns encourages logical thinking. The colorful graphics and clear controls make the gameplay approachable for beginners. The level completion stars also provide a nice sense of achievement and motivation to continue playing.`,
 
-`The difficulty progression in Neinar Color Quest makes the memory gameplay particularly enjoyable. Having Easy, Medium, Hard, and Expert options allows players to choose challenges according to their comfort level. I appreciate the opportunity to practise simpler sequences before attempting more demanding patterns. This variety creates a satisfying learning experience and encourages players to gradually improve their concentration and gameplay performance.`
+`The overall graphics and interface design are very attractive. The golden borders, colorful ropes, polished buttons, and decorative highlights work well together. The gameplay screen displays coins, moves, and remaining tangles clearly, making important information easy to understand. I particularly appreciate the balance between the decorative visual elements and the practical controls needed for solving rope puzzles.`
 
 ]
 
 },
 
+/* =====================================
+   SIXTH - FEEDBACK 12, 13
+===================================== */
+
 {
 
 id: "sixth",
 
-name: "SIXTH — Feedback 12 to 13",
+name: "SIXTH — English",
 
 drafts: [
 
-`Neinar Color Quest mein Classic, Speed, Reverse aur Daily Challenge jaise different game modes hona mujhe kaafi pasand aaya. Har mode memory gameplay ko ek alag experience deta hai. Mode selection ka concept simple aur interesting hai, jisse players apni preference ke according challenge choose kar sakte hain. Multiple difficulty options game ki replay value ko bhi badhate hain.`,
+`The combination of rope dragging and helpful boosters makes the puzzle experience interesting. Features such as Undo, Hint, Shuffle, Cut, Freeze, and Extra Slot provide different options when approaching challenging puzzles. The booster buttons are colorful and clearly organized. Together with the curved rope graphics and attractive board design, these features create an enjoyable and engaging puzzle-solving experience.`,
 
-`Neinar Color Quest provides an enjoyable combination of colourful gameplay, straightforward controls, and interesting memory challenges. The availability of multiple game modes and difficulty levels makes the experience more varied. I particularly liked the concept of remembering colour sequences and improving my performance through repeated attempts. Overall, the gameplay design encourages concentration, quick thinking, and continued exploration of different challenges.`
+`Neinar Rope Escape combines an interesting untangling concept with colorful graphics and an attractive interface. The curved ropes, braided textures, golden borders, and glossy buttons give the game a distinctive appearance. I enjoy the idea of carefully moving rope endpoints and reducing the remaining tangles. The achievement system and puzzle completion screen provide additional motivation to explore more levels.`
 
 ]
 
@@ -549,8 +589,9 @@ drafts: [
 
 ];
 
-
-// COPY FUNCTION
+/* =====================================
+   COPY FEEDBACK FUNCTION
+===================================== */
 
 async function copyFeedback(value) {
 
@@ -610,8 +651,9 @@ async function copyFeedback(value) {
 
 }
 
-
-// CREATE FEEDBACK CARDS
+/* =====================================
+   CREATE FEEDBACK CARDS
+===================================== */
 
 const root = document.getElementById("feedback");
 
@@ -641,11 +683,9 @@ groups.forEach((group, g) => {
 
         card.className = "card";
 
-
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
-
 
         const area = document.createElement("textarea");
 
@@ -656,9 +696,7 @@ groups.forEach((group, g) => {
             "Edit Feedback " + feedbackNumber
         );
 
-
         const counter = document.createElement("small");
-
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
 
@@ -669,7 +707,6 @@ groups.forEach((group, g) => {
         confirm.checked = false;
 
         confirm.defaultChecked = false;
-
 
         const label = document.createElement("label");
 
@@ -685,13 +722,11 @@ groups.forEach((group, g) => {
 
         );
 
-
         const button = document.createElement("button");
 
         button.type = "button";
 
         button.textContent = "Copy Feedback & Open Play Store";
-
 
         const status = document.createElement("p");
 
@@ -699,6 +734,9 @@ groups.forEach((group, g) => {
 
         status.setAttribute("aria-live", "polite");
 
+        /* =====================================
+           WORD COUNTER AND BUTTON STATUS
+        ===================================== */
 
         function update() {
 
@@ -715,7 +753,6 @@ groups.forEach((group, g) => {
             button.disabled = !value || !confirm.checked;
 
         }
-
 
         // REVIEW UPDATED FEEDBACK AFTER EDITING
 
@@ -734,11 +771,11 @@ groups.forEach((group, g) => {
 
         });
 
-
         confirm.addEventListener("change", update);
 
-
-        // COPY AND OPEN GOOGLE PLAY
+        /* =====================================
+           COPY AND OPEN GOOGLE PLAY
+        ===================================== */
 
         button.addEventListener("click", async () => {
 
@@ -755,7 +792,6 @@ groups.forEach((group, g) => {
 
             }
 
-
             if (!confirm.checked) {
 
                 status.style.color = "#fbbf24";
@@ -767,11 +803,9 @@ groups.forEach((group, g) => {
 
             }
 
-
             button.disabled = true;
 
             button.textContent = "Copying...";
-
 
             let copied = false;
 
@@ -785,7 +819,6 @@ groups.forEach((group, g) => {
 
             }
 
-
             if (copied) {
 
                 button.textContent =
@@ -797,7 +830,6 @@ groups.forEach((group, g) => {
 
                 status.textContent =
                     "Feedback copied. Opening Google Play...";
-
 
                 // OPEN GOOGLE PLAY AUTOMATICALLY
 
@@ -822,7 +854,6 @@ groups.forEach((group, g) => {
             }
 
         });
-
 
         card.append(
 
