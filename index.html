@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Expense Tracker - Day 3 &amp; Day 5 Feedback</title>
+<title>Neinar MineRush - Day 7 Feedback</title>
 
 <style>
 
@@ -173,7 +173,7 @@ footer {
 
 .navigation-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 12px;
 }
 
@@ -217,17 +217,16 @@ footer {
 
 .back-to-top {
     position: fixed;
-    right: 22px;
-    bottom: 22px;
-    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    right: 20px;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
     width: 56px;
     height: 56px;
-    padding: 0;
     margin: 0;
-    border: 2px solid #fbbf24;
+    padding: 0;
     border-radius: 50%;
+    border: 2px solid #a5b4fc;
     background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: #ffffff;
+    color: white;
     font-size: 30px;
     font-weight: bold;
     display: flex;
@@ -236,21 +235,43 @@ footer {
     box-shadow: 0 5px 20px rgba(0,0,0,0.45);
     cursor: pointer;
     z-index: 9999;
-    transition: 0.2s;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(15px);
+    transition: 0.25s ease;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
 }
 
 .back-to-top:hover {
     background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-4px);
+    transform: translateY(-3px);
 }
 
 .back-to-top:active {
-    transform: scale(0.94);
+    transform: scale(0.95);
 }
 
 .back-to-top:focus-visible {
-    outline: 3px solid #22d3ee;
-    outline-offset: 4px;
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media(max-width:850px) {
+
+    .navigation-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
 
 
@@ -285,15 +306,10 @@ footer {
 
     .back-to-top {
         right: 14px;
-        bottom: 18px;
-        bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+        bottom: calc(14px + env(safe-area-inset-bottom, 0px));
         width: 48px;
         height: 48px;
         font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 80px;
     }
 
 }
@@ -318,16 +334,13 @@ footer {
 
 <header id="top">
 
-<h1>EXPENSE TRACKER</h1>
+<h1>NEINAR MINERUSH</h1>
 
-<p>Personal Finance &amp; Budget Manager</p>
+<p>Explore • Build • Survive</p>
 
-<p>Closed Testing — Day 3 &amp; Day 5</p>
+<p>Closed Testing — Day 7</p>
 
-<h2>
-Income &amp; Expense Tracking<br>
-Transaction History &amp; Search
-</h2>
+<h2>Game Modes, Difficulty, Graphics, Animation &amp; UI</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -340,16 +353,15 @@ Transaction History &amp; Search
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
-Report any issues encountered during testing.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+href="https://play.google.com/store/apps/details?id=com.neinar.minerush"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Expense Tracker on Google Play
+Open Neinar MineRush on Google Play
 
 </a>
 
@@ -423,7 +435,7 @@ Open Expense Tracker on Google Play
 
 <footer>
 
-Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
+Neinar MineRush – Explore • Build • Survive | Closed Testing Day 7
 
 </footer>
 
@@ -435,7 +447,7 @@ Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
     id="backToTop"
     class="back-to-top"
     title="Back to Top"
-    aria-label="Scroll back to the top of the page">
+    aria-label="Scroll back to top">
 
     ↑
 
@@ -445,103 +457,121 @@ Expense Tracker | Closed Testing Day 3 &amp; Day 5 | MeriAsk
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+"https://play.google.com/store/apps/details?id=com.neinar.minerush";
 
 const groups = [
+
+
+// FIRST GROUP — FEEDBACK 1, 2, 3
 
 {
 
 id: "first",
 
-name: "FIRST — English",
+name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The income and expense tracking system in Expense Tracker is well organised and easy to understand. I particularly liked the step-by-step transaction entry process, which makes recording financial activities convenient. The options for entering amounts, selecting categories, choosing payment methods, and adding notes are useful. The transaction history also provides a clear overview of previously recorded financial activities.`,
+`The combination of Survival, Creative and Classic Minesweeper modes makes Neinar MineRush an interesting gaming experience. Each mode offers a different style of gameplay, allowing players to explore, build or solve puzzles according to their preferences. The colourful environments and attractive character designs complement the gameplay nicely. I particularly appreciate the variety of activities available within a single game.`,
 
-`I found the Add Income and Add Expense features convenient for managing everyday financial records. The transaction entry screens have a clean layout, and the fields are clearly labelled. Selecting categories and payment methods feels straightforward. I also appreciate the transaction history section, where income and expense records can be reviewed easily without making the interface feel complicated.`,
+`The isometric voxel graphics give Neinar MineRush a distinctive and attractive appearance. The detailed trees, grassy landscapes, water areas and snowy environments make world exploration visually enjoyable. The combination of purple and cyan interface elements creates a modern gaming atmosphere. Character designs and environmental details work nicely together, making the world feel colourful, engaging and interesting to explore.`,
 
-`The transaction management system provides a practical experience for recording daily income and expenses. I liked the ability to enter transaction titles, amounts, dates, and additional notes. These details help keep financial records organised. The history section presents transactions in a readable format, while the search and filtering options make finding specific financial entries more convenient.`
+`Survival Mode provides an engaging combination of exploration, resource collection, crafting and survival challenges. Managing resources while discovering different environments adds purpose to the gameplay. The difficulty encourages players to develop their skills gradually. The character animations, environmental graphics and accessible control buttons complement the survival experience, making exploration and resource management interesting activities throughout the game.`
 
 ]
 
 },
+
+
+// SECOND GROUP — FEEDBACK 4, 5
 
 {
 
 id: "second",
 
-name: "SECOND — English",
+name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Expense Tracker offers a simple and thoughtful approach to personal financial tracking. The separate options for adding income and expenses make recording transactions easy to understand. I appreciate the category selection feature because it helps organise different types of spending. The transaction history and filtering options are also helpful for reviewing financial activities and understanding daily spending patterns.`,
+`Creative Mode is an enjoyable addition for players who prefer exploring and building at their own pace. The attractive voxel environments provide a pleasant setting for creative activities. The inventory layout, crafting interface and action buttons have a consistent visual appearance. The combination of creative freedom and colourful graphics gives Neinar MineRush an appealing sandbox gaming experience.`,
 
-`I liked the structured transaction entry process in Expense Tracker. Entering financial amounts, selecting suitable categories, and choosing payment methods feels intuitive. The option to include transaction dates and notes adds useful flexibility. The history screen complements these features nicely by presenting recorded transactions in an organised manner, making it convenient to review previous income and expense entries.`
+`Neinar MineRush mein different biomes explore karna kaafi interesting experience hai. Green forest, snowy areas, trees aur water environments game ko attractive banate hain. World generation ki wajah se exploration mein variety milti hai. Character design aur colourful voxel graphics bhi kaafi appealing hain. Survival aur Creative Mode dono alag gameplay experience provide karte hain, jo game ko interesting banata hai.`
 
 ]
 
 },
+
+
+// THIRD GROUP — FEEDBACK 6, 7
 
 {
 
 id: "third",
 
-name: "THIRD — English",
+name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`The transaction history section is one of the features I particularly appreciate in Expense Tracker. Its organised layout makes financial records easy to read and understand. The search functionality is useful for locating specific transactions, while income and expense filters help separate different financial activities. Together with the transaction entry system, these features provide a convenient personal finance management experience.`,
+`Game ka purple aur cyan colour combination kaafi premium look deta hai. Joystick, mining button, attack button aur inventory controls ka design attractive hai. Character movement aur environmental animations gameplay ko visually engaging banate hain. Snow aur rain effects world exploration mein variety add karte hain. Overall graphics aur interface ka combination Neinar MineRush ko ek interesting sandbox game banata hai.`,
 
-`Expense Tracker makes recording everyday financial activities feel straightforward through its clearly designed transaction forms. I liked how the application separates income and expenses and provides relevant fields for each entry. The category and payment method options are practical additions. Reviewing recorded transactions through the history section also helps users maintain a better understanding of their personal financial records.`
+`Mujhe Neinar MineRush ka Classic Minesweeper Mode include karne ka concept kaafi achha laga. Survival aur Creative Mode ke saath puzzle gameplay bhi available hona game ki variety badhata hai. Different challenges players ko apni preference ke according mode choose karne ka option dete hain. Main menu aur colourful graphics bhi game ki overall presentation ko attractive banate hain.`
 
 ]
 
 },
+
+
+// FOURTH GROUP — FEEDBACK 8, 9
 
 {
 
 id: "fourth",
 
-name: "FOURTH — English",
+name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`The combination of transaction tracking and history management makes Expense Tracker a useful application for everyday financial organisation. I appreciate the ability to provide detailed information while recording income and expenses. The search option helps locate relevant entries, and the filtering system makes reviewing different transaction types convenient. The overall layout is clean, readable, and suitable for regular use.`,
+`Neinar MineRush के रंगीन 2.5D वॉक्सेल ग्राफिक्स गेम को एक आकर्षक पहचान देते हैं। हरे-भरे जंगल, बर्फीले क्षेत्र, पेड़, पानी और अलग-अलग प्राकृतिक वातावरण देखने में सुंदर लगते हैं। कैरेक्टर का डिजाइन और गेम के रंगों का संयोजन भी अच्छा है। अलग-अलग क्षेत्रों की खोज करने का अनुभव गेमप्ले में विविधता और रोमांच जोड़ता है।`,
 
-`I found the transaction entry interface thoughtfully designed, especially the options for entering amounts, choosing categories, and adding personal notes. These features make it easier to maintain meaningful financial records. The transaction history provides a convenient place to review previous activities, and its clear presentation helps distinguish income from expenses without requiring unnecessary effort from the user.`
+`इस गेम में सर्वाइवल, क्रिएटिव और क्लासिक माइनस्वीपर मोड का संयोजन काफी दिलचस्प है। प्रत्येक मोड खिलाड़ियों को अलग प्रकार का अनुभव प्रदान करता है। सर्वाइवल मोड में संसाधन जुटाने और चुनौतियों का सामना करने का अवसर मिलता है, जबकि क्रिएटिव मोड निर्माण और खोज के लिए अच्छा विकल्प है। अलग-अलग गेम मोड गेम को अधिक मनोरंजक बनाते हैं।`
 
 ]
 
 },
+
+
+// FIFTH GROUP — FEEDBACK 10, 11
 
 {
 
 id: "fifth",
 
-name: "FIFTH — English",
+name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`The income and expense management features are presented in a simple and user-friendly manner. I particularly liked the transaction date and payment method selection options because they help maintain detailed financial records. The history screen provides useful access to previous transactions, while search and filtering make financial information easier to explore. Overall, the experience feels practical and well organised.`,
+`गेम में बारिश, बर्फ और दिन-रात के बदलाव जैसे पर्यावरणीय प्रभाव दुनिया को अधिक जीवंत बनाते हैं। कैरेक्टर डिजाइन, पेड़ों की बनावट और प्राकृतिक क्षेत्रों के ग्राफिक्स आकर्षक हैं। जॉयस्टिक और एक्शन बटन का रंगीन डिजाइन गेम की थीम से मेल खाता है। इन्वेंट्री और क्राफ्टिंग इंटरफेस भी गेम की समग्र प्रस्तुति को बेहतर बनाते हैं।`,
 
-`Expense Tracker provides a convenient way to maintain personal financial records through its structured income and expense entry system. The transaction title, amount, category, and notes fields are useful for keeping information organised. I also appreciate the readable transaction history and separate income and expense filters, which make reviewing financial activities more comfortable and help users understand their spending habits.`
+`The inventory and crafting interfaces have an attractive visual style that complements the overall theme of Neinar MineRush. Resource categories, equipment slots and tool designs help present the available items in an organised manner. The purple borders and cyan highlights give the interface a distinctive appearance. These features add depth to the exploration, resource collection and crafting experience.`
 
 ]
 
 },
 
+
+// SIXTH GROUP — FEEDBACK 12, 13
+
 {
 
 id: "sixth",
 
-name: "SIXTH — English",
+name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`I appreciate how Expense Tracker combines straightforward transaction recording with an organised financial history. The step-by-step entry process makes the different transaction fields easy to understand. Having options for categories, payment methods, dates, and notes adds flexibility to financial tracking. The history search feature is another useful addition for finding particular records when reviewing previous financial activities.`,
+`Neinar MineRush ka visual environment aur audio presentation game ki adventure theme ko complement karte hain. Background music, sound effects, weather changes aur colourful landscapes exploration ko engaging banate hain. Snowy environments aur green forest areas ka visual difference bhi attractive hai. Character design aur premium interface elements milkar game ko ek distinctive aur enjoyable gaming experience dete hain.`,
 
-`The overall income and expense tracking experience in Expense Tracker feels practical and accessible. The transaction entry screens provide useful options without making the process unnecessarily complicated. I liked the clear presentation of financial records in the history section and the ability to filter different transaction types. These features work together to support organised and convenient everyday personal finance management.`
+`Neinar MineRush offers an appealing combination of sandbox exploration, survival challenges, creative building and classic puzzle gameplay. The colourful voxel graphics, character designs, different biomes and weather effects provide an attractive visual experience. The inventory, crafting menus and action controls complement the overall gaming theme. Having multiple gameplay styles within one game makes its concept particularly interesting and enjoyable.`
 
 ]
 
@@ -619,7 +649,7 @@ const root = document.getElementById("feedback");
 
 let feedbackNumber = 0;
 
-groups.forEach((group) => {
+groups.forEach((group, g) => {
 
     const heading = document.createElement("h2");
 
@@ -633,7 +663,7 @@ groups.forEach((group) => {
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft) => {
+    group.drafts.forEach((draft, i) => {
 
         feedbackNumber++;
 
@@ -856,9 +886,42 @@ groups.forEach((group) => {
 });
 
 
-// FLOATING BACK TO TOP FUNCTION
+// FLOATING BACK TO TOP FUNCTIONALITY
 
 const backToTop = document.getElementById("backToTop");
+
+
+// SHOW ARROW WHEN USER SCROLLS DOWN
+
+function updateBackToTop() {
+
+    if (window.scrollY > 200) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+}
+
+
+// DETECT PAGE SCROLL
+
+window.addEventListener(
+
+    "scroll",
+
+    updateBackToTop,
+
+    { passive: true }
+
+);
+
+
+// SCROLL DIRECTLY TO PAGE TOP
 
 backToTop.addEventListener("click", () => {
 
@@ -872,11 +935,17 @@ backToTop.addEventListener("click", () => {
 
         left: 0,
 
-        behavior: reduceMotion ? "auto" : "smooth"
+        behavior: reduceMotion ? "instant" : "smooth"
 
     });
 
 });
+
+
+// INITIAL ARROW VISIBILITY
+
+updateBackToTop();
+
 
 </script>
 
