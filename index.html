@@ -1,967 +1,417 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Neinar Heart Shooter - Day 5 Feedback</title>
-
-<style>
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: #0b1026;
-    color: #f8fafc;
-    font-family: Arial, sans-serif;
-    line-height: 1.7;
-}
-
-header {
-    text-align: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
-}
-
-header h1 {
-    margin: 0;
-    color: #fbbf24;
-}
-
-main {
-    max-width: 950px;
-    margin: auto;
-    padding: 20px;
-}
-
-h2 {
-    color: #22d3ee;
-    margin-top: 35px;
-}
-
-.card {
-    background: #1b2545;
-    border: 1px solid #38466b;
-    padding: 22px;
-    border-radius: 16px;
-    margin-bottom: 20px;
-}
-
-h3 {
-    color: #fbbf24;
-    margin-top: 0;
-}
-
-textarea {
-    width: 100%;
-    min-height: 220px;
-    padding: 16px;
-    background: #101831;
-    color: #f8fafc;
-    border: 1px solid #64748b;
-    border-radius: 10px;
-    font: inherit;
-    resize: vertical;
-}
-
-button {
-    width: 100%;
-    border: 0;
-    border-radius: 10px;
-    padding: 15px;
-    background: #6366f1;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 12px;
-    transition: 0.2s;
-}
-
-button:hover {
-    background: #4f46e5;
-}
-
-button:active {
-    transform: scale(0.98);
-}
-
-button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-small {
-    color: #94a3b8;
-}
-
-.status {
-    color: #34d399;
-    font-weight: bold;
-}
-
-a {
-    color: #22d3ee;
-}
-
-.notice {
-    background: #182442;
-    border-left: 4px solid #fbbf24;
-    padding: 16px;
-    border-radius: 8px;
-}
-
-label {
-    display: block;
-    margin-top: 12px;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-input[type="checkbox"] {
-    accent-color: #22c55e;
-    width: 17px;
-    height: 17px;
-    vertical-align: middle;
-    cursor: pointer;
-}
-
-.play-link {
-    display: block;
-    background: #059669;
-    color: white;
-    padding: 15px;
-    border-radius: 10px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 20px 0;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
-    background: #080d1c;
-}
-
-
-/* =========================================
-   QUICK NAVIGATION - 6 BUTTONS
-========================================= */
-
-.quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
-    padding: 20px;
-    border-radius: 16px;
-    margin: 20px 0;
-}
-
-.quick-navigation h3 {
-    text-align: center;
-    color: #fbbf24;
-    margin: 0 0 15px;
-    font-size: 20px;
-}
-
-.navigation-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-}
-
-.navigation-button {
-    display: block;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: white;
-    padding: 16px 10px;
-    border: 1px solid #818cf8;
-    border-radius: 12px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 17px;
-    transition: 0.2s;
-}
-
-.navigation-button span {
-    display: block;
-    font-size: 12px;
-    font-weight: normal;
-    color: #e0e7ff;
-    margin-top: 4px;
-}
-
-.navigation-button:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-2px);
-}
-
-.navigation-button:active {
-    transform: scale(0.97);
-}
-
-.feedback-heading {
-    scroll-margin-top: 20px;
-}
-
-
-/* =========================================
-   FLOATING BACK TO TOP BUTTON
-========================================= */
-
-.back-to-top {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    z-index: 9999;
-
-    width: 58px;
-    height: 58px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 0;
-    margin: 0;
-
-    border: 2px solid #6ee7b7;
-    border-radius: 50%;
-
-    background: linear-gradient(135deg,#059669,#10b981);
-    color: #ffffff;
-
-    font-size: 32px;
-    font-weight: bold;
-    line-height: 1;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-
-    cursor: pointer;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transform: translateY(15px);
-
-    transition:
-        opacity 0.25s,
-        visibility 0.25s,
-        transform 0.25s,
-        background 0.25s;
-}
-
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateY(0);
-}
-
-.back-to-top:hover {
-    background: linear-gradient(135deg,#047857,#059669);
-    transform: translateY(-4px);
-}
-
-.back-to-top:active {
-    transform: scale(0.92);
-}
-
-.back-to-top:focus-visible {
-    outline: 3px solid #fbbf24;
-    outline-offset: 4px;
-}
-
-
-/* =========================================
-   MOBILE RESPONSIVE DESIGN
-========================================= */
-
-@media(max-width:600px) {
-
-    main {
-        padding: 12px;
-    }
-
-    .card {
-        padding: 16px;
-    }
-
-    header h1 {
-        font-size: 26px;
-    }
-
-    .navigation-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .quick-navigation {
-        padding: 15px;
-    }
-
-    .navigation-button {
-        padding: 14px 8px;
-        font-size: 16px;
-    }
-
-    .back-to-top {
-        width: 50px;
-        height: 50px;
-        bottom: 18px;
-        right: 15px;
-        font-size: 28px;
-    }
-
-    footer {
-        padding-bottom: 85px;
-    }
-
-}
-
-@media(prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    .back-to-top,
-    .navigation-button {
-        transition: none;
-    }
-
-}
-
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neinar Fruit Merge - Day 8 &amp; 10 Feedback</title>
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: #0b1026;
+            color: #f8fafc;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #312e81, #7c3aed);
+        }
+
+        header h1 { margin: 0; color: #fbbf24; }
+        main { max-width: 950px; margin: auto; padding: 20px; }
+        h2 { color: #22d3ee; }
+        h3 { margin-top: 0; color: #fbbf24; }
+
+        .notice {
+            padding: 16px;
+            background: #182442;
+            border-left: 4px solid #fbbf24;
+            border-radius: 8px;
+        }
+
+        .play-link, .navigation-button {
+            display: block;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .play-link {
+            margin: 20px 0;
+            padding: 15px;
+            background: #059669;
+            border-radius: 10px;
+        }
+
+        .quick-navigation, .card {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #1b2545;
+            border: 1px solid #38466b;
+            border-radius: 16px;
+        }
+
+        .quick-navigation h3 { text-align: center; }
+
+        .navigation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .navigation-button {
+            padding: 14px 8px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            border: 1px solid #818cf8;
+            border-radius: 12px;
+        }
+
+        .navigation-button span {
+            display: block;
+            color: #e0e7ff;
+            font-size: 13px;
+            font-weight: normal;
+        }
+
+        .navigation-button:hover { background: #4338ca; }
+        .feedback-heading { scroll-margin-top: 20px; }
+
+        textarea {
+            width: 100%;
+            min-height: 220px;
+            padding: 16px;
+            background: #101831;
+            color: #f8fafc;
+            border: 1px solid #64748b;
+            border-radius: 10px;
+            font: inherit;
+            resize: vertical;
+        }
+
+        small { color: #a5b4ca; }
+        label { display: block; margin-top: 12px; cursor: pointer; }
+
+        input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            accent-color: #22c55e;
+            vertical-align: middle;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 12px;
+            padding: 15px;
+            background: #6366f1;
+            color: white;
+            border: 0;
+            border-radius: 10px;
+            font: inherit;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover:enabled { background: #4f46e5; }
+        button:disabled { opacity: 0.55; cursor: not-allowed; }
+        button.copied { background: #15803d; }
+        .status { color: #34d399; font-weight: bold; }
+        .status.error { color: #fca5a5; }
+
+        .back-to-top {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            z-index: 10;
+            width: 52px;
+            height: 52px;
+            margin: 0;
+            padding: 0;
+            border: 1px solid #a5b4fc;
+            border-radius: 50%;
+            box-shadow: 0 5px 18px #0007;
+            font-size: 25px;
+        }
+
+        .back-to-top[hidden] { display: none; }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #a5b4ca;
+            background: #080d1c;
+        }
+
+        @media (max-width: 600px) {
+            main { padding: 12px; }
+            header h1 { font-size: 26px; }
+            .quick-navigation, .card { padding: 15px; }
+            .navigation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+    </style>
 </head>
-
 <body>
+    <header id="page-top">
+        <h1>NEINAR FRUIT MERGE</h1>
+        <p>Closed Testing — Day 8 &amp; Day 10</p>
+        <h2>Day 8 — Screen, Buttons &amp; Sound</h2>
+        <h2>Day 10 — Progress Save &amp; Resume</h2>
+        <p>13 Feedback Drafts</p>
+    </header>
 
-<header id="page-top">
+    <main>
+        <div class="notice">
+            Edit each draft to reflect your actual testing experience before submitting private feedback.
+        </div>
 
-<h1>NEINAR HEART SHOOTER</h1>
-
-<p>Love Puzzle</p>
-
-<p>Closed Testing — Day 5</p>
-
-<h2>Graphics, Sound &amp; Animations</h2>
-
-<p>13 Feedback Drafts</p>
-
-</header>
-
-<main>
-
-<div class="notice">
-
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
-
-</div>
-
-<a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.heartshooter"
-target="_blank"
-rel="noopener noreferrer">
-
-Open Neinar Heart Shooter on Google Play
-
-</a>
-
-
-<!-- =====================================
-     QUICK NAVIGATION START
-====================================== -->
-
-<nav class="quick-navigation" aria-label="Feedback navigation">
-
-    <h3>QUICK NAVIGATION</h3>
-
-    <div class="navigation-grid">
-
-        <a href="#first" class="navigation-button">
-
-            FIRST ↓
-
-            <span>Feedback 1 - 3</span>
-
+        <a class="play-link" id="play-link"
+           href="https://play.google.com/store/apps/details?id=com.neinar.fruitmerge"
+           target="_blank" rel="noopener noreferrer">
+            Open Neinar Fruit Merge on Google Play
         </a>
 
-        <a href="#second" class="navigation-button">
-
-            SECOND ↓
-
-            <span>Feedback 4 - 5</span>
-
-        </a>
-
-        <a href="#third" class="navigation-button">
-
-            THIRD ↓
-
-            <span>Feedback 6 - 7</span>
-
-        </a>
-
-        <a href="#fourth" class="navigation-button">
-
-            FOURTH ↓
-
-            <span>Feedback 8 - 9</span>
-
-        </a>
-
-        <a href="#fifth" class="navigation-button">
-
-            FIFTH ↓
-
-            <span>Feedback 10 - 11</span>
-
-        </a>
-
-        <a href="#sixth" class="navigation-button">
-
-            SIXTH ↓
-
-            <span>Feedback 12 - 13</span>
-
-        </a>
-
-    </div>
-
-</nav>
-
-<!-- QUICK NAVIGATION END -->
-
-
-<div id="feedback"></div>
-
-</main>
-
-<footer>
-
-Neinar Heart Shooter – Love Puzzle | Closed Testing Day 5
-
-</footer>
-
-
-<!-- =====================================
-     FLOATING BACK TO TOP BUTTON
-====================================== -->
-
-<button
-    type="button"
-    id="backToTop"
-    class="back-to-top"
-    title="Back to Top"
-    aria-label="Back to Top"
->
-    ↑
-</button>
-
-
-<script>
-
-const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.heartshooter";
-
-
-/* =========================================
-   ALL 13 FEEDBACKS - 6 GROUPS
-========================================= */
-
-const groups = [
-
-{
-
-id: "first",
-
-name: "FIRST — Feedback 1 to 3",
-
-drafts: [
-
-`The colorful heart graphics in Neinar Heart Shooter give the game a beautiful and premium appearance. I particularly like the glossy heart designs and attractive visual details that complement the romantic puzzle theme. The combination of vibrant colors and magical backgrounds makes the gameplay visually enjoyable. These graphical elements create a pleasant atmosphere while solving different heart matching puzzles.`,
-
-`The variety of colorful heart designs makes Neinar Heart Shooter visually interesting and enjoyable. Each heart color is attractive, and the different designs add personality to the gameplay. I appreciate the combination of classic hearts and decorative styles available in the collection. The beautiful visual presentation makes matching hearts more entertaining and encourages players to explore additional customization options.`,
-
-`The magical world backgrounds are among my favorite visual features of Neinar Heart Shooter. The beautiful environments, colorful decorations, and fantasy themes create an attractive atmosphere for puzzle gameplay. Love Garden and Candy Kingdom have particularly interesting visual concepts. The different world themes give the adventure a charming identity and make exploring new levels feel more exciting and rewarding.`
-
-]
-
-},
-
-{
-
-id: "second",
-
-name: "SECOND — Feedback 4 to 5",
-
-drafts: [
-
-`The heart shooting and matching animations make Neinar Heart Shooter enjoyable to play. Watching colorful hearts travel toward their targets and disappear after successful matches creates a satisfying visual experience. I also appreciate the effects associated with successful combinations. These animations complement the shooting mechanics nicely and make completing puzzle objectives feel more entertaining, interactive, and visually rewarding.`,
-
-`Neinar Heart Shooter ke combo animations aur colorful particle effects mujhe kaafi attractive lage. Jab hearts successfully match hote hain aur combo score badhta hai, tab visual effects gameplay ko aur exciting banate hain. Golden sparkles aur colorful animations game ki magical theme ke saath achhe lagte hain. Accurate shots aur successful combinations ka experience kaafi satisfying feel hota hai.`
-
-]
-
-},
-
-{
-
-id: "third",
-
-name: "THIRD — Feedback 6 to 7",
-
-drafts: [
-
-`Neinar Heart Shooter ka background music game ki romantic aur magical theme ke saath kaafi achha match karta hai. Puzzle solve karte waqt pleasant music gameplay experience ko aur enjoyable banata hai. Colorful hearts aur beautiful backgrounds ke saath music ek relaxing atmosphere create karta hai. Mujhe game mein music preference adjust karne ka option bhi kaafi useful laga.`,
-
-`Game ke shooting aur heart matching sound effects gameplay ko kaafi entertaining banate hain. Jab successful shot lagta hai ya hearts match hote hain, tab sound feedback experience ko aur satisfying banata hai. Boosters aur combo effects ke saath audio presentation bhi interesting lagti hai. Neinar Heart Shooter mein colorful graphics aur gameplay sounds ka combination kaafi attractive feel hota hai.`
-
-]
-
-},
-
-{
-
-id: "fourth",
-
-name: "FOURTH — Feedback 8 to 9",
-
-drafts: [
-
-`Neinar Heart Shooter के रंगीन ग्राफिक्स और खूबसूरत दिलों का डिजाइन मुझे काफी आकर्षक लगा। बैंगनी रंग की थीम और चमकदार दिल गेम को एक सुंदर पहचान देते हैं। अलग-अलग पहेलियों के साथ खूबसूरत बैकग्राउंड देखने का अनुभव भी अच्छा है। ग्राफिक्स और एनिमेशन का संयोजन गेमप्ले को अधिक मनोरंजक बनाता है और खेलते समय एक सुखद अनुभव प्रदान करता है।`,
-
-`इस गेम में स्तर पूरा करने के बाद दिखाई देने वाले विजय प्रभाव मुझे काफी पसंद आए। रंगीन एनिमेशन, स्टार और रिवॉर्ड का प्रदर्शन सफलता के अनुभव को अधिक मनोरंजक बनाता है। दिलों को सही तरीके से मिलाकर पहेली पूरी करने पर मिलने वाली दृश्य प्रतिक्रिया अच्छी लगती है। ऐसे आकर्षक प्रभाव खिलाड़ी को अगले स्तर की चुनौती पूरी करने के लिए प्रेरित करते हैं।`
-
-]
-
-},
-
-{
-
-id: "fifth",
-
-name: "FIFTH — Feedback 10 to 11",
-
-drafts: [
-
-`Neinar Heart Shooter में साउंड और म्यूजिक को अपनी पसंद के अनुसार नियंत्रित करने का विकल्प काफी उपयोगी लगता है। दिलों को शूट करने और सफलतापूर्वक मिलाने के दौरान मिलने वाले ध्वनि प्रभाव गेमप्ले को रोचक बनाते हैं। खूबसूरत ग्राफिक्स के साथ संगीत का संयोजन भी अच्छा लगता है। अपनी सुविधा के अनुसार आवाज की सेटिंग बदलने की सुविधा अनुभव को बेहतर बनाती है।`,
-
-`The heart collection in Neinar Heart Shooter adds an attractive visual customization experience. Different heart designs aur colorful styles game ko unique appearance dete hain. I like exploring the available collection and discovering new designs. Beautiful launcher styles and magical themes also complement the heart matching concept. These customization options make the visual experience more interesting and provide additional motivation to collect rewards.`
-
-]
-
-},
-
-{
-
-id: "sixth",
-
-name: "SIXTH — Feedback 12 to 13",
-
-drafts: [
-
-`I really like the combination of colorful graphics, gameplay animations, and sound effects in Neinar Heart Shooter. Heart shooting aur matching ke visual effects gameplay ko kaafi engaging banate hain. The magical backgrounds create a pleasant atmosphere, while the audio effects complement successful shots. This combination of visual and sound elements makes solving heart puzzles an enjoyable and entertaining experience.`,
-
-`Neinar Heart Shooter offers an attractive visual presentation with colorful hearts, magical environments, and enjoyable animations. Game ki Royal Purple theme aur glossy heart designs kaafi beautiful lagte hain. I also appreciate the background music, matching sounds, and victory effects. The overall combination of graphics, sound, and animations complements the puzzle gameplay and creates a charming experience worth exploring further.`
-
-]
-
-}
-
-];
-
-
-/* =========================================
-   COPY FEEDBACK FUNCTION
-========================================= */
-
-async function copyFeedback(value) {
-
-    // Modern clipboard method
-
-    if (navigator.clipboard && window.isSecureContext) {
-
-        try {
-
-            await navigator.clipboard.writeText(value);
-
-            return true;
-
-        } catch (error) {
-
-            console.log("Trying fallback copy method.");
-
-        }
-
-    }
-
-    // Fallback clipboard method
-
-    const temp = document.createElement("textarea");
-
-    temp.value = value;
-
-    temp.style.position = "fixed";
-
-    temp.style.left = "-9999px";
-
-    temp.style.top = "0";
-
-    document.body.appendChild(temp);
-
-    temp.focus();
-
-    temp.select();
-
-    temp.setSelectionRange(0, temp.value.length);
-
-    let copied = false;
-
-    try {
-
-        copied = document.execCommand("copy");
-
-    } catch (error) {
-
-        copied = false;
-
-    }
-
-    temp.remove();
-
-    return copied;
-
-}
-
-
-/* =========================================
-   CREATE FEEDBACK CARDS
-========================================= */
-
-const root = document.getElementById("feedback");
-
-
-// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
-
-let feedbackNumber = 0;
-
-
-groups.forEach((group) => {
-
-    const heading = document.createElement("h2");
-
-    heading.textContent = group.name;
-
-
-    // NAVIGATION TARGET ID
-
-    heading.id = group.id;
-
-    heading.className = "feedback-heading";
-
-    root.appendChild(heading);
-
-
-    group.drafts.forEach((draft) => {
-
-        feedbackNumber++;
-
-        const card = document.createElement("section");
-
-        card.className = "card";
-
-
-        const title = document.createElement("h3");
-
-        title.textContent = "Feedback " + feedbackNumber;
-
-
-        const area = document.createElement("textarea");
-
-        area.value = draft.trim();
-
-        area.setAttribute(
-            "aria-label",
-            "Edit Feedback " + feedbackNumber
-        );
-
-
-        const counter = document.createElement("small");
-
-
-        // CHECKBOX REQUIRES ACTIVE CONFIRMATION
-
-        const confirm = document.createElement("input");
-
-        confirm.type = "checkbox";
-
-        confirm.checked = false;
-
-        confirm.defaultChecked = false;
-
-
-        const label = document.createElement("label");
-
-        label.append(
-
-            confirm,
-
-            document.createTextNode(
-
-                " I have reviewed this feedback and confirm that it reflects my actual testing experience."
-
-            )
-
-        );
-
-
-        const button = document.createElement("button");
-
-        button.type = "button";
-
-        button.textContent =
-            "Copy Feedback & Open Play Store";
-
-
-        const status = document.createElement("p");
-
-        status.className = "status";
-
-        status.setAttribute("aria-live", "polite");
-
-
-        /* =================================
-           AUTOMATIC WORD COUNTER
-        ================================= */
-
-        function update() {
-
-            const value = area.value.trim();
-
-            const words = value
-                ? value.split(/\s+/).length
-                : 0;
-
-            counter.textContent = words + " words";
-
-            button.disabled = !value || !confirm.checked;
-
-        }
-
-
-        // REVIEW UPDATED FEEDBACK AFTER EDITING
-
-        area.addEventListener("input", () => {
-
-            confirm.checked = false;
-
-            button.textContent =
-                "Copy Feedback & Open Play Store";
-
-            button.style.background = "#6366f1";
-
-            status.textContent = "";
-
-            update();
-
-        });
-
-
-        confirm.addEventListener("change", update);
-
-
-        /* =================================
-           COPY AND OPEN GOOGLE PLAY
-        ================================= */
-
-        button.addEventListener("click", async () => {
-
-            const value = area.value.trim();
-
-
-            if (!value) {
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Feedback is empty.";
-
-                return;
-
+        <nav class="quick-navigation" aria-label="Feedback navigation">
+            <h3>QUICK NAVIGATION</h3>
+            <div class="navigation-grid">
+                <a href="#first" class="navigation-button">FIRST ↓ <span>Feedback 1–3</span></a>
+                <a href="#second" class="navigation-button">SECOND ↓ <span>Feedback 4–5</span></a>
+                <a href="#third" class="navigation-button">THIRD ↓ <span>Feedback 6–7</span></a>
+                <a href="#fourth" class="navigation-button">FOURTH ↓ <span>Feedback 8–9</span></a>
+                <a href="#fifth" class="navigation-button">FIFTH ↓ <span>Feedback 10–11</span></a>
+                <a href="#sixth" class="navigation-button">SIXTH ↓ <span>Feedback 12–13</span></a>
+            </div>
+        </nav>
+
+        <div id="feedback"></div>
+    </main>
+
+    <footer>Neinar Fruit Merge | Closed Testing Day 8 &amp; Day 10</footer>
+
+    <button type="button" id="backToTop" class="back-to-top"
+            title="Back to Top" aria-label="Back to Top" hidden>↑</button>
+
+    <script>
+        const playUrl = document.getElementById("play-link").href;
+        const copyLabel = "Copy Feedback & Open Play Store";
+
+        const groups = [
+            {
+                id: "first",
+                name: "FIRST — Feedback 1 to 3",
+                drafts: [
+                    `The home screen was easy to understand when I opened Neinar Fruit Merge. Continue Run and Start New Run were clearly labeled, and I could find Settings without searching through several menus. I also liked seeing my Personal Best on the same screen. It helped me decide whether to return to my current round or start fresh and try for a higher score.`,
+
+                    `During a busy round, I could still read my score and see which fruit was coming next without losing track of the bowl. The fruit sequence at the bottom was useful when I wanted to check what a pair would turn into. I liked that the playing area stayed easy to follow even when several larger fruits took up most of the space.`,
+
+                    `Garden Grove mein background music mujhe kaafi relaxed laga. Main drop se pehle aim set karne mein time le raha tha, aur music us pace ke saath achha match kar raha tha. Sound Effects aur Music ke alag options bhi useful lage. Maine music band karke ek round khela aur merge ki awaaz phir bhi sun paaya, jo mujhe pasand aaya.`
+                ]
+            },
+            {
+                id: "second",
+                name: "SECOND — Feedback 4 to 5",
+                drafts: [
+                    `एक जैसे दो फलों को मिलाते समय जो आवाज़ आई, उससे मुझे तुरंत पता चला कि merge हो गया है। एक बार मैंने फल कटोरे के किनारे गिराया और उसके नीचे वाले फल से मिलने की आवाज़ सुनी। मेरी नज़र अगली चाल के लिए ऊपर थी, इसलिए वह छोटा-सा संकेत काम आया। मुझे अच्छा लगा कि आवाज़ खेलने में भी मदद करती है।`,
+
+                    `Maine vibration on rakhkar kuch moves try kiye. Khelte waqt halka vibration feel hua, jo mere liye kaafi comfortable tha. Phir Settings mein jaakar vibration off kiya aur kuch aur drops try kiye. Mujhe achha laga ki vibration ka option alag diya hai, kyunki main phone ko silent rakhte waqt bhi game ki settings apni pasand se set kar sakta hoon.`
+                ]
+            },
+            {
+                id: "third",
+                name: "THIRD — Feedback 6 to 7",
+                drafts: [
+                    `Settings में Music, Sound Effects और Vibration के नाम साफ दिखे, इसलिए सही विकल्प ढूँढना आसान रहा। मैंने Language से Hindi चुनी और फिर मुख्य स्क्रीन पर जाकर देखा कि ज़रूरी बटन समझ में आ रहे हैं। बाद में English पर वापस जाना भी आसान था। मुझे अच्छा लगा कि भाषा और आवाज़ की सेटिंग एक ही जगह से बदल सका।`,
+
+                    `The pause button was easy to spot when I needed to stop briefly in the middle of a run. I also tried Reduced Effects from Settings and liked having that option for a quieter visual experience. The score, next fruit, and fruit sequence were still easy to read. I could keep my attention on where to drop the fruit.`
+                ]
+            },
+            {
+                id: "fourth",
+                name: "FOURTH — Feedback 8 to 9",
+                drafts: [
+                    `I played until the bowl had a mix of small and large fruits, then closed the app and opened it again. Continue Run took me back to the same board with the score I had before closing. I remembered the pair I was trying to line up and could finish that move. That made it practical to play in short sessions.`,
+
+                    `Game band karne se pehle maine current score aur bowl ke right side mein rakhe bade fruit ki position note ki. Dobara app kholkar Continue Run dabaya to score wahi tha aur bada fruit bhi usi taraf dikh raha tha. Uske aas paas ka space dekhkar main apna agla drop plan kar paaya. Save aur resume ka flow mujhe simple laga.`
+                ]
+            },
+            {
+                id: "fifth",
+                name: "FIFTH — Feedback 10 to 11",
+                drafts: [
+                    `मैंने सुबह कुछ देर खेला और कटोरे में कई फल आने के बाद ऐप बंद कर दी। शाम को Continue Run दबाकर वही खेल फिर खोला। पिछला स्कोर दिख रहा था और मैंने जिस तरफ अगले फल के लिए जगह छोड़ी थी, वह भी वैसी ही मिली। इससे छोटे-छोटे समय में एक ही राउंड आगे बढ़ाना मेरे लिए आसान रहा।`,
+
+                    `I waited for a merge to finish, noted the new score, and closed the game. When I reopened it and tapped Continue Run, the newly merged fruit was still in the bowl and the score matched my note. I liked checking that particular moment because it gave me confidence that the move I had just completed had been saved.`
+                ]
+            },
+            {
+                id: "sixth",
+                name: "SIXTH — Feedback 12 to 13",
+                drafts: [
+                    `Maine ek hi round ko do baar close aur reopen karke dekha. Pehli baar kuch chhote fruits bowl mein the. Doosri baar tak board kaafi bhar chuka tha aur score bhi badh gaya tha. Dono baar Continue Run se wapas aane par mujhe us waqt wala board aur score mila. Beech mein break lekar bhi apni strategy continue karna achha laga.`,
+
+                    `I checked my current score during the round and my Personal Best on the home screen before reopening the game. Having those figures in their own places made it clear what I was working toward. After tapping Continue Run, I saw my previous board and current score again. I could carry on from there and keep trying to beat my best.`
+                ]
+            }
+        ];
+
+        async function copyFeedback(value) {
+            if (window.isSecureContext && navigator.clipboard) {
+                try {
+                    await navigator.clipboard.writeText(value);
+                    return true;
+                } catch {
+                    // Try the fallback if direct clipboard access is blocked.
+                }
             }
 
-
-            if (!confirm.checked) {
-
-                status.style.color = "#fbbf24";
-
-                status.textContent =
-                    "Please confirm that this feedback reflects your actual testing experience.";
-
-                return;
-
-            }
-
-
-            button.disabled = true;
-
-            button.textContent = "Copying...";
-
-
-            let copied = false;
+            const temporary = document.createElement("textarea");
+            temporary.value = value;
+            temporary.style.position = "fixed";
+            temporary.style.left = "-9999px";
+            temporary.style.top = "0";
+            document.body.appendChild(temporary);
 
             try {
-
-                copied = await copyFeedback(value);
-
-            } catch (error) {
-
-                copied = false;
-
+                temporary.focus();
+                temporary.select();
+                temporary.setSelectionRange(0, value.length);
+                return document.execCommand("copy");
+            } catch {
+                return false;
+            } finally {
+                temporary.remove();
             }
+        }
 
+        const feedbackRoot = document.getElementById("feedback");
+        let feedbackNumber = 0;
 
-            if (copied) {
+        for (const group of groups) {
+            const heading = document.createElement("h2");
+            heading.id = group.id;
+            heading.className = "feedback-heading";
+            heading.textContent = group.name;
+            feedbackRoot.appendChild(heading);
 
-                button.textContent =
-                    "Copied Successfully ✓";
+            for (const draft of group.drafts) {
+                feedbackNumber += 1;
 
-                button.style.background = "#16a34a";
+                const card = document.createElement("section");
+                card.className = "card";
 
-                status.style.color = "#34d399";
+                const title = document.createElement("h3");
+                title.textContent = "Feedback " + feedbackNumber;
 
-                status.textContent =
-                    "Feedback copied. Opening Google Play...";
+                const area = document.createElement("textarea");
+                area.value = draft;
+                area.setAttribute("aria-label", "Edit " + title.textContent);
 
+                const counter = document.createElement("small");
 
-                // OPEN GOOGLE PLAY AUTOMATICALLY
+                const confirmation = document.createElement("input");
+                confirmation.type = "checkbox";
 
-                window.location.assign(playUrl);
+                const label = document.createElement("label");
+                label.append(
+                    confirmation,
+                    document.createTextNode(
+                        " I have reviewed this feedback and confirm that it reflects my actual testing experience."
+                    )
+                );
 
-            } else {
+                const button = document.createElement("button");
+                button.type = "button";
+                button.textContent = copyLabel;
 
-                button.disabled = false;
+                const status = document.createElement("p");
+                status.className = "status";
+                status.setAttribute("aria-live", "polite");
 
-                button.textContent =
-                    "Copy Feedback & Open Play Store";
+                let copying = false;
 
-                status.style.color = "#f87171";
+                function update() {
+                    const value = area.value.trim();
+                    const words = value ? value.split(/\s+/).length : 0;
+                    counter.textContent = words + " words";
+                    button.disabled = copying || !value || !confirmation.checked;
+                }
 
-                status.textContent =
-                    "Automatic copy failed. Please copy the selected text manually.";
+                area.addEventListener("input", () => {
+                    confirmation.checked = false;
+                    button.textContent = copyLabel;
+                    button.classList.remove("copied");
+                    status.textContent = "";
+                    status.classList.remove("error");
+                    update();
+                });
 
-                area.focus();
+                confirmation.addEventListener("change", update);
 
-                area.select();
+                button.addEventListener("click", async () => {
+                    const value = area.value.trim();
+                    if (!value || !confirmation.checked || copying) return;
 
+                    copying = true;
+                    button.textContent = "Copying...";
+                    status.textContent = "";
+                    status.classList.remove("error");
+                    update();
+
+                    const copied = await copyFeedback(value);
+                    copying = false;
+
+                    if (area.value.trim() !== value || !confirmation.checked) {
+                        button.textContent = copyLabel;
+                        update();
+                        return;
+                    }
+
+                    if (copied) {
+                        button.textContent = "Copied Successfully ✓";
+                        button.classList.add("copied");
+                        status.textContent = "Feedback copied. Opening Google Play...";
+                        window.location.assign(playUrl);
+                    } else {
+                        button.textContent = copyLabel;
+                        status.classList.add("error");
+                        status.textContent =
+                            "Automatic copy failed. Please copy the selected text manually.";
+                        area.focus();
+                        area.select();
+                    }
+
+                    update();
+                });
+
+                card.append(title, area, counter, label, button, status);
+                feedbackRoot.appendChild(card);
+                update();
             }
+        }
 
+        const backToTop = document.getElementById("backToTop");
+
+        function updateBackToTop() {
+            backToTop.hidden = window.scrollY <= 250;
+        }
+
+        window.addEventListener("scroll", updateBackToTop, { passive: true });
+        window.addEventListener("pageshow", updateBackToTop);
+
+        backToTop.addEventListener("click", () => {
+            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "auto" : "smooth" });
         });
 
-
-        card.append(
-
-            title,
-
-            area,
-
-            counter,
-
-            label,
-
-            button,
-
-            status
-
-        );
-
-
-        root.appendChild(card);
-
-        update();
-
-    });
-
-});
-
-
-/* =========================================
-   FLOATING BACK TO TOP FUNCTIONALITY
-========================================= */
-
-const backToTop = document.getElementById("backToTop");
-
-
-function updateBackToTop() {
-
-    const scrollPosition =
-        window.scrollY ||
-        document.documentElement.scrollTop;
-
-    if (scrollPosition > 250) {
-
-        backToTop.classList.add("show");
-
-    } else {
-
-        backToTop.classList.remove("show");
-
-    }
-
-}
-
-
-// SHOW BUTTON WHEN PAGE IS SCROLLED DOWN
-
-window.addEventListener(
-    "scroll",
-    updateBackToTop,
-    { passive: true }
-);
-
-
-// SCROLL DIRECTLY TO THE TOP
-
-backToTop.addEventListener("click", () => {
-
-    const reduceMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reduceMotion ? "auto" : "smooth"
-
-    });
-
-});
-
-
-// INITIAL BUTTON VISIBILITY
-
-updateBackToTop();
-
-window.addEventListener("pageshow", updateBackToTop);
-
-</script>
-
+        updateBackToTop();
+    </script>
 </body>
 </html>
