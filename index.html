@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Connect Four - Day 3 &amp; Day 5 Feedback</title>
+<title>Neinar Helix Rush - Day 7 &amp; Day 9 Feedback</title>
 
 <style>
 
@@ -147,15 +148,15 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    padding: 25px 25px 90px;
+    padding: 25px;
     color: #94a3b8;
     background: #080d1c;
 }
 
 
-/* ==================================
-   QUICK NAVIGATION - SIX BUTTONS
-================================== */
+/* =========================================
+   QUICK NAVIGATION - 6 BUTTONS
+========================================= */
 
 .quick-navigation {
     background: #182442;
@@ -214,18 +215,18 @@ footer {
 }
 
 
-/* ==================================
+/* =========================================
    FLOATING BACK TO TOP BUTTON
-================================== */
+========================================= */
 
 .back-to-top {
     position: fixed;
-    bottom: 24px;
-    right: 24px;
+    bottom: 25px;
+    right: 25px;
     z-index: 9999;
 
-    width: 56px;
-    height: 56px;
+    width: 58px;
+    height: 58px;
 
     display: flex;
     align-items: center;
@@ -234,23 +235,42 @@ footer {
     padding: 0;
     margin: 0;
 
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: white;
-
-    border: 2px solid #a5b4fc;
+    border: 2px solid #6ee7b7;
     border-radius: 50%;
+
+    background: linear-gradient(135deg,#059669,#10b981);
+    color: #ffffff;
 
     font-size: 32px;
     font-weight: bold;
+    line-height: 1;
 
-    box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
 
     cursor: pointer;
-    transition: 0.2s;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.25s,
+        visibility 0.25s,
+        transform 0.25s,
+        background 0.25s;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    background: linear-gradient(135deg,#047857,#059669);
     transform: translateY(-4px);
 }
 
@@ -260,13 +280,13 @@ footer {
 
 .back-to-top:focus-visible {
     outline: 3px solid #fbbf24;
-    outline-offset: 3px;
+    outline-offset: 4px;
 }
 
 
-/* ==================================
+/* =========================================
    MOBILE RESPONSIVE DESIGN
-================================== */
+========================================= */
 
 @media(max-width:600px) {
 
@@ -296,11 +316,15 @@ footer {
     }
 
     .back-to-top {
-        right: 14px;
+        width: 50px;
+        height: 50px;
         bottom: 18px;
-        width: 48px;
-        height: 48px;
-        font-size: 27px;
+        right: 15px;
+        font-size: 28px;
+    }
+
+    footer {
+        padding-bottom: 85px;
     }
 
 }
@@ -311,31 +335,31 @@ footer {
         scroll-behavior: auto;
     }
 
-    button,
-    .navigation-button,
-    .back-to-top {
+    .back-to-top,
+    .navigation-button {
         transition: none;
     }
 
 }
 
 </style>
-
 </head>
 
 <body>
 
-<header id="top">
+<header id="page-top">
 
-<h1>CONNECT FOUR</h1>
+<h1>NEINAR HELIX RUSH</h1>
 
-<p>4 in a Row</p>
+<p>Bounce • Drop • Smash</p>
 
-<p>Closed Testing — Day 3 &amp; Day 5</p>
+<p>Closed Testing — Day 7 &amp; Day 9</p>
 
-<h2>Gameplay &amp; Controls · Two-Player Mode</h2>
+<h2>Day 7 — Levels &amp; Difficulty</h2>
 
-<p>13 Feedback Drafts</p>
+<h2>Day 9 — Boosters &amp; Rewards</h2>
+
+<p>13 Combined Feedback Drafts</p>
 
 </header>
 
@@ -350,18 +374,18 @@ results before submitting private feedback.
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.connectfour"
+href="https://play.google.com/store/apps/details?id=com.neinar.helixrush"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Connect Four on Google Play
+Open Neinar Helix Rush on Google Play
 
 </a>
 
 
-<!-- ==================================
-     SIX QUICK NAVIGATION BUTTONS
-=================================== -->
+<!-- =====================================
+     QUICK NAVIGATION START
+====================================== -->
 
 <nav class="quick-navigation" aria-label="Feedback navigation">
 
@@ -430,34 +454,35 @@ Open Connect Four on Google Play
 
 <footer>
 
-Connect Four – 4 in a Row | Closed Testing Day 3 &amp; Day 5
+Neinar Helix Rush | Closed Testing Day 7 &amp; Day 9
 
 </footer>
 
 
-<!-- FLOATING BACK TO TOP ARROW -->
+<!-- =====================================
+     FLOATING BACK TO TOP BUTTON
+====================================== -->
 
 <button
     type="button"
     id="backToTop"
     class="back-to-top"
     title="Back to Top"
-    aria-label="Scroll to top of page">
-
+    aria-label="Back to Top"
+>
     ↑
-
 </button>
 
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.connectfour";
+"https://play.google.com/store/apps/details?id=com.neinar.helixrush";
 
 
-/* ==================================
-   ALL 13 ORIGINAL FEEDBACK DRAFTS
-================================== */
+/* =========================================
+   ALL 13 FEEDBACKS - 6 GROUPS
+========================================= */
 
 const groups = [
 
@@ -465,15 +490,15 @@ const groups = [
 
 id: "first",
 
-name: "FIRST — Day 3: Gameplay & Controls",
+name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The disc dropping mechanism in Connect Four makes the gameplay interesting and easy to understand. I especially liked the simple column selection controls and the attractive red and yellow discs. The board design makes planning each move convenient. The combination of straightforward controls and strategic challenges provides an enjoyable experience for both beginners and experienced puzzle players.`,
+`The Adventure mode in Neinar Helix Rush offers an impressive variety of challenges with 500 levels and 10 different worlds. I like the colorful tower designs and the way difficulty gradually increases as players progress. The Adventure Map makes exploring available levels convenient. Having so many levels and different environments provides excellent motivation to continue playing and improving gameplay skills.`,
 
-`The gravity-based disc movement is a pleasant part of the gameplay experience. The glossy appearance of the discs and their dropping animations give the traditional Connect Four concept a modern presentation. Watching the board gradually fill creates an exciting strategic challenge. Overall, the visual presentation and simple gameplay mechanics make the game enjoyable and engaging.`,
+`The level unlocking and progression system in Neinar Helix Rush makes completing challenges feel rewarding. I appreciate being able to continue from my saved Adventure level without starting over. The Adventure Map provides a convenient way to explore unlocked levels. The combination of saved progress, level completion rewards, and increasing difficulty makes the game enjoyable for regular gameplay sessions.`,
 
-`I liked the variety of winning possibilities available in Connect Four. Creating horizontal, vertical, and diagonal combinations encourages players to think carefully before placing each disc. Planning moves while blocking the opponent adds an interesting strategic element. The highlighted winning combination also makes understanding the result easier. It is a pleasant game for practicing logical thinking.`
+`The difficulty progression in Neinar Helix Rush makes the gameplay interesting and encourages players to improve their timing. Different platform gaps and dangerous red sections require careful tower rotation and concentration. I like how these challenges make successful level completion feel satisfying. The combination of platform arrangements, character movement, and increasing difficulty creates an enjoyable and engaging gameplay experience.`
 
 ]
 
@@ -483,13 +508,13 @@ drafts: [
 
 id: "second",
 
-name: "SECOND — Day 3: Gameplay & Controls",
+name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`The Undo and Hint options are useful additions to the classic Connect Four experience. These features can help beginners understand different strategies and learn from their decisions. I appreciate having extra assistance while practicing regular matches. The clearly arranged controls make the gameplay approachable, while the strategic board encourages players to improve their skills over time.`,
+`The level completion and star rating system makes Neinar Helix Rush more rewarding. Receiving stars, coins, and score rewards after completing a tower creates a satisfying sense of achievement. I like the colorful completion screen and the convenient next level option. These features encourage players to improve their performance, complete more challenges, and explore additional Adventure levels.`,
 
-`The gameplay screen has an attractive and organized appearance. The blue board, colorful discs, player scorecards, and turn indicator work well together visually. I particularly like how the interface keeps attention focused on the main board. The simple presentation makes it convenient to understand the rules, plan moves, and enjoy the competitive nature of the game.`
+`The six different game modes in Neinar Helix Rush provide an enjoyable variety of challenges. Adventure, Endless, Time Challenge, Hardcore, Smash Challenge, and Daily Challenge offer different ways to experience the gameplay. I particularly appreciate having multiple objectives instead of repeating the same challenge. These modes make the game more engaging and provide additional opportunities to improve timing and rotation skills.`
 
 ]
 
@@ -499,13 +524,13 @@ drafts: [
 
 id: "third",
 
-name: "THIRD — Day 3: Gameplay & Controls",
+name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`The match result system adds an enjoyable sense of accomplishment to Connect Four. The victory presentation and highlighted winning discs make successful combinations rewarding. Having a dedicated New Game option also makes starting another match convenient. I like the overall concept of repeated strategic challenges, where each new match provides another opportunity to improve decision-making skills.`,
+`The Fire Smash and Super Drop boosters make Neinar Helix Rush especially exciting. These powerful abilities add variety to the regular tower challenges and make descending through platforms more entertaining. I like the attractive visual effects associated with these boosters. Using them at suitable moments adds an interesting strategic element and makes completing challenging levels feel even more rewarding.`,
 
-`Connect Four offers an interesting combination of classic puzzle mechanics and modern visual design. The disc placement controls, turn indicators, colorful board, and strategic winning combinations make the gameplay appealing. I also appreciate the availability of helpful controls such as Undo and Hint in regular matches. It is an entertaining concept for short gaming sessions and logical thinking practice.`
+`The Shield and Ghost boosters are interesting additions to Neinar Helix Rush. They provide useful options when facing challenging platform arrangements and dangerous sections. I appreciate having different abilities available instead of relying entirely on regular tower rotation. These boosters encourage strategic decisions during gameplay and make difficult challenges more approachable while maintaining the excitement of completing levels.`
 
 ]
 
@@ -515,13 +540,13 @@ drafts: [
 
 id: "fourth",
 
-name: "FOURTH — Day 5: Two-Player Mode",
+name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`The local two-player mode is one of the most appealing features of Connect Four. Playing against another person on the same device creates a fun competitive experience without requiring complicated multiplayer arrangements. Taking turns placing red and yellow discs encourages both players to plan their strategies carefully. This mode is especially suitable for enjoying quick matches with friends or family members.`,
+`The Slow Motion booster adds an enjoyable strategic element to Neinar Helix Rush. Having additional time to observe platform gaps and plan tower rotation can be helpful during challenging situations. I like the combination of timing based gameplay and useful booster abilities. These features make difficult levels more interesting and encourage players to experiment with different approaches to completing challenges.`,
 
-`I like the clear distinction between the red and yellow players in Two-Player Mode. The different disc colors and visible turn indicator make following the progress of a match straightforward. The organized board layout helps both players focus on their next moves. This simple approach provides an enjoyable experience while maintaining the strategic challenge of the traditional game.`
+`The coin collection system in Neinar Helix Rush makes gameplay more rewarding. The Magnet and 2X Coins boosters provide interesting opportunities to increase coin earnings while progressing through levels. I like collecting coins and using them to explore available customization options. These reward mechanics create additional objectives beyond level completion and encourage players to continue improving their gameplay performance.`
 
 ]
 
@@ -531,13 +556,13 @@ drafts: [
 
 id: "fifth",
 
-name: "FIFTH — Day 5: Two-Player Mode",
+name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`The score tracking feature is a nice addition to the local multiplayer experience. Displaying red wins, yellow wins, and draws allows players to follow their competition across multiple rounds. I appreciate the organized presentation of these details above the game board. It creates an interesting reason to play additional matches and improve strategies against friends and family.`,
+`The Daily Rewards feature in Neinar Helix Rush provides additional motivation to return to the game regularly. I appreciate having opportunities to collect rewards alongside normal Adventure gameplay. The combination of daily rewards, coin collection, and unlockable cosmetic items makes progression more interesting. These features create an enjoyable reward system that complements the challenging tower gameplay and encourages continued exploration.`,
 
-`Two-Player Mode makes Connect Four particularly interesting because both participants can develop their own strategies. Players must carefully balance creating winning combinations with preventing their opponent from connecting four discs. The combination of horizontal, vertical, and diagonal opportunities adds variety to each match. I like how such a simple concept can encourage thoughtful and competitive gameplay.`
+`The Rush Shop in Neinar Helix Rush offers an attractive selection of characters and cosmetic items. I particularly like the cute character designs, colorful previews, and clearly displayed coin prices. Unlocking new characters provides an enjoyable goal beyond completing levels. The combination of gameplay rewards and customization options makes collecting coins more meaningful and gives players additional reasons to continue playing.`
 
 ]
 
@@ -547,13 +572,13 @@ drafts: [
 
 id: "sixth",
 
-name: "SIXTH — Day 5: Two-Player Mode",
+name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`The option to start another match makes the two-player experience more convenient and enjoyable. Friends can challenge each other repeatedly, experiment with different strategies, and compare their results. The attractive board and easily distinguishable player colors complement the competitive gameplay. I particularly appreciate the simple approach to multiplayer gaming on a single mobile device.`,
+`The Towers and Trails customization features make Neinar Helix Rush more visually interesting. Different tower styles and decorative trails allow players to personalize their gameplay experience. I especially like the variety of trail designs, including Snowflakes, Bubbles, Golden Dust, and Galaxy Particles. These cosmetic options complement the colorful graphics and make unlocking new items feel enjoyable and rewarding.`,
 
-`Connect Four is an appealing strategy game for spending time with friends and family. The local Two-Player Mode offers an opportunity to enjoy friendly competition while developing logical thinking and planning skills. The colorful discs, attractive board, visible player turns, and score tracking create a well-organized experience. It is a simple yet engaging concept for players of different skill levels.`
+`Neinar Helix Rush offers an enjoyable combination of challenging levels, multiple game modes, useful boosters, and attractive rewards. I appreciate the Adventure progression system, star ratings, coin collection, and character customization options. The different booster abilities make challenging situations more interesting, while the Rush Shop provides additional goals. Together, these features create an engaging gameplay experience with plenty of content to explore.`
 
 ]
 
@@ -562,34 +587,9 @@ drafts: [
 ];
 
 
-/* ==================================
-   BACK TO TOP FUNCTION
-================================== */
-
-const backToTop = document.getElementById("backToTop");
-
-backToTop.addEventListener("click", () => {
-
-    const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reducedMotion ? "auto" : "smooth"
-
-    });
-
-});
-
-
-/* ==================================
-   COPY FUNCTION
-================================== */
+/* =========================================
+   COPY FEEDBACK FUNCTION
+========================================= */
 
 async function copyFeedback(value) {
 
@@ -610,6 +610,7 @@ async function copyFeedback(value) {
         }
 
     }
+
 
     // Fallback clipboard method
 
@@ -650,15 +651,17 @@ async function copyFeedback(value) {
 }
 
 
-/* ==================================
-   CREATE ALL FEEDBACK CARDS
-================================== */
+/* =========================================
+   CREATE FEEDBACK CARDS
+========================================= */
 
 const root = document.getElementById("feedback");
 
-// CONTINUOUS NUMBERING FROM 1 TO 13
+
+// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
 
 let feedbackNumber = 0;
+
 
 groups.forEach((group) => {
 
@@ -666,11 +669,15 @@ groups.forEach((group) => {
 
     heading.textContent = group.name;
 
+
+    // NAVIGATION TARGET ID
+
     heading.id = group.id;
 
     heading.className = "feedback-heading";
 
     root.appendChild(heading);
+
 
     group.drafts.forEach((draft) => {
 
@@ -691,11 +698,8 @@ groups.forEach((group) => {
         area.value = draft.trim();
 
         area.setAttribute(
-
             "aria-label",
-
             "Edit Feedback " + feedbackNumber
-
         );
 
 
@@ -732,7 +736,8 @@ groups.forEach((group) => {
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
 
         const status = document.createElement("p");
@@ -742,16 +747,16 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
-        /* WORD COUNTER */
+        /* =================================
+           AUTOMATIC WORD COUNTER
+        ================================= */
 
         function update() {
 
             const value = area.value.trim();
 
             const words = value
-
                 ? value.split(/\s+/).length
-
                 : 0;
 
             counter.textContent = words + " words";
@@ -768,7 +773,6 @@ groups.forEach((group) => {
             confirm.checked = false;
 
             button.textContent =
-
                 "Copy Feedback & Open Play Store";
 
             button.style.background = "#6366f1";
@@ -783,18 +787,20 @@ groups.forEach((group) => {
         confirm.addEventListener("change", update);
 
 
-        /* COPY FEEDBACK AND OPEN GOOGLE PLAY */
+        /* =================================
+           COPY AND OPEN GOOGLE PLAY
+        ================================= */
 
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
+
 
             if (!value) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Feedback is empty.";
 
                 return;
@@ -807,7 +813,6 @@ groups.forEach((group) => {
                 status.style.color = "#fbbf24";
 
                 status.textContent =
-
                     "Please confirm that this feedback reflects your actual testing experience.";
 
                 return;
@@ -836,7 +841,6 @@ groups.forEach((group) => {
             if (copied) {
 
                 button.textContent =
-
                     "Copied Successfully ✓";
 
                 button.style.background = "#16a34a";
@@ -844,7 +848,6 @@ groups.forEach((group) => {
                 status.style.color = "#34d399";
 
                 status.textContent =
-
                     "Feedback copied. Opening Google Play...";
 
 
@@ -854,21 +857,19 @@ groups.forEach((group) => {
 
             } else {
 
-                button.textContent =
+                button.disabled = false;
 
+                button.textContent =
                     "Copy Feedback & Open Play Store";
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-
                     "Automatic copy failed. Please copy the selected text manually.";
 
                 area.focus();
 
                 area.select();
-
-                update();
 
             }
 
@@ -891,6 +892,7 @@ groups.forEach((group) => {
 
         );
 
+
         root.appendChild(card);
 
         update();
@@ -899,8 +901,70 @@ groups.forEach((group) => {
 
 });
 
+
+/* =========================================
+   FLOATING BACK TO TOP FUNCTIONALITY
+========================================= */
+
+const backToTop = document.getElementById("backToTop");
+
+
+function updateBackToTop() {
+
+    const scrollPosition =
+        window.scrollY ||
+        document.documentElement.scrollTop;
+
+    if (scrollPosition > 250) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+}
+
+
+// SHOW BUTTON WHEN PAGE IS SCROLLED DOWN
+
+window.addEventListener(
+    "scroll",
+    updateBackToTop,
+    { passive: true }
+);
+
+
+// SCROLL DIRECTLY TO THE TOP
+
+backToTop.addEventListener("click", () => {
+
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+
+        top: 0,
+
+        left: 0,
+
+        behavior: reduceMotion ? "auto" : "smooth"
+
+    });
+
+});
+
+
+// INITIAL BUTTON VISIBILITY
+
+updateBackToTop();
+
+window.addEventListener("pageshow", updateBackToTop);
+
 </script>
 
 </body>
-
 </html>
