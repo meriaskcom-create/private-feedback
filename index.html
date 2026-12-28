@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar CoupleVerse - Day 7 &amp; Day 9 Feedback</title>
+<title>Neinar Prism Pulse - Day 7, Day 9 &amp; Day 11 Feedback</title>
 
 <style>
 
@@ -155,7 +155,7 @@ footer {
 
 
 /* =========================================
-   QUICK NAVIGATION - 6 BUTTONS
+   QUICK NAVIGATION - SIX BUTTONS
 ========================================= */
 
 .quick-navigation {
@@ -221,56 +221,31 @@ footer {
 
 .back-to-top {
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    z-index: 9999;
-
-    width: 58px;
-    height: 58px;
-
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    right: 22px;
+    width: 56px;
+    height: 56px;
+    margin: 0;
+    padding: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-
-    padding: 0;
-    margin: 0;
-
-    border: 2px solid #6ee7b7;
-    border-radius: 50%;
-
-    background: linear-gradient(135deg,#059669,#10b981);
+    background: linear-gradient(135deg,#6366f1,#7c3aed);
     color: #ffffff;
-
-    font-size: 32px;
+    border: 2px solid #a5b4fc;
+    border-radius: 50%;
+    font-size: 30px;
     font-weight: bold;
+    text-decoration: none;
     line-height: 1;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
-
     cursor: pointer;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transform: translateY(15px);
-
-    transition:
-        opacity 0.25s,
-        visibility 0.25s,
-        transform 0.25s,
-        background 0.25s;
-}
-
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateY(0);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+    z-index: 9999;
+    transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#047857,#059669);
+    background: linear-gradient(135deg,#4f46e5,#6d28d9);
     transform: translateY(-4px);
 }
 
@@ -316,15 +291,15 @@ footer {
     }
 
     .back-to-top {
-        width: 50px;
-        height: 50px;
-        bottom: 18px;
-        right: 15px;
-        font-size: 28px;
+        width: 48px;
+        height: 48px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        right: 16px;
+        font-size: 26px;
     }
 
     footer {
-        padding-bottom: 85px;
+        padding-bottom: 80px;
     }
 
 }
@@ -335,8 +310,9 @@ footer {
         scroll-behavior: auto;
     }
 
-    .back-to-top,
-    .navigation-button {
+    button,
+    .navigation-button,
+    .back-to-top {
         transition: none;
     }
 
@@ -347,17 +323,21 @@ footer {
 
 <body>
 
-<header id="page-top">
+<header id="top">
 
-<h1>NEINAR COUPLEVERSE</h1>
+<h1>NEINAR PRISM PULSE</h1>
 
-<p>Love &amp; Fun</p>
+<p>Match Colors. Feel the Pulse.</p>
 
-<p>Closed Testing — Day 7 &amp; Day 9</p>
+<p>Version V26 (1.0.1)</p>
 
-<h2>Romantic Features</h2>
+<p>Closed Testing — Day 7, Day 9 &amp; Day 11</p>
 
-<h2>Relationship Tools</h2>
+<h2>Levels, Worlds &amp; Game Modes</h2>
+
+<h2>Power-ups, Rewards &amp; Achievements</h2>
+
+<h2>Performance &amp; Progress Saving</h2>
 
 <p>13 Feedback Drafts</p>
 
@@ -369,16 +349,17 @@ footer {
 
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
+results before submitting private feedback. Include any
+issues or suggestions you genuinely experienced.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.coupleverse"
+href="https://play.google.com/store/apps/details?id=com.neinar.prismpulse"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar CoupleVerse on Google Play
+Open Neinar Prism Pulse on Google Play
 
 </a>
 
@@ -454,37 +435,41 @@ Open Neinar CoupleVerse on Google Play
 
 <footer>
 
-Neinar CoupleVerse – Love &amp; Fun | Closed Testing Day 7 &amp; Day 9
+Neinar Prism Pulse | V26 (1.0.1) | Closed Testing Day 7, Day 9 &amp; Day 11
 
 </footer>
 
 
 <!-- =====================================
-     FLOATING BACK TO TOP BUTTON
+     FLOATING BACK TO TOP ARROW
 ====================================== -->
 
-<button
-    type="button"
-    id="backToTop"
+<a
+    href="#top"
     class="back-to-top"
     title="Back to Top"
     aria-label="Back to Top"
 >
+
     ↑
-</button>
+
+</a>
 
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.coupleverse";
+"https://play.google.com/store/apps/details?id=com.neinar.prismpulse";
 
 
 /* =========================================
-   ALL 13 FEEDBACKS - 6 GROUPS
+   ALL 13 FEEDBACKS - SIX GROUPS
 ========================================= */
 
 const groups = [
+
+
+/* FIRST - FEEDBACK 1, 2, 3 */
 
 {
 
@@ -494,15 +479,18 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`The Love Letters feature in Neinar CoupleVerse is a beautiful addition to the application. I particularly like the idea of expressing romantic feelings through personalized messages and attractive letter designs. The romantic graphics make this section feel more special and meaningful. Having a sharing option also provides a lovely way to send thoughtful messages and celebrate special moments with a partner.`,
+`Neinar Prism Pulse offers an interesting adventure concept with its extensive collection of 1000 levels. I appreciate the variety of challenges and the gradual difficulty progression, which encourages players to improve their timing and color matching skills. The beginner friendly approach of the V26 update makes the initial levels more approachable. The colorful obstacles and level progression system provide an enjoyable experience that encourages continued gameplay.`,
 
-`The Love Coupon Studio is one of the most creative features of Neinar CoupleVerse. The collection of 100 love coupon templates offers interesting ideas for romantic surprises and meaningful activities. The colorful designs and thoughtful presentation make the coupons visually appealing. This feature provides couples with an enjoyable way to express appreciation, plan special experiences and make everyday moments more memorable.`,
+`The collection of 10 different worlds in Neinar Prism Pulse makes the adventure concept particularly appealing. The colorful environments, creative backgrounds, and unique obstacle designs add variety to the gameplay. I like how different worlds can provide fresh challenges while maintaining the original color matching mechanics. The combination of attractive graphics and progressive challenges makes exploring new levels an exciting part of the gaming experience.`,
 
-`I really like the concept of virtual hugs, kisses and surprise gifts in CoupleVerse. These features provide a sweet and playful way for partners to express affection. The romantic animations and attractive graphics make the experience more engaging. Bringing these little gestures together within one application is a thoughtful idea, especially for couples who enjoy celebrating their relationship through creative digital activities.`
+`Neinar Prism Pulse has an entertaining concept with 15 game modes and a wide variety of obstacle designs. The different gameplay styles provide opportunities to practice timing, concentration, and ball control. I particularly appreciate the creative use of rotating rings and colorful barriers. Having multiple challenges within one game makes the overall experience more interesting and provides additional reasons to return for another gameplay session.`
 
 ]
 
 },
+
+
+/* SECOND - FEEDBACK 4, 5 */
 
 {
 
@@ -512,13 +500,16 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`The Relationship Days Counter and Anniversary Tracker are thoughtful additions to Neinar CoupleVerse. Keeping track of important relationship dates and celebrating milestones makes the application feel more personal. I appreciate the attractive presentation of relationship information and special occasions. These features offer a meaningful way for couples to remember their journey together and look forward to celebrating many more beautiful moments.`,
+`The level selection and unlocking system in Neinar Prism Pulse provides a clear sense of progression. Completing challenges and moving toward the next level creates a satisfying gameplay objective. I appreciate the organized level structure and the opportunity to improve skills gradually. The colorful presentation and rewarding completion experience make the adventure mode appealing, while the progression system encourages players to continue exploring additional challenges.`,
 
-`Neinar CoupleVerse ka Romantic Challenges section mujhe kaafi interesting laga. Different romantic activities aur creative challenges couples ko quality time spend karne ke liye achhe ideas dete hain. Beautiful animations aur colorful graphics is experience ko aur special banate hain. Mujhe app mein entertainment ke saath relationship bonding ko importance dene ka concept kaafi pasand aaya. Overall ye feature enjoyable lagta hai.`
+`The combination of regular adventure levels and special boss battles makes Neinar Prism Pulse an interesting arcade game. The V26 beginner difficulty improvements are a welcome approach to helping new players understand the gameplay mechanics. I appreciate the balance between learning basic controls and progressing toward more challenging obstacles. The variety of challenges gives players opportunities to develop their skills while enjoying the colorful gaming environment.`
 
 ]
 
 },
+
+
+/* THIRD - FEEDBACK 6, 7 */
 
 {
 
@@ -528,13 +519,16 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`CoupleVerse mein 18 romantic tools ka collection mujhe kaafi useful laga. Relationship Days Counter, Anniversary Tracker aur Special Days Countdown jaise features relationship ko aur memorable banane mein help kar sakte hain. Ek hi application mein itne interesting tools available hona achhi baat hai. Romantic theme aur attractive graphics ki wajah se in features ka overall presentation bhi kaafi beautiful lagta hai.`,
+`The power-ups and boosters in Neinar Prism Pulse add an interesting strategic element to the color matching gameplay. Having additional abilities available during challenging situations makes the gameplay concept more engaging. I appreciate how these features can complement the timing and concentration required to overcome obstacles. The combination of creative challenges, colorful effects, and helpful power-ups provides an entertaining arcade experience with additional gameplay variety.`,
 
-`Neinar CoupleVerse ka calendar aur reminder system ka concept mujhe bahut pasand aaya. Important relationship dates, anniversaries aur special occasions ko manage karne ke liye ye features useful lagte hain. Date selection aur countdown ka combination bhi kaafi interesting hai. Romantic design ke saath practical relationship tools ka inclusion app ko sirf entertaining hi nahi balki daily life ke liye bhi meaningful banata hai.`
+`The coin and reward system in Neinar Prism Pulse provides additional motivation to complete levels and explore different challenges. Earning rewards creates a satisfying sense of accomplishment and gives players meaningful objectives beyond simply completing obstacles. I particularly like the connection between gameplay progression and customization opportunities. The reward system complements the colorful arcade experience and encourages players to continue improving their performance over time.`
 
 ]
 
 },
+
+
+/* FOURTH - FEEDBACK 8, 9 */
 
 {
 
@@ -544,13 +538,16 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Neinar CoupleVerse ऐप में लव लेटर्स और लव कूपन बनाने का विचार मुझे काफी सुंदर लगा। अलग-अलग रोमांटिक डिजाइन और कूपन टेम्पलेट्स पार्टनर को खास महसूस कराने के लिए अच्छे विकल्प प्रदान करते हैं। सुंदर ग्राफिक्स और आकर्षक रंग इन फीचर्स को और दिलचस्प बनाते हैं। अपने प्यार और भावनाओं को रचनात्मक तरीके से व्यक्त करने के लिए यह एक अच्छा माध्यम लगता है।`,
+`The collection of 60 player skins is an attractive customization concept in Neinar Prism Pulse. Different ball designs and colorful appearances give players opportunities to personalize their gameplay experience. I appreciate the inclusion of a dedicated skin shop because it provides another enjoyable objective for collecting coins and progressing through challenges. The customization features complement the premium neon graphics and make the overall game more visually interesting.`,
 
-`इस ऐप में रिलेशनशिप काउंटर और एनिवर्सरी ट्रैकर जैसे फीचर्स मुझे विशेष रूप से पसंद आए। रिश्ते से जुड़ी महत्वपूर्ण तारीखों और साथ बिताए गए समय को याद रखने का विचार काफी अच्छा है। स्पेशल डे काउंटडाउन भी एक दिलचस्प सुविधा है। ऐप का रोमांटिक डिजाइन इन सभी फीचर्स को आकर्षक बनाता है और कपल्स के लिए एक सुंदर अनुभव प्रदान करता है।`
+`The achievement and player ranking systems in Neinar Prism Pulse provide interesting long term gameplay objectives. The collection of 50 achievements and 10 player ranks encourages players to explore different challenges and improve their skills. I appreciate the idea of recognizing gameplay milestones through a structured progression system. These features add a rewarding sense of accomplishment and make the overall arcade experience more engaging.`
 
 ]
 
 },
+
+
+/* FIFTH - FEEDBACK 10, 11 */
 
 {
 
@@ -560,13 +557,16 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Neinar CoupleVerse में उपलब्ध XP, रैंक और अचीवमेंट सिस्टम का विचार काफी दिलचस्प है। अलग-अलग रोमांटिक गतिविधियों और चुनौतियों को पूरा करने के साथ प्रगति देखने का अनुभव मनोरंजन को बढ़ा सकता है। सुंदर बैज और आकर्षक ग्राफिक्स इस सिस्टम को और खास बनाते हैं। कपल्स को नई गतिविधियां आजमाने और ऐप के विभिन्न फीचर्स इस्तेमाल करने के लिए यह एक अच्छा प्रोत्साहन है।`,
+`The daily challenge feature in Neinar Prism Pulse adds variety and provides additional motivation to return to the game regularly. I like the combination of daily objectives, coin rewards, achievements, and player progression. These features create interesting goals beyond the standard adventure levels. The colorful gameplay and reward based progression system complement each other nicely, making the overall concept entertaining and appealing for regular arcade game players.`,
 
-`The inclusion of relationship widgets and reminders makes Neinar CoupleVerse an appealing companion for couples. Having important dates, anniversary information and relationship milestones easily accessible is a thoughtful concept. I also appreciate how these practical features complement the romantic activities available throughout the application. The combination of useful relationship tools and attractive visual design gives CoupleVerse a distinctive and meaningful identity.`
+`Neinar Prism Pulse provides an enjoyable arcade experience through its colorful graphics and responsive gameplay mechanics. During my testing session, the loading experience felt convenient, and the ball movement and obstacle animations appeared smooth. I appreciate the combination of attractive visual effects and comfortable gameplay performance. Maintaining consistent responsiveness during color matching challenges is particularly important, and the overall presentation made my testing experience enjoyable.`
 
 ]
 
 },
+
+
+/* SIXTH - FEEDBACK 12, 13 */
 
 {
 
@@ -576,9 +576,9 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Neinar CoupleVerse mein Love Letters, Virtual Hug, Virtual Kiss aur Surprise Gifts jaise romantic features kaafi creative lagte hain. Saath hi Relationship Counter, Anniversary Tracker aur Reminders jaise tools app ko aur useful banate hain. Beautiful animations aur romantic graphics overall experience ko attractive banate hain. Mujhe entertainment, romantic surprises aur practical relationship management ko ek application mein combine karne ka idea bahut pasand aaya.`,
+`The automatic progress saving feature in Neinar Prism Pulse is a useful addition to the overall gaming experience. Being able to continue previously completed progress makes the adventure mode more convenient. I appreciate the importance of retaining unlocked levels, collected coins, and player achievements between gameplay sessions. A reliable saving system complements the extensive level collection and encourages players to continue their adventure without unnecessary repetition.`,
 
-`Neinar CoupleVerse brings together an impressive collection of romantic activities and meaningful relationship tools. From personalized love letters and creative coupons to anniversary tracking, special day countdowns and achievements, the application offers several interesting ways to celebrate a relationship. The beautiful graphics and romantic presentation complement these features nicely. I appreciate the thoughtful concept of helping couples create enjoyable experiences and celebrate their journey together.`
+`Neinar Prism Pulse offers an attractive combination of colorful arcade gameplay, creative obstacles, and rewarding progression. During my testing session, I appreciated the responsive controls and comfortable navigation between different game sections. The focus on Android device compatibility, efficient performance, and automatic progress saving is valuable for casual players. A stable experience with balanced resource usage makes the game particularly appealing for longer gameplay sessions.`
 
 ]
 
@@ -682,15 +682,22 @@ groups.forEach((group) => {
 
         feedbackNumber++;
 
+
+        // CREATE FEEDBACK CARD
+
         const card = document.createElement("section");
 
         card.className = "card";
 
 
+        // FEEDBACK TITLE
+
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
+
+        // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
@@ -701,6 +708,8 @@ groups.forEach((group) => {
             "Edit Feedback " + feedbackNumber
         );
 
+
+        // WORD COUNTER
 
         const counter = document.createElement("small");
 
@@ -731,13 +740,16 @@ groups.forEach((group) => {
         );
 
 
+        // COPY BUTTON
+
         const button = document.createElement("button");
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
 
+
+        // STATUS MESSAGE
 
         const status = document.createElement("p");
 
@@ -747,7 +759,7 @@ groups.forEach((group) => {
 
 
         /* =================================
-           AUTOMATIC WORD COUNTER
+           UPDATE WORD COUNT AND BUTTON
         ================================= */
 
         function update() {
@@ -755,7 +767,9 @@ groups.forEach((group) => {
             const value = area.value.trim();
 
             const words = value
+
                 ? value.split(/\s+/).length
+
                 : 0;
 
             counter.textContent = words + " words";
@@ -826,6 +840,7 @@ groups.forEach((group) => {
 
             let copied = false;
 
+
             try {
 
                 copied = await copyFeedback(value);
@@ -875,6 +890,8 @@ groups.forEach((group) => {
         });
 
 
+        // ADD ALL ELEMENTS TO CARD
+
         card.append(
 
             title,
@@ -892,76 +909,18 @@ groups.forEach((group) => {
         );
 
 
+        // ADD CARD TO PAGE
+
         root.appendChild(card);
+
+
+        // INITIAL UPDATE
 
         update();
 
     });
 
 });
-
-
-/* =========================================
-   FLOATING BACK TO TOP FUNCTIONALITY
-========================================= */
-
-const backToTop = document.getElementById("backToTop");
-
-
-function updateBackToTop() {
-
-    const scrollPosition =
-        window.scrollY ||
-        document.documentElement.scrollTop;
-
-    if (scrollPosition > 250) {
-
-        backToTop.classList.add("show");
-
-    } else {
-
-        backToTop.classList.remove("show");
-
-    }
-
-}
-
-
-// SHOW BUTTON WHEN PAGE IS SCROLLED DOWN
-
-window.addEventListener(
-    "scroll",
-    updateBackToTop,
-    { passive: true }
-);
-
-
-// SCROLL DIRECTLY TO THE TOP
-
-backToTop.addEventListener("click", () => {
-
-    const reduceMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    window.scrollTo({
-
-        top: 0,
-
-        left: 0,
-
-        behavior: reduceMotion ? "auto" : "smooth"
-
-    });
-
-});
-
-
-// INITIAL BUTTON VISIBILITY
-
-updateBackToTop();
-
-window.addEventListener("pageshow", updateBackToTop);
 
 </script>
 
