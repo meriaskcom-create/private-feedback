@@ -1,1337 +1,419 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Neinar PetVerse - Final Overall Feedback</title>
-
-<style>
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: #0b1026;
-    color: #f8fafc;
-    font-family: Arial, sans-serif;
-    line-height: 1.7;
-}
-
-header {
-    text-align: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
-}
-
-header h1 {
-    margin: 0;
-    color: #fbbf24;
-}
-
-main {
-    max-width: 950px;
-    margin: auto;
-    padding: 20px;
-}
-
-h2 {
-    color: #22d3ee;
-    margin-top: 35px;
-}
-
-.card {
-    background: #1b2545;
-    border: 1px solid #38466b;
-    padding: 22px;
-    border-radius: 16px;
-    margin-bottom: 20px;
-}
-
-h3 {
-    color: #fbbf24;
-    margin-top: 0;
-}
-
-textarea {
-    width: 100%;
-    min-height: 220px;
-    padding: 16px;
-    background: #101831;
-    color: #f8fafc;
-    border: 1px solid #64748b;
-    border-radius: 10px;
-    font: inherit;
-    resize: vertical;
-}
-
-button {
-    width: 100%;
-    border: 0;
-    border-radius: 10px;
-    padding: 15px;
-    background: #6366f1;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 12px;
-    transition: 0.2s;
-}
-
-button:hover {
-    background: #4f46e5;
-}
-
-button:active {
-    transform: scale(0.98);
-}
-
-button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-small {
-    color: #94a3b8;
-}
-
-.status {
-    color: #34d399;
-    font-weight: bold;
-}
-
-a {
-    color: #22d3ee;
-}
-
-.notice {
-    background: #182442;
-    border-left: 4px solid #fbbf24;
-    padding: 16px;
-    border-radius: 8px;
-}
-
-label {
-    display: block;
-    margin-top: 12px;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-input[type="checkbox"] {
-    accent-color: #22c55e;
-    width: 17px;
-    height: 17px;
-    vertical-align: middle;
-    cursor: pointer;
-}
-
-.play-link {
-    display: block;
-    background: #059669;
-    color: white;
-    padding: 15px;
-    border-radius: 10px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 20px 0;
-}
-
-.play-link:hover {
-    background: #047857;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
-    background: #080d1c;
-}
-
-
-/* =========================================
-   LANGUAGE LABEL
-========================================= */
-
-.language-label {
-    display: inline-block;
-    background: #312e81;
-    color: #e0e7ff;
-    border: 1px solid #6366f1;
-    padding: 4px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-
-/* =========================================
-   CHARACTER COUNTER
-========================================= */
-
-.counter-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 8px;
-}
-
-.character-counter {
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.word-counter {
-    font-size: 13px;
-    color: #94a3b8;
-}
-
-.character-valid {
-    color: #34d399;
-}
-
-.character-warning {
-    color: #fbbf24;
-}
-
-.character-invalid {
-    color: #f87171;
-}
-
-.limit-message {
-    font-size: 13px;
-    color: #f87171;
-    margin-top: 5px;
-}
-
-.limit-progress {
-    height: 6px;
-    background: #101831;
-    border-radius: 10px;
-    overflow: hidden;
-    margin-top: 8px;
-}
-
-.limit-progress-fill {
-    height: 100%;
-    width: 0;
-    background: #22c55e;
-    border-radius: 10px;
-    transition: width 0.2s, background 0.2s;
-}
-
-
-/* =========================================
-   QUICK NAVIGATION - SIX BUTTONS
-========================================= */
-
-.quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
-    padding: 20px;
-    border-radius: 16px;
-    margin: 20px 0;
-}
-
-.quick-navigation h3 {
-    text-align: center;
-    color: #fbbf24;
-    margin: 0 0 15px;
-    font-size: 20px;
-}
-
-.navigation-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-}
-
-.navigation-button {
-    display: block;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
-    color: white;
-    padding: 16px 10px;
-    border: 1px solid #818cf8;
-    border-radius: 12px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 17px;
-    transition: 0.2s;
-}
-
-.navigation-button span {
-    display: block;
-    font-size: 12px;
-    font-weight: normal;
-    color: #e0e7ff;
-    margin-top: 4px;
-}
-
-.navigation-button:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
-    transform: translateY(-2px);
-}
-
-.navigation-button:active {
-    transform: scale(0.97);
-}
-
-.feedback-heading {
-    scroll-margin-top: 20px;
-}
-
-
-/* =========================================
-   FLOATING BACK TO TOP BUTTON
-========================================= */
-
-.back-to-top {
-    position: fixed;
-    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
-    right: 22px;
-    width: 56px;
-    height: 56px;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
-    color: #ffffff;
-    border: 2px solid #a5b4fc;
-    border-radius: 50%;
-    font-size: 30px;
-    font-weight: bold;
-    text-decoration: none;
-    line-height: 1;
-    cursor: pointer;
-    box-shadow: 0 6px 22px rgba(0,0,0,0.45);
-    z-index: 9999;
-    transition: 0.2s;
-}
-
-.back-to-top:hover {
-    background: linear-gradient(135deg,#4f46e5,#6d28d9);
-    transform: translateY(-4px);
-}
-
-.back-to-top:active {
-    transform: scale(0.92);
-}
-
-.back-to-top:focus-visible {
-    outline: 3px solid #fbbf24;
-    outline-offset: 4px;
-}
-
-
-/* =========================================
-   MOBILE RESPONSIVE DESIGN
-========================================= */
-
-@media(max-width:600px) {
-
-    main {
-        padding: 12px;
-    }
-
-    .card {
-        padding: 16px;
-    }
-
-    header h1 {
-        font-size: 26px;
-    }
-
-    .navigation-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .quick-navigation {
-        padding: 15px;
-    }
-
-    .navigation-button {
-        padding: 14px 8px;
-        font-size: 16px;
-    }
-
-    .back-to-top {
-        width: 48px;
-        height: 48px;
-        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-        right: 16px;
-        font-size: 26px;
-    }
-
-    footer {
-        padding-bottom: 80px;
-    }
-
-}
-
-@media(prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    button,
-    .navigation-button,
-    .back-to-top,
-    .limit-progress-fill {
-        transition: none;
-    }
-
-}
-
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neinar Fruit Merge - Overall Feedback</title>
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: #0b1026;
+            color: #f8fafc;
+            font: 16px/1.7 Arial, sans-serif;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #312e81, #7c3aed);
+        }
+
+        header h1 { margin: 0; color: #fbbf24; }
+        main { max-width: 950px; margin: auto; padding: 20px; }
+        h2 { color: #22d3ee; }
+        h3 { margin-top: 0; color: #fbbf24; }
+
+        .notice {
+            padding: 16px;
+            background: #182442;
+            border-left: 4px solid #fbbf24;
+            border-radius: 8px;
+        }
+
+        .play-link, .navigation-button {
+            display: block;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .play-link {
+            margin: 20px 0;
+            padding: 15px;
+            background: #059669;
+            border-radius: 10px;
+        }
+
+        .quick-navigation, .card {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #1b2545;
+            border: 1px solid #38466b;
+            border-radius: 16px;
+        }
+
+        .quick-navigation h3 { text-align: center; }
+
+        .navigation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .navigation-button {
+            padding: 14px 8px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            border: 1px solid #818cf8;
+            border-radius: 12px;
+        }
+
+        .navigation-button span {
+            display: block;
+            color: #e0e7ff;
+            font-size: 13px;
+            font-weight: normal;
+        }
+
+        .navigation-button:hover { background: #4338ca; }
+        .feedback-heading { scroll-margin-top: 20px; }
+
+        textarea {
+            width: 100%;
+            min-height: 220px;
+            padding: 16px;
+            background: #101831;
+            color: #f8fafc;
+            border: 1px solid #64748b;
+            border-radius: 10px;
+            font: inherit;
+            resize: vertical;
+        }
+
+        small { color: #a5b4ca; }
+        label { display: block; margin-top: 12px; cursor: pointer; }
+
+        input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            accent-color: #22c55e;
+            vertical-align: middle;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 12px;
+            padding: 15px;
+            background: #6366f1;
+            color: white;
+            border: 0;
+            border-radius: 10px;
+            font: inherit;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover:enabled { background: #4f46e5; }
+        button:disabled { opacity: 0.55; cursor: not-allowed; }
+        button.copied { background: #15803d; }
+        .status { color: #34d399; font-weight: bold; }
+        .status.error { color: #fca5a5; }
+
+        .back-to-top {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            z-index: 10;
+            width: 52px;
+            height: 52px;
+            margin: 0;
+            padding: 0;
+            border: 1px solid #a5b4fc;
+            border-radius: 50%;
+            box-shadow: 0 5px 18px #0007;
+            font-size: 25px;
+        }
+
+        .back-to-top[hidden] { display: none; }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #a5b4ca;
+            background: #080d1c;
+        }
+
+        @media (max-width: 600px) {
+            main { padding: 12px; }
+            header h1 { font-size: 26px; }
+            .quick-navigation, .card { padding: 15px; }
+            .navigation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+    </style>
 </head>
-
 <body>
+    <header id="page-top">
+        <h1>NEINAR FRUIT MERGE</h1>
+        <p>Closed Testing — Day 14</p>
+        <h2>Overall Experience &amp; Retest</h2>
+        <p>13 Feedback Drafts · English 1–6 · Hinglish 7–13</p>
+    </header>
 
-<header id="top">
+    <main>
+        <div class="notice">
+            Edit each draft to reflect your actual testing experience before submitting private feedback.
+        </div>
 
-<h1>🐾 NEINAR PETVERSE</h1>
-
-<p>Virtual Pet Simulation Game</p>
-
-<p>Adopt • Care • Play • Customize • Grow</p>
-
-<p>Closed Testing — Day 13</p>
-
-<h2>Final Overall Game Experience</h2>
-
-<p>13 Feedback Drafts — 6 English &amp; 7 Hinglish</p>
-
-<p>Each Feedback Below 500 Characters</p>
-
-</header>
-
-<main>
-
-<div class="notice">
-
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-issues or suggestions you genuinely experienced.
-
-<br><br>
-
-<strong>Character Limit:</strong> Keep your feedback below
-500 characters, including spaces and punctuation.
-
-</div>
-
-
-<!-- =====================================
-     GOOGLE PLAY STORE LINK
-====================================== -->
-
-<a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.petverse"
-   target="_blank"
-   rel="noopener noreferrer">
-
-Open Neinar PetVerse on Google Play
-
-</a>
-
-
-<!-- =====================================
-     QUICK NAVIGATION START
-====================================== -->
-
-<nav class="quick-navigation" aria-label="Feedback navigation">
-
-    <h3>QUICK NAVIGATION</h3>
-
-    <div class="navigation-grid">
-
-        <a href="#first" class="navigation-button">
-
-            FIRST ↓
-
-            <span>Feedback 1 - 3</span>
-
+        <a class="play-link" id="play-link"
+           href="https://play.google.com/store/apps/details?id=com.neinar.fruitmerge"
+           target="_blank" rel="noopener noreferrer">
+            Open Neinar Fruit Merge on Google Play
         </a>
 
-        <a href="#second" class="navigation-button">
-
-            SECOND ↓
-
-            <span>Feedback 4 - 5</span>
-
-        </a>
-
-        <a href="#third" class="navigation-button">
-
-            THIRD ↓
-
-            <span>Feedback 6 - 7</span>
-
-        </a>
-
-        <a href="#fourth" class="navigation-button">
-
-            FOURTH ↓
-
-            <span>Feedback 8 - 9</span>
-
-        </a>
-
-        <a href="#fifth" class="navigation-button">
-
-            FIFTH ↓
-
-            <span>Feedback 10 - 11</span>
-
-        </a>
-
-        <a href="#sixth" class="navigation-button">
-
-            SIXTH ↓
-
-            <span>Feedback 12 - 13</span>
-
-        </a>
-
-    </div>
-
-</nav>
-
-<!-- QUICK NAVIGATION END -->
-
-
-<div id="feedback"></div>
-
-</main>
-
-<footer>
-
-Neinar PetVerse – Virtual Pet Simulation Game
-
-<br>
-
-Closed Testing Day 13 — Final Overall Feedback
-
-<br>
-
-13 Feedback Drafts | English &amp; Hinglish
-
-<br>
-
-Developed by MERIASK
-
-</footer>
-
-
-<!-- =====================================
-     FLOATING BACK TO TOP ARROW
-====================================== -->
-
-<a
-    href="#top"
-    class="back-to-top"
-    title="Back to Top"
-    aria-label="Back to Top"
->
-
-    ↑
-
-</a>
-
-
-<script>
-
-/* =========================================
-   GOOGLE PLAY STORE LINK
-========================================= */
-
-const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.petverse";
-
-
-/* =========================================
-   CHARACTER LIMIT
-
-   Feedback must be below 500 characters.
-   Maximum permitted length: 499.
-========================================= */
-
-const MAX_CHARACTERS = 499;
-
-
-/* =========================================
-   ALL 13 FEEDBACKS - SIX GROUPS
-
-   ENGLISH: 1 TO 6
-   HINGLISH: 7 TO 13
-========================================= */
-
-const groups = [
-
-
-/* FIRST - FEEDBACK 1, 2, 3 */
-
-{
-
-id: "first",
-
-name: "FIRST — Feedback 1 to 3",
-
-drafts: [
-
-`Neinar PetVerse is a charming virtual pet game with adorable characters, colorful graphics, and enjoyable activities. Feeding, grooming, dressing, and playing with pets make the experience entertaining. I particularly like the room customization, mini games, and achievement system. The combination of pet care and creative activities makes this game appealing.`,
-
-`I like the variety of features available in Neinar PetVerse. Choosing different pets, decorating rooms, collecting accessories, and completing daily missions provide plenty of entertainment. The mini games and coin rewards add excitement, while the pet growth and level progression systems offer interesting long term goals.`,
-
-`The cute pet animations, attractive graphics, and pleasant sound effects give Neinar PetVerse a cheerful atmosphere. The photography studio, colorful frames, stickers, and birthday celebrations are creative additions. I also appreciate the pet wellness features, customization options, and organized interface.`
-
-]
-
-},
-
-
-/* SECOND - FEEDBACK 4, 5 */
-
-{
-
-id: "second",
-
-name: "SECOND — Feedback 4 to 5",
-
-drafts: [
-
-`Neinar PetVerse offers an interesting combination of virtual pet care, entertainment, and customization. The feeding, sleeping, grooming, and training activities make caring for a pet enjoyable. Daily rewards, weekly challenges, mastery ranks, and achievements provide additional motivation to explore the game regularly.`,
-
-`The PetVerse Market, fashion accessories, furniture collection, and room themes make customization particularly interesting. I appreciate the variety of mini games and opportunities to earn coins. Automatic progress saving and adjustable sound settings are valuable features that complement the overall virtual pet experience.`
-
-]
-
-},
-
-
-/* THIRD - FEEDBACK 6, 7 */
-
-{
-
-id: "third",
-
-name: "THIRD — Feedback 6 to 7",
-
-drafts: [
-
-`Neinar PetVerse combines adorable pets, creative customization, entertaining mini games, and rewarding progression. The photography studio, wellness activities, reminders, and home screen widgets add useful variety. Its colorful design and straightforward navigation make the overall game concept attractive and enjoyable.`,
-
-`Mujhe Neinar PetVerse ka virtual pet concept kaafi pasand aaya. Cute pets, feeding, grooming, sleeping aur pet ke saath different activities karna enjoyable hai. Graphics aur animations attractive hain. Mini games, daily rewards aur achievements ka combination game ko aur interesting banata hai.`
-
-]
-
-},
-
-
-/* FOURTH - FEEDBACK 8, 9 */
-
-{
-
-id: "fourth",
-
-name: "FOURTH — Feedback 8 to 9",
-
-drafts: [
-
-`Neinar PetVerse mein pet dress-up, fashion accessories, room themes aur furniture customization ka concept bahut accha laga. Apne pet ko unique look dena aur uska room decorate karna creative experience hai. Coins earn karne aur market se items purchase karne ka system bhi interesting hai.`,
-
-`Mujhe game ke mini games, pet toys aur training activities kaafi interesting lage. Daily missions, weekly challenges aur login rewards se game mein naye objectives milte hain. XP, level progression aur mastery ranks ka system bhi motivating hai. Overall game ka entertainment concept bahut accha hai.`
-
-]
-
-},
-
-
-/* FIFTH - FEEDBACK 10, 11 */
-
-{
-
-id: "fifth",
-
-name: "FIFTH — Feedback 10 to 11",
-
-drafts: [
-
-`Neinar PetVerse ka Photography Studio mujhe kaafi creative laga. Different photo frames, stickers aur pet birthday celebrations game ko special banate hain. Cute animations, background music aur sound effects se gaming experience aur enjoyable lagta hai. Photo saving aur sharing bhi useful features hain.`,
-
-`Mujhe Neinar PetVerse mein pet mood, emotional bonding, growth aur evolution ka concept bahut pasand aaya. Regular pet care ke saath wellness activities bhi interesting hain. Reminders, notifications aur home screen widgets useful additions hain. Game mein entertainment aur pet care ka accha combination hai.`
-
-]
-
-},
-
-
-/* SIXTH - FEEDBACK 12, 13 */
-
-{
-
-id: "sixth",
-
-name: "SIXTH — Feedback 12 to 13",
-
-drafts: [
-
-`Neinar PetVerse ka colorful interface, cute characters aur organized navigation kaafi attractive hai. Pet care, mini games, shopping aur room customization mein acchi variety milti hai. Automatic progress saving, sound settings aur vibration controls jaise features gaming experience ko convenient banate hain.`,
-
-`Overall Neinar PetVerse ka complete virtual pet experience mujhe kaafi interesting laga. Cute pets, premium graphics, fashion, room decoration, mini games, photography, daily missions aur rewards ka combination bahut accha hai. Pet growth, achievements aur advanced customization features game ko long term entertainment ke liye appealing banate hain.`
-
-]
-
-}
-
-];
-
-
-/* =========================================
-   COPY FEEDBACK FUNCTION
-========================================= */
-
-async function copyFeedback(value) {
-
-    // Modern clipboard method
-
-    if (navigator.clipboard && window.isSecureContext) {
-
-        try {
-
-            await navigator.clipboard.writeText(value);
-
-            return true;
-
-        } catch (error) {
-
-            console.log("Trying fallback copy method.");
-
-        }
-
-    }
-
-    // Fallback clipboard method
-
-    const temp = document.createElement("textarea");
-
-    temp.value = value;
-
-    temp.style.position = "fixed";
-
-    temp.style.left = "-9999px";
-
-    temp.style.top = "0";
-
-    document.body.appendChild(temp);
-
-    temp.focus();
-
-    temp.select();
-
-    temp.setSelectionRange(0, temp.value.length);
-
-    let copied = false;
-
-    try {
-
-        copied = document.execCommand("copy");
-
-    } catch (error) {
-
-        copied = false;
-
-    }
-
-    temp.remove();
-
-    return copied;
-
-}
-
-
-/* =========================================
-   CREATE FEEDBACK CARDS
-========================================= */
-
-const root = document.getElementById("feedback");
-
-
-// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
-
-let feedbackNumber = 0;
-
-
-groups.forEach((group) => {
-
-    const heading = document.createElement("h2");
-
-    heading.textContent = group.name;
-
-
-    // NAVIGATION TARGET ID
-
-    heading.id = group.id;
-
-    heading.className = "feedback-heading";
-
-    root.appendChild(heading);
-
-
-    group.drafts.forEach((draft) => {
-
-        feedbackNumber++;
-
-
-        // CREATE FEEDBACK CARD
-
-        const card = document.createElement("section");
-
-        card.className = "card";
-
-
-        // FEEDBACK TITLE
-
-        const title = document.createElement("h3");
-
-        title.textContent = "Feedback " + feedbackNumber;
-
-
-        // LANGUAGE LABEL
-
-        const language = document.createElement("span");
-
-        language.className = "language-label";
-
-        language.textContent =
-            feedbackNumber <= 6 ? "ENGLISH" : "HINGLISH";
-
-
-        // EDITABLE FEEDBACK TEXTAREA
-
-        const area = document.createElement("textarea");
-
-        area.value = draft.trim();
-
-        area.setAttribute(
-            "aria-label",
-            "Edit Feedback " + feedbackNumber
-        );
-
-
-        /* =================================
-           CHARACTER AND WORD COUNTERS
-        ================================= */
-
-        const counterRow = document.createElement("div");
-
-        counterRow.className = "counter-row";
-
-
-        const characterCounter =
-            document.createElement("small");
-
-        characterCounter.className =
-            "character-counter";
-
-
-        const wordCounter =
-            document.createElement("small");
-
-        wordCounter.className = "word-counter";
-
-
-        counterRow.append(
-
-            characterCounter,
-
-            wordCounter
-
-        );
-
-
-        // CHARACTER LIMIT PROGRESS BAR
-
-        const limitProgress =
-            document.createElement("div");
-
-        limitProgress.className = "limit-progress";
-
-        limitProgress.setAttribute("aria-hidden", "true");
-
-
-        const limitProgressFill =
-            document.createElement("div");
-
-        limitProgressFill.className =
-            "limit-progress-fill";
-
-        limitProgress.appendChild(limitProgressFill);
-
-
-        // CHARACTER LIMIT WARNING MESSAGE
-
-        const limitMessage =
-            document.createElement("div");
-
-        limitMessage.className = "limit-message";
-
-        limitMessage.setAttribute("aria-live", "polite");
-
-
-        // CHECKBOX REQUIRES ACTIVE CONFIRMATION
-
-        const confirm = document.createElement("input");
-
-        confirm.type = "checkbox";
-
-        confirm.checked = false;
-
-        confirm.defaultChecked = false;
-
-
-        const label = document.createElement("label");
-
-        label.append(
-
-            confirm,
-
-            document.createTextNode(
-
-                " I have reviewed this feedback and confirm that it reflects my actual testing experience."
-
-            )
-
-        );
-
-
-        // COPY BUTTON
-
-        const button = document.createElement("button");
-
-        button.type = "button";
-
-        button.textContent =
-            "Copy Feedback & Open Play Store";
-
-
-        // STATUS MESSAGE
-
-        const status = document.createElement("p");
-
-        status.className = "status";
-
-        status.setAttribute("aria-live", "polite");
-
-
-        // PREVENT DUPLICATE COPY ACTIONS
-
-        let copying = false;
-
-
-        /* =================================
-           UPDATE CHARACTER COUNT,
-           WORD COUNT AND COPY BUTTON
-        ================================= */
-
-        function update() {
-
-            const value = area.value.trim();
-
-            const characters = value.length;
-
-            const words = value
-                ? value.split(/\s+/).length
-                : 0;
-
-            const remaining =
-                MAX_CHARACTERS - characters;
-
-
-            // LIVE CHARACTER COUNT
-
-            characterCounter.textContent =
-                characters + " / " +
-                MAX_CHARACTERS + " characters";
-
-
-            // LIVE WORD COUNT
-
-            wordCounter.textContent =
-                words + " words";
-
-
-            // RESET COUNTER CLASS
-
-            characterCounter.className =
-                "character-counter";
-
-
-            // UPDATE PROGRESS BAR
-
-            const percentage = Math.min(
-
-                (characters / MAX_CHARACTERS) * 100,
-
-                100
-
-            );
-
-            limitProgressFill.style.width =
-                percentage + "%";
-
-
-            // EMPTY FEEDBACK
-
-            if (characters === 0) {
-
-                characterCounter.classList.add(
-                    "character-warning"
-                );
-
-                limitProgressFill.style.background =
-                    "#fbbf24";
-
-                limitMessage.textContent =
-                    "Please enter your feedback.";
-
+        <nav class="quick-navigation" aria-label="Feedback navigation">
+            <h3>QUICK NAVIGATION</h3>
+            <div class="navigation-grid">
+                <a href="#first" class="navigation-button">FIRST ↓ <span>Feedback 1–3</span></a>
+                <a href="#second" class="navigation-button">SECOND ↓ <span>Feedback 4–5</span></a>
+                <a href="#third" class="navigation-button">THIRD ↓ <span>Feedback 6–7</span></a>
+                <a href="#fourth" class="navigation-button">FOURTH ↓ <span>Feedback 8–9</span></a>
+                <a href="#fifth" class="navigation-button">FIFTH ↓ <span>Feedback 10–11</span></a>
+                <a href="#sixth" class="navigation-button">SIXTH ↓ <span>Feedback 12–13</span></a>
+            </div>
+        </nav>
+
+        <div id="feedback"></div>
+    </main>
+
+    <footer>Neinar Fruit Merge | Closed Testing Day 14</footer>
+
+    <button type="button" id="backToTop" class="back-to-top"
+            title="Back to Top" aria-label="Back to Top" hidden>↑</button>
+
+    <script>
+        const playUrl = document.getElementById("play-link").href;
+        const maxCharacters = 499;
+        const copyLabel = "Copy Feedback & Open Play Store";
+
+        const groups = [
+            {
+                id: "first",
+                name: "FIRST — Feedback 1 to 3",
+                drafts: [
+                    `The game was easy to get into. I found Start New Run quickly, and the dotted guide helped me understand where each fruit would fall. Merging my first few cherries made the rules clear. I liked how the same simple controls gave me more to think about once the bowl filled up.`,
+
+                    `The early part of each run gave me room to experiment. Once larger fruits started taking up space, I had to plan around the next fruit and the danger line. Leaving one side open helped me make bigger merges. I enjoyed seeing how a small change in placement could extend my run.`,
+
+                    `I enjoyed switching between Endless Mode and Daily Challenge. In Endless, I could focus on beating my Personal Best. The daily goal gave me a different reason to plan each drop. I liked being able to choose between a score chase and a round with a specific target.`
+                ]
+            },
+            {
+                id: "second",
+                name: "SECOND — Feedback 4 to 5",
+                drafts: [
+                    `Garden Grove gave the board a relaxed look, and the different fruit designs made matches easy to spot. The merge sound was especially satisfying when two matches happened in a row. I also liked having separate controls for music and sound effects so I could keep the gameplay sounds with the music off.`,
+
+                    `Building my first Watermelon felt like a proper milestone. When I later managed to bring two Watermelons together, the Harvest cleared them and opened up space in the bowl. I liked being able to keep the same run going and use the extra room to build toward a higher score.`
+                ]
+            },
+            {
+                id: "third",
+                name: "THIRD — Feedback 6 to 7",
+                drafts: [
+                    `The game stayed responsive on my phone even when the bowl had several large fruits. After closing and reopening the app, Continue Run brought me back to the board and score I remembered. That made it easy to play in short sessions while still working toward a new Personal Best.`,
+
+                    `Home screen par Continue Run, Start New Run aur Personal Best clearly dikh rahe the. Pehli baar dotted guide dekhkar cherry ka aim set karna easy laga. Jab woh doosri cherry se merge hui, tab game ka basic idea samajh aa gaya. Bowl bharne tak main apne drops plan karna bhi seekh gaya.`
+                ]
+            },
+            {
+                id: "fourth",
+                name: "FOURTH — Feedback 8 to 9",
+                drafts: [
+                    `Next Fruit preview dekhkar maine pehle se decide kiya ki bowl ke kis side gap chhodna hai. Ek baar meri placement se do merges back to back ho gaye, jo kaafi satisfying tha. Score badhte dekhkar samajh aaya ki thodi planning se ek hi drop ka kitna fayda ho sakta hai.`,
+
+                    `Fruit Collection mein apne unlocked fruits dekhna achha laga. Cherry aur Strawberry se start karke jab Mango aur Pineapple tak pahuncha, to progress clearly dikh rahi thi. First Watermelon achievement ne mujhe ek clear target diya, aur har run mein uske thoda aur kareeb pahunchna mazedaar tha.`
+                ]
+            },
+            {
+                id: "fifth",
+                name: "FIFTH — Feedback 10 to 11",
+                drafts: [
+                    `Garden Grove mein fruits aur bowl clearly dikhte hain. Pehla Watermelon banane ke baad Tropical Sunset try karna achha laga, kyunki same gameplay ka look badal gaya. Moonlit Orchard ke liye alag dates par Daily Challenges complete karne ka goal bhi mujhe wapas aane ki wajah deta hai.`,
+
+                    `Settings mein Music, Sound Effects aur Vibration ke options alag mile. Maine music off rakha aur merge ki sound on chhodi, jo mere liye achha combination tha. Reduced Effects try karne par bhi score aur Next Fruit clear dikhe. Hindi aur English switch karne ka option bhi useful laga.`
+                ]
+            },
+            {
+                id: "sixth",
+                name: "SIXTH — Feedback 12 to 13",
+                drafts: [
+                    `Ek busy round mein maine Pause kiya, thodi der break liya aur phir wahi se Resume kiya. Score aur bowl wahi the, aur agla fruit drag karte hi control respond hua. Bade fruits settle hone par bhi main side ke chhote gap mein aim laga paaya. Mere phone par poora round smooth laga.`,
+
+                    `Fruit Merge ka sabse achha part mere liye simple drops aur badhti strategy thi. Kabhi main Endless mein best score chase karta hoon, aur kabhi Daily Challenge ka target try karta hoon. Colorful fruits, merge sounds aur Continue Run ki wajah se short break mein bhi ek round aage badhana enjoyable laga.`
+                ]
             }
+        ];
 
-
-            // VALID CHARACTER LIMIT
-
-            else if (characters <= MAX_CHARACTERS) {
-
-                characterCounter.classList.add(
-                    "character-valid"
-                );
-
-                limitProgressFill.style.background =
-                    "#22c55e";
-
-                limitMessage.textContent = "";
-
-                characterCounter.textContent +=
-                    " ✓";
-
-
-                // NEAR CHARACTER LIMIT
-
-                if (remaining <= 30) {
-
-                    characterCounter.className =
-                        "character-counter character-warning";
-
-                    limitProgressFill.style.background =
-                        "#fbbf24";
-
-                    characterCounter.textContent =
-                        characters + " / " +
-                        MAX_CHARACTERS +
-                        " characters — " +
-                        remaining + " remaining";
-
+        async function copyFeedback(value) {
+            if (window.isSecureContext && navigator.clipboard) {
+                try {
+                    await navigator.clipboard.writeText(value);
+                    return true;
+                } catch {
+                    // Try the fallback if direct clipboard access is blocked.
                 }
-
             }
 
-
-            // CHARACTER LIMIT EXCEEDED
-
-            else {
-
-                characterCounter.classList.add(
-                    "character-invalid"
-                );
-
-                limitProgressFill.style.background =
-                    "#ef4444";
-
-                limitMessage.textContent =
-                    "Character limit exceeded. Remove " +
-                    (characters - MAX_CHARACTERS) +
-                    " character(s) before copying.";
-
-            }
-
-
-            // ENABLE BUTTON ONLY FOR VALID FEEDBACK
-
-            button.disabled =
-
-                copying ||
-
-                !value ||
-
-                !confirm.checked ||
-
-                characters > MAX_CHARACTERS;
-
-        }
-
-
-        /* =================================
-           REVIEW UPDATED FEEDBACK
-           AFTER EDITING
-        ================================= */
-
-        area.addEventListener("input", () => {
-
-            confirm.checked = false;
-
-            button.textContent =
-                "Copy Feedback & Open Play Store";
-
-            button.style.background = "#6366f1";
-
-            status.textContent = "";
-
-            update();
-
-        });
-
-
-        confirm.addEventListener("change", update);
-
-
-        /* =================================
-           COPY AND OPEN GOOGLE PLAY
-        ================================= */
-
-        button.addEventListener("click", async () => {
-
-            if (copying) {
-
-                return;
-
-            }
-
-            const value = area.value.trim();
-
-
-            // EMPTY FEEDBACK VALIDATION
-
-            if (!value) {
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Feedback is empty.";
-
-                return;
-
-            }
-
-
-            // CHARACTER LIMIT VALIDATION
-
-            if (value.length > MAX_CHARACTERS) {
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Feedback must be below 500 characters.";
-
-                return;
-
-            }
-
-
-            // ACTUAL TESTING CONFIRMATION
-
-            if (!confirm.checked) {
-
-                status.style.color = "#fbbf24";
-
-                status.textContent =
-                    "Please confirm that this feedback reflects your actual testing experience.";
-
-                return;
-
-            }
-
-
-            // START COPY PROCESS
-
-            copying = true;
-
-            button.disabled = true;
-
-            area.readOnly = true;
-
-            confirm.disabled = true;
-
-            button.textContent = "Copying...";
-
-
-            let copied = false;
+            const temporary = document.createElement("textarea");
+            temporary.value = value;
+            temporary.style.position = "fixed";
+            temporary.style.left = "-9999px";
+            temporary.style.top = "0";
+            document.body.appendChild(temporary);
 
             try {
-
-                copied = await copyFeedback(value);
-
-            } catch (error) {
-
-                copied = false;
-
+                temporary.focus();
+                temporary.select();
+                temporary.setSelectionRange(0, value.length);
+                return document.execCommand("copy");
+            } catch {
+                return false;
+            } finally {
+                temporary.remove();
             }
+        }
 
+        const feedbackRoot = document.getElementById("feedback");
+        let feedbackNumber = 0;
 
-            // COPY SUCCESS
+        for (const group of groups) {
+            const heading = document.createElement("h2");
+            heading.id = group.id;
+            heading.className = "feedback-heading";
+            heading.textContent = group.name;
+            feedbackRoot.appendChild(heading);
 
-            if (copied) {
+            for (const draft of group.drafts) {
+                feedbackNumber += 1;
 
-                button.textContent =
-                    "Copied Successfully ✓";
+                const card = document.createElement("section");
+                card.className = "card";
 
-                button.style.background = "#16a34a";
+                const title = document.createElement("h3");
+                title.textContent = "Feedback " + feedbackNumber;
 
-                status.style.color = "#34d399";
+                const area = document.createElement("textarea");
+                area.value = draft;
+                area.maxLength = maxCharacters;
+                area.setAttribute("aria-label", "Edit " + title.textContent);
 
-                status.textContent =
-                    "Feedback copied. Opening Google Play...";
+                const counter = document.createElement("small");
 
+                const confirmation = document.createElement("input");
+                confirmation.type = "checkbox";
 
-                // RESTORE CONTROLS
+                const label = document.createElement("label");
+                label.append(
+                    confirmation,
+                    document.createTextNode(
+                        " I have reviewed this feedback and confirm that it reflects my actual testing experience."
+                    )
+                );
 
-                copying = false;
+                const button = document.createElement("button");
+                button.type = "button";
+                button.textContent = copyLabel;
 
-                area.readOnly = false;
+                const status = document.createElement("p");
+                status.className = "status";
+                status.setAttribute("aria-live", "polite");
 
-                confirm.disabled = false;
+                let copying = false;
 
+                function update() {
+                    const value = area.value.trim();
+                    const length = area.value.length;
+                    counter.textContent = length + " / " + maxCharacters + " characters";
+                    button.disabled = copying || !value || length > maxCharacters || !confirmation.checked;
+                }
+
+                area.addEventListener("input", () => {
+                    confirmation.checked = false;
+                    button.textContent = copyLabel;
+                    button.classList.remove("copied");
+                    status.textContent = "";
+                    status.classList.remove("error");
+                    update();
+                });
+
+                confirmation.addEventListener("change", update);
+
+                button.addEventListener("click", async () => {
+                    const value = area.value.trim();
+                    if (!value || area.value.length > maxCharacters || !confirmation.checked || copying) {
+                        return;
+                    }
+
+                    copying = true;
+                    button.textContent = "Copying...";
+                    status.textContent = "";
+                    status.classList.remove("error");
+                    update();
+
+                    const copied = await copyFeedback(value);
+                    copying = false;
+
+                    if (area.value.trim() !== value || !confirmation.checked) {
+                        button.textContent = copyLabel;
+                        update();
+                        return;
+                    }
+
+                    if (copied) {
+                        button.textContent = "Copied Successfully ✓";
+                        button.classList.add("copied");
+                        status.textContent = "Feedback copied. Opening Google Play...";
+                        window.location.assign(playUrl);
+                    } else {
+                        button.textContent = copyLabel;
+                        status.classList.add("error");
+                        status.textContent =
+                            "Automatic copy failed. Please copy the selected text manually.";
+                        area.focus();
+                        area.select();
+                    }
+
+                    update();
+                });
+
+                card.append(title, area, counter, label, button, status);
+                feedbackRoot.appendChild(card);
                 update();
-
-
-                // OPEN GOOGLE PLAY AUTOMATICALLY
-
-                window.location.assign(playUrl);
-
             }
+        }
 
+        const backToTop = document.getElementById("backToTop");
 
-            // COPY FAILED
+        function updateBackToTop() {
+            backToTop.hidden = window.scrollY <= 250;
+        }
 
-            else {
+        window.addEventListener("scroll", updateBackToTop, { passive: true });
+        window.addEventListener("pageshow", updateBackToTop);
 
-                copying = false;
-
-                area.readOnly = false;
-
-                confirm.disabled = false;
-
-                button.textContent =
-                    "Copy Feedback & Open Play Store";
-
-                button.style.background = "#6366f1";
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Automatic copy failed. Please copy the selected text manually.";
-
-                area.focus();
-
-                area.select();
-
-                update();
-
-            }
-
+        backToTop.addEventListener("click", () => {
+            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "auto" : "smooth" });
         });
 
-
-        /* =================================
-           ADD ALL ELEMENTS TO CARD
-        ================================= */
-
-        card.append(
-
-            title,
-
-            language,
-
-            area,
-
-            counterRow,
-
-            limitProgress,
-
-            limitMessage,
-
-            label,
-
-            button,
-
-            status
-
-        );
-
-
-        // ADD CARD TO PAGE
-
-        root.appendChild(card);
-
-
-        // INITIAL UPDATE
-
-        update();
-
-    });
-
-});
-
-
-/* =========================================
-   INITIAL FEEDBACK VALIDATION
-========================================= */
-
-const allDrafts = groups.flatMap(
-    group => group.drafts
-);
-
-if (allDrafts.length !== 13) {
-
-    console.error(
-        "Feedback count mismatch. Expected 13."
-    );
-
-}
-
-allDrafts.forEach((draft, index) => {
-
-    const length = draft.trim().length;
-
-    if (length > MAX_CHARACTERS) {
-
-        console.warn(
-            "Feedback " +
-            (index + 1) +
-            " exceeds the character limit."
-        );
-
-    }
-
-});
-
-</script>
-
+        updateBackToTop();
+    </script>
 </body>
 </html>
