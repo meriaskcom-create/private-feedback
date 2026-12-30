@@ -1,419 +1,1155 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Neinar Fruit Merge - Overall Feedback</title>
-    <style>
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-        body {
-            margin: 0;
-            background: #0b1026;
-            color: #f8fafc;
-            font: 16px/1.7 Arial, sans-serif;
-        }
+<title>Neinar Block Fusion - Day 13 Final Feedback</title>
 
-        header {
-            padding: 40px 20px;
-            text-align: center;
-            background: linear-gradient(135deg, #312e81, #7c3aed);
-        }
+<style>
 
-        header h1 { margin: 0; color: #fbbf24; }
-        main { max-width: 950px; margin: auto; padding: 20px; }
-        h2 { color: #22d3ee; }
-        h3 { margin-top: 0; color: #fbbf24; }
+* {
+    box-sizing: border-box;
+}
 
-        .notice {
-            padding: 16px;
-            background: #182442;
-            border-left: 4px solid #fbbf24;
-            border-radius: 8px;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        .play-link, .navigation-button {
-            display: block;
-            color: white;
-            text-align: center;
-            text-decoration: none;
-            font-weight: bold;
-        }
+body {
+    margin: 0;
+    background: #0b1026;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
 
-        .play-link {
-            margin: 20px 0;
-            padding: 15px;
-            background: #059669;
-            border-radius: 10px;
-        }
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg,#312e81,#7c3aed);
+}
 
-        .quick-navigation, .card {
-            margin-bottom: 20px;
-            padding: 20px;
-            background: #1b2545;
-            border: 1px solid #38466b;
-            border-radius: 16px;
-        }
+header h1 {
+    margin: 0;
+    color: #fbbf24;
+}
 
-        .quick-navigation h3 { text-align: center; }
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
 
-        .navigation-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 12px;
-        }
+h2 {
+    color: #22d3ee;
+    margin-top: 35px;
+}
 
-        .navigation-button {
-            padding: 14px 8px;
-            background: linear-gradient(135deg, #4f46e5, #7c3aed);
-            border: 1px solid #818cf8;
-            border-radius: 12px;
-        }
+.card {
+    background: #1b2545;
+    border: 1px solid #38466b;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
 
-        .navigation-button span {
-            display: block;
-            color: #e0e7ff;
-            font-size: 13px;
-            font-weight: normal;
-        }
+h3 {
+    color: #fbbf24;
+    margin-top: 0;
+}
 
-        .navigation-button:hover { background: #4338ca; }
-        .feedback-heading { scroll-margin-top: 20px; }
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    background: #101831;
+    color: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
 
-        textarea {
-            width: 100%;
-            min-height: 220px;
-            padding: 16px;
-            background: #101831;
-            color: #f8fafc;
-            border: 1px solid #64748b;
-            border-radius: 10px;
-            font: inherit;
-            resize: vertical;
-        }
+button {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
 
-        small { color: #a5b4ca; }
-        label { display: block; margin-top: 12px; cursor: pointer; }
+button:hover {
+    background: #4f46e5;
+}
 
-        input[type="checkbox"] {
-            width: 17px;
-            height: 17px;
-            accent-color: #22c55e;
-            vertical-align: middle;
-        }
+button:active {
+    transform: scale(0.98);
+}
 
-        button {
-            width: 100%;
-            margin-top: 12px;
-            padding: 15px;
-            background: #6366f1;
-            color: white;
-            border: 0;
-            border-radius: 10px;
-            font: inherit;
-            font-weight: bold;
-            cursor: pointer;
-        }
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
 
-        button:hover:enabled { background: #4f46e5; }
-        button:disabled { opacity: 0.55; cursor: not-allowed; }
-        button.copied { background: #15803d; }
-        .status { color: #34d399; font-weight: bold; }
-        .status.error { color: #fca5a5; }
+small {
+    color: #94a3b8;
+}
 
-        .back-to-top {
-            position: fixed;
-            right: 18px;
-            bottom: 18px;
-            z-index: 10;
-            width: 52px;
-            height: 52px;
-            margin: 0;
-            padding: 0;
-            border: 1px solid #a5b4fc;
-            border-radius: 50%;
-            box-shadow: 0 5px 18px #0007;
-            font-size: 25px;
-        }
+.character-counter {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #34d399;
+}
 
-        .back-to-top[hidden] { display: none; }
+.status {
+    color: #34d399;
+    font-weight: bold;
+}
 
-        footer {
-            padding: 25px;
-            text-align: center;
-            color: #a5b4ca;
-            background: #080d1c;
-        }
+a {
+    color: #22d3ee;
+}
 
-        @media (max-width: 600px) {
-            main { padding: 12px; }
-            header h1 { font-size: 26px; }
-            .quick-navigation, .card { padding: 15px; }
-            .navigation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
+.notice {
+    background: #182442;
+    border-left: 4px solid #fbbf24;
+    padding: 16px;
+    border-radius: 8px;
+}
 
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-        }
-    </style>
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #22c55e;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.play-link {
+    display: block;
+    background: #059669;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080d1c;
+}
+
+
+/* =========================================
+   QUICK NAVIGATION - SIX BUTTONS
+========================================= */
+
+.quick-navigation {
+    background: #182442;
+    border: 1px solid #38466b;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.quick-navigation h3 {
+    text-align: center;
+    color: #fbbf24;
+    margin: 0 0 15px;
+    font-size: 20px;
+}
+
+.navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.navigation-button {
+    display: block;
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    color: white;
+    padding: 16px 10px;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.navigation-button span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #e0e7ff;
+    margin-top: 4px;
+}
+
+.navigation-button:hover {
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    transform: translateY(-2px);
+}
+
+.navigation-button:active {
+    transform: scale(0.97);
+}
+
+.feedback-heading {
+    scroll-margin-top: 20px;
+}
+
+
+/* =========================================
+   FLOATING BACK TO TOP BUTTON
+========================================= */
+
+.back-to-top {
+    position: fixed;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    right: 22px;
+    width: 56px;
+    height: 56px;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,#6366f1,#7c3aed);
+    color: #ffffff;
+    border: 2px solid #a5b4fc;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+    z-index: 9999;
+    transition: 0.2s;
+}
+
+.back-to-top:hover {
+    background: linear-gradient(135deg,#4f46e5,#6d28d9);
+    transform: translateY(-4px);
+}
+
+.back-to-top:active {
+    transform: scale(0.92);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width:600px) {
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .navigation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-navigation {
+        padding: 15px;
+    }
+
+    .navigation-button {
+        padding: 14px 8px;
+        font-size: 16px;
+    }
+
+    .back-to-top {
+        width: 48px;
+        height: 48px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        right: 16px;
+        font-size: 26px;
+    }
+
+    footer {
+        padding-bottom: 80px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    button,
+    .navigation-button,
+    .back-to-top {
+        transition: none;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
-    <header id="page-top">
-        <h1>NEINAR FRUIT MERGE</h1>
-        <p>Closed Testing — Day 14</p>
-        <h2>Overall Experience &amp; Retest</h2>
-        <p>13 Feedback Drafts · English 1–6 · Hinglish 7–13</p>
-    </header>
 
-    <main>
-        <div class="notice">
-            Edit each draft to reflect your actual testing experience before submitting private feedback.
-        </div>
+<header id="top">
 
-        <a class="play-link" id="play-link"
-           href="https://play.google.com/store/apps/details?id=com.neinar.fruitmerge"
-           target="_blank" rel="noopener noreferrer">
-            Open Neinar Fruit Merge on Google Play
+<h1>NEINAR BLOCK FUSION</h1>
+
+<p>Think. Clear. Fuse. Master.</p>
+
+<p>Closed Testing — Day 13 Final Feedback</p>
+
+<h2>Overall Experience &amp; Final Suggestions</h2>
+
+<p>13 Final Feedback Drafts</p>
+
+<p>6 English + 7 Hinglish</p>
+
+<p>Each Feedback Under 500 Characters</p>
+
+</header>
+
+<main>
+
+<div class="notice">
+
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback. Include any
+issues or suggestions you genuinely experienced.
+
+<br><br>
+
+Each feedback must contain fewer than 500 characters,
+including spaces and punctuation.
+
+</div>
+
+
+<!-- =====================================
+     GOOGLE PLAY STORE LINK
+====================================== -->
+
+<a class="play-link"
+   href="https://play.google.com/store/apps/details?id=com.neinar.blockfusion"
+   target="_blank"
+   rel="noopener noreferrer">
+
+Open Neinar Block Fusion on Google Play
+
+</a>
+
+
+<!-- =====================================
+     QUICK NAVIGATION START
+====================================== -->
+
+<nav class="quick-navigation" aria-label="Feedback navigation">
+
+    <h3>QUICK NAVIGATION</h3>
+
+    <div class="navigation-grid">
+
+        <a href="#first" class="navigation-button">
+
+            FIRST ↓
+
+            <span>Feedback 1 - 3</span>
+
         </a>
 
-        <nav class="quick-navigation" aria-label="Feedback navigation">
-            <h3>QUICK NAVIGATION</h3>
-            <div class="navigation-grid">
-                <a href="#first" class="navigation-button">FIRST ↓ <span>Feedback 1–3</span></a>
-                <a href="#second" class="navigation-button">SECOND ↓ <span>Feedback 4–5</span></a>
-                <a href="#third" class="navigation-button">THIRD ↓ <span>Feedback 6–7</span></a>
-                <a href="#fourth" class="navigation-button">FOURTH ↓ <span>Feedback 8–9</span></a>
-                <a href="#fifth" class="navigation-button">FIFTH ↓ <span>Feedback 10–11</span></a>
-                <a href="#sixth" class="navigation-button">SIXTH ↓ <span>Feedback 12–13</span></a>
-            </div>
-        </nav>
+        <a href="#second" class="navigation-button">
 
-        <div id="feedback"></div>
-    </main>
+            SECOND ↓
 
-    <footer>Neinar Fruit Merge | Closed Testing Day 14</footer>
+            <span>Feedback 4 - 5</span>
 
-    <button type="button" id="backToTop" class="back-to-top"
-            title="Back to Top" aria-label="Back to Top" hidden>↑</button>
+        </a>
 
-    <script>
-        const playUrl = document.getElementById("play-link").href;
-        const maxCharacters = 499;
-        const copyLabel = "Copy Feedback & Open Play Store";
+        <a href="#third" class="navigation-button">
 
-        const groups = [
-            {
-                id: "first",
-                name: "FIRST — Feedback 1 to 3",
-                drafts: [
-                    `The game was easy to get into. I found Start New Run quickly, and the dotted guide helped me understand where each fruit would fall. Merging my first few cherries made the rules clear. I liked how the same simple controls gave me more to think about once the bowl filled up.`,
+            THIRD ↓
 
-                    `The early part of each run gave me room to experiment. Once larger fruits started taking up space, I had to plan around the next fruit and the danger line. Leaving one side open helped me make bigger merges. I enjoyed seeing how a small change in placement could extend my run.`,
+            <span>Feedback 6 - 7</span>
 
-                    `I enjoyed switching between Endless Mode and Daily Challenge. In Endless, I could focus on beating my Personal Best. The daily goal gave me a different reason to plan each drop. I liked being able to choose between a score chase and a round with a specific target.`
-                ]
-            },
-            {
-                id: "second",
-                name: "SECOND — Feedback 4 to 5",
-                drafts: [
-                    `Garden Grove gave the board a relaxed look, and the different fruit designs made matches easy to spot. The merge sound was especially satisfying when two matches happened in a row. I also liked having separate controls for music and sound effects so I could keep the gameplay sounds with the music off.`,
+        </a>
 
-                    `Building my first Watermelon felt like a proper milestone. When I later managed to bring two Watermelons together, the Harvest cleared them and opened up space in the bowl. I liked being able to keep the same run going and use the extra room to build toward a higher score.`
-                ]
-            },
-            {
-                id: "third",
-                name: "THIRD — Feedback 6 to 7",
-                drafts: [
-                    `The game stayed responsive on my phone even when the bowl had several large fruits. After closing and reopening the app, Continue Run brought me back to the board and score I remembered. That made it easy to play in short sessions while still working toward a new Personal Best.`,
+        <a href="#fourth" class="navigation-button">
 
-                    `Home screen par Continue Run, Start New Run aur Personal Best clearly dikh rahe the. Pehli baar dotted guide dekhkar cherry ka aim set karna easy laga. Jab woh doosri cherry se merge hui, tab game ka basic idea samajh aa gaya. Bowl bharne tak main apne drops plan karna bhi seekh gaya.`
-                ]
-            },
-            {
-                id: "fourth",
-                name: "FOURTH — Feedback 8 to 9",
-                drafts: [
-                    `Next Fruit preview dekhkar maine pehle se decide kiya ki bowl ke kis side gap chhodna hai. Ek baar meri placement se do merges back to back ho gaye, jo kaafi satisfying tha. Score badhte dekhkar samajh aaya ki thodi planning se ek hi drop ka kitna fayda ho sakta hai.`,
+            FOURTH ↓
 
-                    `Fruit Collection mein apne unlocked fruits dekhna achha laga. Cherry aur Strawberry se start karke jab Mango aur Pineapple tak pahuncha, to progress clearly dikh rahi thi. First Watermelon achievement ne mujhe ek clear target diya, aur har run mein uske thoda aur kareeb pahunchna mazedaar tha.`
-                ]
-            },
-            {
-                id: "fifth",
-                name: "FIFTH — Feedback 10 to 11",
-                drafts: [
-                    `Garden Grove mein fruits aur bowl clearly dikhte hain. Pehla Watermelon banane ke baad Tropical Sunset try karna achha laga, kyunki same gameplay ka look badal gaya. Moonlit Orchard ke liye alag dates par Daily Challenges complete karne ka goal bhi mujhe wapas aane ki wajah deta hai.`,
+            <span>Feedback 8 - 9</span>
 
-                    `Settings mein Music, Sound Effects aur Vibration ke options alag mile. Maine music off rakha aur merge ki sound on chhodi, jo mere liye achha combination tha. Reduced Effects try karne par bhi score aur Next Fruit clear dikhe. Hindi aur English switch karne ka option bhi useful laga.`
-                ]
-            },
-            {
-                id: "sixth",
-                name: "SIXTH — Feedback 12 to 13",
-                drafts: [
-                    `Ek busy round mein maine Pause kiya, thodi der break liya aur phir wahi se Resume kiya. Score aur bowl wahi the, aur agla fruit drag karte hi control respond hua. Bade fruits settle hone par bhi main side ke chhote gap mein aim laga paaya. Mere phone par poora round smooth laga.`,
+        </a>
 
-                    `Fruit Merge ka sabse achha part mere liye simple drops aur badhti strategy thi. Kabhi main Endless mein best score chase karta hoon, aur kabhi Daily Challenge ka target try karta hoon. Colorful fruits, merge sounds aur Continue Run ki wajah se short break mein bhi ek round aage badhana enjoyable laga.`
-                ]
-            }
-        ];
+        <a href="#fifth" class="navigation-button">
 
-        async function copyFeedback(value) {
-            if (window.isSecureContext && navigator.clipboard) {
-                try {
-                    await navigator.clipboard.writeText(value);
-                    return true;
-                } catch {
-                    // Try the fallback if direct clipboard access is blocked.
-                }
-            }
+            FIFTH ↓
 
-            const temporary = document.createElement("textarea");
-            temporary.value = value;
-            temporary.style.position = "fixed";
-            temporary.style.left = "-9999px";
-            temporary.style.top = "0";
-            document.body.appendChild(temporary);
+            <span>Feedback 10 - 11</span>
 
-            try {
-                temporary.focus();
-                temporary.select();
-                temporary.setSelectionRange(0, value.length);
-                return document.execCommand("copy");
-            } catch {
-                return false;
-            } finally {
-                temporary.remove();
-            }
+        </a>
+
+        <a href="#sixth" class="navigation-button">
+
+            SIXTH ↓
+
+            <span>Feedback 12 - 13</span>
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- QUICK NAVIGATION END -->
+
+
+<div id="feedback"></div>
+
+</main>
+
+<footer>
+
+Neinar Block Fusion | Closed Testing Day 13
+
+<br>
+
+Overall Experience &amp; Final Suggestions
+
+<br>
+
+Think. Clear. Fuse. Master.
+
+</footer>
+
+
+<!-- =====================================
+     FLOATING BACK TO TOP ARROW
+====================================== -->
+
+<a
+    href="#top"
+    class="back-to-top"
+    title="Back to Top"
+    aria-label="Back to Top"
+>
+
+    ↑
+
+</a>
+
+
+<script>
+
+/* =========================================
+   GAME CONFIGURATION
+========================================= */
+
+const playUrl =
+"https://play.google.com/store/apps/details?id=com.neinar.blockfusion";
+
+const MAX_CHARACTERS = 499;
+
+
+/* =========================================
+   ALL 13 FINAL FEEDBACKS - SIX GROUPS
+   ENGLISH: FEEDBACK 1 TO 6
+   HINGLISH: FEEDBACK 7 TO 13
+========================================= */
+
+const groups = [
+
+
+/* FIRST - FEEDBACK 1, 2, 3 */
+
+{
+
+id: "first",
+
+name: "FIRST — Feedback 1 to 3",
+
+drafts: [
+
+`Neinar Block Fusion offers an enjoyable combination of premium graphics, strategic puzzles, and rewarding progression. The four game modes, 200 adventure levels, and five Fusion Powers provide plenty of variety. I particularly like the colorful crystal blocks, attractive animations, daily rewards, and achievements. The overall game design makes it an appealing choice for casual puzzle entertainment.`,
+
+`The variety of gameplay options makes Neinar Block Fusion an interesting puzzle game. Classic Mode offers traditional challenges, Fusion Mode introduces special powers, and Adventure Mode provides structured progression. Daily Challenge adds another reason to return regularly. The attractive graphics, energy system, and different puzzle objectives make the overall gameplay concept creative and engaging.`,
+
+`Neinar Block Fusion has an attractive visual identity with glossy crystal blocks, cosmic backgrounds, and colorful animations. The gameplay controls, block previews, and organized interface complement the puzzle mechanics nicely. I also appreciate the six premium block themes, sound settings, and Reduced Effects option. These customization features make the game more appealing to different types of players.`
+
+]
+
+},
+
+
+/* SECOND - FEEDBACK 4, 5 */
+
+{
+
+id: "second",
+
+name: "SECOND — Feedback 4 to 5",
+
+drafts: [
+
+`The 200 adventure levels and four different worlds give Neinar Block Fusion an exciting sense of progression. Completing puzzles, earning stars, collecting rewards, and unlocking new challenges are appealing features. The Next Level and Continue options make navigation convenient. I also appreciate the player ranks and achievement system, which provide additional goals beyond regular puzzle solving.`,
+
+`Neinar Block Fusion combines entertaining puzzles with an interesting reward system. Daily and weekly rewards, coins, XP, treasure chests, and 60 achievements provide meaningful progression goals. The Cosmetic Shop and six block themes add enjoyable customization options. Having multiple game modes alongside these features gives players several reasons to return and continue improving their puzzle skills.`
+
+]
+
+},
+
+
+/* THIRD - FEEDBACK 6, 7 */
+
+{
+
+id: "third",
+
+name: "THIRD — Feedback 6 to 7",
+
+drafts: [
+
+`The streamlined navigation, direct Play option, automatic progress saving, and customizable visual effects are thoughtful features in Neinar Block Fusion. I appreciate the combination of premium graphics and straightforward puzzle mechanics. The latest V35 improvements make the game concept more appealing, while the adventure levels, special powers, and reward system provide interesting opportunities for continued entertainment.`,
+
+`Neinar Block Fusion ka overall gaming concept kaafi interesting aur attractive hai. Premium crystal blocks, colorful animations aur four different game modes game ko enjoyable banate hain. Adventure Mode ke 200 levels, Fusion Powers, daily rewards aur achievements ka combination bhi achha hai. Game ka interface aur progression system casual puzzle players ke liye kaafi appealing hai.`
+
+]
+
+},
+
+
+/* FOURTH - FEEDBACK 8, 9 */
+
+{
+
+id: "fourth",
+
+name: "FOURTH — Feedback 8 to 9",
+
+drafts: [
+
+`Neinar Block Fusion mein Adventure Mode aur Fusion Mode ka combination mujhe kaafi interesting lagta hai. Different puzzle objectives, four adventure worlds aur five special powers gameplay mein variety add karte hain. Coins, XP, achievements aur player ranks naye goals complete karne ka motivation dete hain. Premium graphics aur attractive animations bhi game ki achhi features hain.`,
+
+`Neinar Block Fusion ke glossy crystal blocks, cosmic backgrounds aur colorful visual effects ka design kaafi attractive hai. Block clearing animations, combo effects aur treasure chest ka concept gaming experience ko interesting banata hai. Six premium themes aur Reduced Effects setting customization ke achhe options dete hain. Overall game ka visual presentation aur puzzle concept kaafi appealing hai.`
+
+]
+
+},
+
+
+/* FIFTH - FEEDBACK 10, 11 */
+
+{
+
+id: "fifth",
+
+name: "FIFTH — Feedback 10 to 11",
+
+drafts: [
+
+`Neinar Block Fusion ka rewards aur progression system kaafi interesting hai. Daily Rewards, Weekly Rewards, coins, XP aur 60 achievements players ko naye challenges complete karne ka motivation dete hain. Cosmetic Shop mein different themes unlock karne ka concept bhi achha hai. Ten player ranks aur adventure progression game ko long term entertainment ke liye rewarding banate hain.`,
+
+`Neinar Block Fusion mein direct Play, Continue, Next Level aur Pause Resume jaise features kaafi useful hain. Automatic progress saving aur customizable visual effects gaming experience ko convenient banate hain. Game ka organized interface, premium graphics aur strategic puzzle mechanics ka combination achha hai. Different game modes aur rewards system bhi gameplay ko interesting banate hain.`
+
+]
+
+},
+
+
+/* SIXTH - FEEDBACK 12, 13 */
+
+{
+
+id: "sixth",
+
+name: "SIXTH — Feedback 12 to 13",
+
+drafts: [
+
+`Neinar Block Fusion ke latest V35 update ka premium design aur improved navigation ka concept kaafi achha hai. Five Fusion Powers, 200 adventure levels, Daily Challenge aur different block themes game mein achhi variety add karte hain. Player Profile, achievements, coins aur XP system bhi interesting hain. Overall game ka design aur features puzzle lovers ke liye kaafi attractive hain.`,
+
+`Neinar Block Fusion ek interesting block puzzle game hai jisme premium graphics, four game modes, 200 adventure levels aur five Fusion Powers ka attractive combination hai. Daily rewards, achievements, player ranks, treasure chests aur six premium themes additional entertainment provide karte hain. Automatic saving aur customizable settings bhi useful features hain. Future mein aur exciting challenges dekhna achha lagega.`
+
+]
+
+}
+
+];
+
+
+/* =========================================
+   FEEDBACK TOPIC TITLES
+========================================= */
+
+const feedbackTopics = [
+
+    "Complete Gaming Experience",
+
+    "Game Modes & Special Powers",
+
+    "Graphics, Controls & Customization",
+
+    "Adventure Levels & Progression",
+
+    "Rewards, Achievements & Replay Value",
+
+    "Performance & Overall Game Quality",
+
+    "Overall Game Experience",
+
+    "Adventure & Fusion Mode",
+
+    "Premium Graphics & Animations",
+
+    "Rewards & Player Progression",
+
+    "Controls, Settings & Performance",
+
+    "Latest Update & Special Features",
+
+    "Complete Final Feedback"
+
+];
+
+
+/* =========================================
+   COPY FEEDBACK FUNCTION
+========================================= */
+
+async function copyFeedback(value) {
+
+    // Modern clipboard method
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        try {
+
+            await navigator.clipboard.writeText(value);
+
+            return true;
+
+        } catch (error) {
+
+            console.log("Trying fallback copy method.");
+
         }
 
-        const feedbackRoot = document.getElementById("feedback");
-        let feedbackNumber = 0;
+    }
 
-        for (const group of groups) {
-            const heading = document.createElement("h2");
-            heading.id = group.id;
-            heading.className = "feedback-heading";
-            heading.textContent = group.name;
-            feedbackRoot.appendChild(heading);
+    // Fallback clipboard method
 
-            for (const draft of group.drafts) {
-                feedbackNumber += 1;
+    const temp = document.createElement("textarea");
 
-                const card = document.createElement("section");
-                card.className = "card";
+    temp.value = value;
 
-                const title = document.createElement("h3");
-                title.textContent = "Feedback " + feedbackNumber;
+    temp.style.position = "fixed";
 
-                const area = document.createElement("textarea");
-                area.value = draft;
-                area.maxLength = maxCharacters;
-                area.setAttribute("aria-label", "Edit " + title.textContent);
+    temp.style.left = "-9999px";
 
-                const counter = document.createElement("small");
+    temp.style.top = "0";
 
-                const confirmation = document.createElement("input");
-                confirmation.type = "checkbox";
+    document.body.appendChild(temp);
 
-                const label = document.createElement("label");
-                label.append(
-                    confirmation,
-                    document.createTextNode(
-                        " I have reviewed this feedback and confirm that it reflects my actual testing experience."
-                    )
-                );
+    temp.focus();
 
-                const button = document.createElement("button");
-                button.type = "button";
-                button.textContent = copyLabel;
+    temp.select();
 
-                const status = document.createElement("p");
-                status.className = "status";
-                status.setAttribute("aria-live", "polite");
+    temp.setSelectionRange(0, temp.value.length);
 
-                let copying = false;
+    let copied = false;
 
-                function update() {
-                    const value = area.value.trim();
-                    const length = area.value.length;
-                    counter.textContent = length + " / " + maxCharacters + " characters";
-                    button.disabled = copying || !value || length > maxCharacters || !confirmation.checked;
-                }
+    try {
 
-                area.addEventListener("input", () => {
-                    confirmation.checked = false;
-                    button.textContent = copyLabel;
-                    button.classList.remove("copied");
-                    status.textContent = "";
-                    status.classList.remove("error");
-                    update();
-                });
+        copied = document.execCommand("copy");
 
-                confirmation.addEventListener("change", update);
+    } catch (error) {
 
-                button.addEventListener("click", async () => {
-                    const value = area.value.trim();
-                    if (!value || area.value.length > maxCharacters || !confirmation.checked || copying) {
-                        return;
-                    }
+        copied = false;
 
-                    copying = true;
-                    button.textContent = "Copying...";
-                    status.textContent = "";
-                    status.classList.remove("error");
-                    update();
+    }
 
-                    const copied = await copyFeedback(value);
-                    copying = false;
+    temp.remove();
 
-                    if (area.value.trim() !== value || !confirmation.checked) {
-                        button.textContent = copyLabel;
-                        update();
-                        return;
-                    }
+    return copied;
 
-                    if (copied) {
-                        button.textContent = "Copied Successfully ✓";
-                        button.classList.add("copied");
-                        status.textContent = "Feedback copied. Opening Google Play...";
-                        window.location.assign(playUrl);
-                    } else {
-                        button.textContent = copyLabel;
-                        status.classList.add("error");
-                        status.textContent =
-                            "Automatic copy failed. Please copy the selected text manually.";
-                        area.focus();
-                        area.select();
-                    }
+}
 
-                    update();
-                });
 
-                card.append(title, area, counter, label, button, status);
-                feedbackRoot.appendChild(card);
-                update();
+/* =========================================
+   CREATE FEEDBACK CARDS
+========================================= */
+
+const root = document.getElementById("feedback");
+
+
+// CONTINUOUS FEEDBACK NUMBERING 1 TO 13
+
+let feedbackNumber = 0;
+
+
+groups.forEach((group) => {
+
+    const heading = document.createElement("h2");
+
+    heading.textContent = group.name;
+
+
+    // NAVIGATION TARGET ID
+
+    heading.id = group.id;
+
+    heading.className = "feedback-heading";
+
+    root.appendChild(heading);
+
+
+    group.drafts.forEach((draft) => {
+
+        feedbackNumber++;
+
+        const currentNumber = feedbackNumber;
+
+
+        // CREATE FEEDBACK CARD
+
+        const card = document.createElement("section");
+
+        card.className = "card";
+
+
+        // FEEDBACK TITLE AND LANGUAGE
+
+        const title = document.createElement("h3");
+
+        const language =
+            currentNumber <= 6 ? "English" : "Hinglish";
+
+        title.textContent =
+            "Feedback " + currentNumber + " — " + language;
+
+
+        // FEEDBACK TOPIC
+
+        const topic = document.createElement("p");
+
+        topic.textContent =
+            feedbackTopics[currentNumber - 1];
+
+        topic.style.color = "#22d3ee";
+
+        topic.style.fontWeight = "bold";
+
+        topic.style.marginTop = "-8px";
+
+
+        // EDITABLE FEEDBACK TEXTAREA
+
+        const area = document.createElement("textarea");
+
+        area.value = draft.trim();
+
+        area.maxLength = MAX_CHARACTERS;
+
+        area.spellcheck = false;
+
+        area.setAttribute(
+            "aria-label",
+            "Edit Feedback " + currentNumber
+        );
+
+
+        // AUTOMATIC CHARACTER COUNTER
+
+        const counter = document.createElement("small");
+
+        counter.className = "character-counter";
+
+        counter.setAttribute("aria-live", "polite");
+
+
+        // CHECKBOX REQUIRES ACTIVE CONFIRMATION
+
+        const confirm = document.createElement("input");
+
+        confirm.type = "checkbox";
+
+        confirm.checked = false;
+
+        confirm.defaultChecked = false;
+
+
+        const label = document.createElement("label");
+
+        label.append(
+
+            confirm,
+
+            document.createTextNode(
+
+                " I have reviewed this feedback and confirm that it reflects my actual testing experience."
+
+            )
+
+        );
+
+
+        // COPY BUTTON
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.textContent =
+            "Copy Feedback & Open Play Store";
+
+
+        // STATUS MESSAGE
+
+        const status = document.createElement("p");
+
+        status.className = "status";
+
+        status.setAttribute("aria-live", "polite");
+
+        let isCopying = false;
+
+
+        /* =================================
+           UPDATE CHARACTER COUNT AND BUTTON
+        ================================= */
+
+        function update() {
+
+            const value = area.value.trim();
+
+            const characters = area.value.length;
+
+            const remaining =
+                MAX_CHARACTERS - characters;
+
+
+            // LIVE CHARACTER COUNTER
+
+            counter.textContent =
+                characters + " / " +
+                MAX_CHARACTERS +
+                " characters | " +
+                Math.max(0, remaining) +
+                " remaining";
+
+
+            // CHARACTER COUNTER COLOR
+
+            if (characters === 0) {
+
+                counter.style.color = "#94a3b8";
+
+            } else if (characters > MAX_CHARACTERS) {
+
+                counter.style.color = "#f87171";
+
+            } else if (characters >= 450) {
+
+                counter.style.color = "#fbbf24";
+
+            } else {
+
+                counter.style.color = "#34d399";
+
             }
+
+
+            // VALIDATE BEFORE ENABLING COPY
+
+            button.disabled =
+                isCopying ||
+                !value ||
+                !confirm.checked ||
+                characters > MAX_CHARACTERS;
+
         }
 
-        const backToTop = document.getElementById("backToTop");
 
-        function updateBackToTop() {
-            backToTop.hidden = window.scrollY <= 250;
-        }
+        /* =================================
+           REVIEW UPDATED FEEDBACK
+        ================================= */
 
-        window.addEventListener("scroll", updateBackToTop, { passive: true });
-        window.addEventListener("pageshow", updateBackToTop);
+        area.addEventListener("input", () => {
 
-        backToTop.addEventListener("click", () => {
-            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "auto" : "smooth" });
+            confirm.checked = false;
+
+            button.textContent =
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
         });
 
-        updateBackToTop();
-    </script>
+
+        confirm.addEventListener("change", update);
+
+
+        /* =================================
+           COPY AND OPEN GOOGLE PLAY
+        ================================= */
+
+        button.addEventListener("click", async () => {
+
+            const value = area.value.trim();
+
+
+            // PREVENT MULTIPLE COPY REQUESTS
+
+            if (isCopying) {
+
+                return;
+
+            }
+
+
+            // CHECK EMPTY FEEDBACK
+
+            if (!value) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Feedback is empty.";
+
+                return;
+
+            }
+
+
+            // CHECK CHARACTER LIMIT
+
+            if (area.value.length > MAX_CHARACTERS) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Feedback must contain fewer than 500 characters.";
+
+                return;
+
+            }
+
+
+            // CHECK ACTUAL EXPERIENCE CONFIRMATION
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+                    "Please confirm that this feedback reflects your actual testing experience.";
+
+                return;
+
+            }
+
+
+            // START COPY PROCESS
+
+            isCopying = true;
+
+            button.disabled = true;
+
+            area.readOnly = true;
+
+            confirm.disabled = true;
+
+            button.textContent = "Copying...";
+
+
+            let copied = false;
+
+
+            try {
+
+                copied = await copyFeedback(value);
+
+            } catch (error) {
+
+                copied = false;
+
+            }
+
+
+            // COPY SUCCESS
+
+            if (copied) {
+
+                button.textContent =
+                    "Copied Successfully ✓";
+
+                button.style.background = "#16a34a";
+
+                status.style.color = "#34d399";
+
+                status.textContent =
+                    "Feedback copied. Opening Google Play...";
+
+
+                // OPEN GOOGLE PLAY AUTOMATICALLY
+
+                try {
+
+                    window.location.assign(playUrl);
+
+                } catch (error) {
+
+                    status.textContent =
+                        "Feedback copied. Use the Google Play link above to continue.";
+
+                }
+
+
+                isCopying = false;
+
+                area.readOnly = false;
+
+                confirm.disabled = false;
+
+                confirm.checked = false;
+
+                update();
+
+
+            } else {
+
+                // COPY FAILED
+
+                isCopying = false;
+
+                area.readOnly = false;
+
+                confirm.disabled = false;
+
+                button.textContent =
+                    "Copy Feedback & Open Play Store";
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Automatic copy failed. Please copy the selected text manually.";
+
+                area.focus();
+
+                area.select();
+
+                update();
+
+            }
+
+        });
+
+
+        // RESET BUTTON AFTER RETURNING FROM PLAY STORE
+
+        window.addEventListener("pageshow", () => {
+
+            isCopying = false;
+
+            area.readOnly = false;
+
+            confirm.disabled = false;
+
+            confirm.checked = false;
+
+            button.textContent =
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
+        });
+
+
+        // ADD ALL ELEMENTS TO CARD
+
+        card.append(
+
+            title,
+
+            topic,
+
+            area,
+
+            counter,
+
+            label,
+
+            button,
+
+            status
+
+        );
+
+
+        // ADD CARD TO PAGE
+
+        root.appendChild(card);
+
+
+        // INITIAL UPDATE
+
+        update();
+
+    });
+
+});
+
+</script>
+
 </body>
 </html>
