@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Tile Match - Day 13 Final Feedback</title>
+<title>Neinar HabitFlow - Day 13 Final Feedback</title>
 
 <style>
 
@@ -158,24 +157,26 @@ footer {
    CHARACTER COUNTER
 ========================================= */
 
-.counter-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 8px;
-}
-
 .character-counter {
-    font-size: 14px;
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
     font-weight: bold;
     color: #34d399;
 }
 
-.character-limit {
-    font-size: 12px;
-    color: #94a3b8;
+.character-counter.limit-warning {
+    color: #fbbf24;
+}
+
+.character-counter.limit-exceeded {
+    color: #f87171;
+}
+
+.language-label {
+    color: #22d3ee;
+    font-size: 13px;
+    margin-bottom: 10px;
 }
 
 
@@ -350,17 +351,19 @@ footer {
 
 <header id="top">
 
-    <h1>NEINAR TILE MATCH</h1>
+<h1>NEINAR HABITFLOW</h1>
 
-    <p>Triple Puzzle</p>
+<p>Small Habits. Big Changes.</p>
 
-    <p>Closed Testing — Day 13</p>
+<p>Closed Testing — Day 13</p>
 
-    <h2>Final Review &amp; Overall Game Experience</h2>
+<h2>Overall Experience &amp; Final Review</h2>
 
-    <p>13 Feedback Drafts | 6 English + 7 Hinglish</p>
+<p>13 Final Feedback Drafts</p>
 
-    <p>Maximum 500 Characters Per Feedback</p>
+<p>6 English | 7 Hinglish</p>
+
+<p>Under 500 Characters Each</p>
 
 </header>
 
@@ -368,14 +371,12 @@ footer {
 
 <div class="notice">
 
-    These are suggested writing drafts, not verified tester
-    experiences. Edit each draft to reflect your actual testing
-    results before submitting private feedback.
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback. Include any
+issues or suggestions you genuinely experienced.
 
-    Include any issues or suggestions you genuinely experienced.
-
-    Each feedback must remain within the maximum limit
-    of 500 characters, including spaces and punctuation.
+Each feedback must contain fewer than 500 characters.
 
 </div>
 
@@ -385,11 +386,11 @@ footer {
 ====================================== -->
 
 <a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.tilematch"
+   href="https://play.google.com/store/apps/details?id=com.neinar.habitflow"
    target="_blank"
    rel="noopener noreferrer">
 
-    Open Neinar Tile Match on Google Play
+Open Neinar HabitFlow on Google Play
 
 </a>
 
@@ -409,7 +410,6 @@ footer {
             FIRST ↓
 
             <span>Feedback 1 - 3</span>
-            <span>English</span>
 
         </a>
 
@@ -418,7 +418,6 @@ footer {
             SECOND ↓
 
             <span>Feedback 4 - 5</span>
-            <span>English</span>
 
         </a>
 
@@ -427,7 +426,6 @@ footer {
             THIRD ↓
 
             <span>Feedback 6 - 7</span>
-            <span>English &amp; Hinglish</span>
 
         </a>
 
@@ -436,7 +434,6 @@ footer {
             FOURTH ↓
 
             <span>Feedback 8 - 9</span>
-            <span>Hinglish</span>
 
         </a>
 
@@ -445,7 +442,6 @@ footer {
             FIFTH ↓
 
             <span>Feedback 10 - 11</span>
-            <span>Hinglish</span>
 
         </a>
 
@@ -454,7 +450,6 @@ footer {
             SIXTH ↓
 
             <span>Feedback 12 - 13</span>
-            <span>Hinglish</span>
 
         </a>
 
@@ -471,8 +466,8 @@ footer {
 
 <footer>
 
-    Neinar Tile Match – Triple Puzzle |
-    Closed Testing Day 13 – Final Review &amp; Overall Game Experience
+Neinar HabitFlow – Small Habits. Big Changes. |
+Closed Testing Day 13 | Overall Experience &amp; Final Review
 
 </footer>
 
@@ -487,25 +482,34 @@ footer {
     title="Back to Top"
     aria-label="Back to Top"
 >
+
     ↑
+
 </a>
 
 
 <script>
 
-const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.tilematch";
+/* =========================================
+   GOOGLE PLAY STORE URL
+========================================= */
 
-const MAX_CHARACTERS = 500;
+const playUrl =
+"https://play.google.com/store/apps/details?id=com.neinar.habitflow";
 
 
 /* =========================================
-   ALL 13 FEEDBACKS - SIX GROUPS
+   CHARACTER LIMIT
+   STRICTLY UNDER 500 CHARACTERS
+========================================= */
 
-   ENGLISH: FEEDBACK 1 TO 6
-   HINGLISH: FEEDBACK 7 TO 13
+const MAX_CHARACTERS = 499;
 
-   MAXIMUM LIMIT: 500 CHARACTERS
+
+/* =========================================
+   ALL 13 FINAL FEEDBACKS - SIX GROUPS
+   ENGLISH: 6
+   HINGLISH: 7
 ========================================= */
 
 const groups = [
@@ -521,11 +525,11 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`Neinar Tile Match offers an enjoyable combination of beautiful graphics, strategic puzzles, and responsive controls. The 500 levels and 10 different worlds provide plenty of variety. Helpful boosters, daily challenges, achievements, and customization options make the experience more engaging. I particularly appreciate the organized interface and rewarding progression system.`,
+`Neinar HabitFlow offers a wonderful combination of habit tracking, daily routines, goal management, and wellness tools. The attractive dashboard, colorful graphics, and organized navigation make the app appealing. I particularly like the challenges, achievement badges, and progress reports. It is a thoughtful application for building positive habits and maintaining a productive lifestyle.`,
 
-`The colorful tile designs, attractive backgrounds, and matching animations make Neinar Tile Match visually appealing. The triple matching mechanics and seven slot tray create an interesting strategic challenge. I like the straightforward controls, helpful boosters, and different puzzle arrangements. The overall presentation makes this game suitable for relaxing and entertaining puzzle sessions.`,
+`The combination of morning and night routines, customizable habits, and daily goals makes Neinar HabitFlow a useful productivity application. The XP system, ranks, and Virtual Growth Garden add an enjoyable motivational element. I also appreciate the attractive interface, calendar, heatmap, and wellness features. Everything is presented in a well organized manner.`,
 
-`I appreciate the variety of content available in Neinar Tile Match. The 500 puzzle levels, 10 worlds, and six game modes provide different challenges to explore. The level unlocking system and star ratings create a satisfying sense of progression. Daily challenges, special tiles, and helpful boosters add further variety to the overall puzzle experience.`
+`Neinar HabitFlow has an impressive collection of personal development features. The 21, 30, 60, and 90 day challenges encourage consistency, while progress reports provide a structured way to review achievements. The water tracker, focus timer, mood tracker, and journal complement the habit management system beautifully. The overall design is creative and engaging.`
 
 ]
 
@@ -542,9 +546,9 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Neinar Tile Match combines interesting puzzle mechanics with a rewarding progression system. Undo, Hint, Shuffle, Auto Match, Extra Slot, and Revive provide useful strategic options. Coin rewards, treasure chests, daily missions, and achievements offer additional goals. I enjoy the connection between completing puzzles, collecting rewards, and unlocking new customization options.`,
+`I really like the concept of combining productivity and personal wellness in one application. Neinar HabitFlow includes useful habit tracking options, goal milestones, routine planning, and motivational rewards. The premium graphics, light and dark themes, and organized settings make the application visually appealing. Automatic data saving is another valuable feature for everyday use.`,
 
-`The collection of 150 tile designs and different themes makes Neinar Tile Match visually interesting. I appreciate the customization options, player profile, rank progression, and organized shop. Sound effects, background music, and adjustable settings complement the gameplay nicely. These features add personality and variety to an already enjoyable puzzle concept.`
+`The habit library and customizable daily targets are particularly useful features of Neinar HabitFlow. The achievement system, streak tracking, and virtual garden make personal progress more interesting. Having a focus timer, hydration tracker, and daily journal within the same application adds considerable convenience. The interface and overall feature selection are thoughtfully designed.`
 
 ]
 
@@ -561,9 +565,9 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`Neinar Tile Match brings together attractive graphics, enjoyable matching mechanics, multiple game modes, and meaningful rewards. The direct Play and Continue options make navigation convenient, while saved level progress supports regular gaming sessions. I appreciate the responsive interface, colorful animations, and variety of challenges available throughout the game.`,
+`Neinar HabitFlow presents a comprehensive approach to daily productivity and personal growth. The combination of habit management, challenges, routines, progress analytics, and wellness tools is impressive. Attractive animations, colorful illustrations, and convenient navigation enhance its appeal. The data saving and backup options are also valuable additions for regular users.`,
 
-`Mujhe Neinar Tile Match ka overall gaming experience kaafi achha laga. Colorful tiles, beautiful backgrounds aur triple matching gameplay game ko interesting banate hain. 500 levels, 10 worlds aur different game modes mein kaafi variety hai. Boosters, daily rewards aur achievements jaise features puzzle experience ko aur enjoyable banate hain.`
+`Neinar HabitFlow ka overall design mujhe kaafi attractive lagta hai. Habit tracking, morning aur night routines, daily goals aur challenges ek hi app mein milna bahut useful hai. XP, achievements aur Virtual Growth Garden ka concept kaafi motivating hai. Water tracker aur focus timer bhi daily productivity ke liye achhe features hain.`
 
 ]
 
@@ -580,9 +584,9 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Neinar Tile Match ka premium design aur colorful graphics mujhe kaafi pasand aaye. Tile matching animations, attractive buttons aur beautiful backgrounds game ko appealing banate hain. Home screen se directly level start karna convenient hai. Simple controls, sound effects aur different customization options overall gaming experience ko aur interesting banate hain.`,
+`Is app mein habit create karne se lekar daily progress track karne tak ka concept kaafi achha hai. Colorful graphics, premium dashboard aur organized navigation app ko attractive banate hain. Challenges, streaks, ranks aur rewards motivation badhane ke liye useful hain. Mood tracker aur daily journal bhi kaafi thoughtful additions hain.`,
 
-`Is game mein different puzzle arrangements aur increasing difficulty ka concept kaafi interesting hai. Triple matching aur seven slot tray ko manage karne mein strategy lagti hai. Undo, Hint aur Shuffle jaise boosters difficult puzzles mein useful hain. Level unlocking, star ratings aur different worlds game ko aur engaging banate hain.`
+`Neinar HabitFlow mein daily routine manage karne ke liye kaafi useful features hain. Custom habits, daily targets, goal milestones aur progress reports ka combination mujhe achha lagta hai. Calendar aur heatmap se progress review karne ka concept bhi useful hai. Light aur dark themes app ke overall design ko aur attractive banati hain.`
 
 ]
 
@@ -599,9 +603,9 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Neinar Tile Match ka reward system mujhe kaafi interesting laga. Daily login rewards, coin collection, treasure chests aur achievements additional motivation dete hain. Daily aur weekly missions se gameplay mein variety aati hai. Earned coins se boosters aur customization items unlock karne ka concept bhi kaafi enjoyable hai.`,
+`Mujhe Neinar HabitFlow ka rewards aur achievement system kaafi interesting lagta hai. Habits complete karne ke saath XP, levels aur garden growth ka concept personal development ko engaging banata hai. Water intake tracker, focus timer aur habit coach jaise features bhi useful hain. App ka overall interface kaafi professional lagta hai.`,
 
-`Mujhe Neinar Tile Match mein multiple game modes ka feature bahut achha laga. Classic, Relax, Daily Challenge, Time Challenge, Expert aur Endless modes different experiences provide karte hain. Colorful tile collections, challenging levels aur rewarding progression game ko entertaining banate hain. Apne mood ke according mode select karna useful hai.`
+`Neinar HabitFlow ek comprehensive productivity app lagta hai. Ismein habits, routines, goals, challenges aur wellness tools ka achha combination hai. Automatic data saving aur backup restore jaise options daily users ke liye valuable hain. Attractive graphics, clear buttons aur organized settings app ki overall usability ko enhance karte hain.`
 
 ]
 
@@ -618,48 +622,13 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Neinar Tile Match ka organized interface aur responsive controls mujhe kaafi achhe lage. Direct Continue option aur completed level progress saving regular gameplay ke liye useful hain. Sound, music, vibration aur visual settings customize karna convenient hai. Attractive graphics aur matching animations ke saath game ka overall presentation kaafi enjoyable lagta hai.`,
+`App ka habit library, custom challenges aur daily routine planning system kaafi appealing hai. Weekly, monthly aur yearly reports personal progress samajhne ke liye useful hain. Mood tracking, journaling aur hydration management bhi achhe additions hain. Neinar HabitFlow ka design aur feature variety mujhe kaafi impressive lagti hai.`,
 
-`Overall Neinar Tile Match ek interesting aur entertaining puzzle game laga. Ismein 500 levels, 10 worlds, 150 tile designs, six game modes aur helpful boosters ka achha combination hai. Daily challenges, missions, achievements, ranks aur themes game mein variety add karte hain. Premium graphics aur simple controls iske overall experience ko attractive banate hain.`
+`Neinar HabitFlow ka complete concept bahut achha hai. Premium graphics, habit tracking, daily routines, goal management, rewards aur personal wellness features ek hi jagah available hain. Virtual Growth Garden aur achievements app ko interesting banate hain. Organized navigation aur data saving options ke saath yeh daily productivity ke liye ek promising application hai.`
 
 ]
 
 }
-
-];
-
-
-/* =========================================
-   FEEDBACK TITLES
-========================================= */
-
-const feedbackTitles = [
-
-    "Overall Game Experience",
-
-    "Graphics, Gameplay & Controls",
-
-    "Levels, Worlds & Game Modes",
-
-    "Boosters, Rewards & Achievements",
-
-    "Customization, Collections & Settings",
-
-    "Performance & Complete Experience",
-
-    "Complete Gaming Experience",
-
-    "Graphics & Premium Interface",
-
-    "Puzzle Levels & Strategic Gameplay",
-
-    "Rewards & Daily Activities",
-
-    "Game Modes & Replay Value",
-
-    "Performance, Settings & Progress Saving",
-
-    "Final Overall Game Review"
 
 ];
 
@@ -687,7 +656,6 @@ async function copyFeedback(value) {
         }
 
     }
-
 
     // Fallback clipboard method
 
@@ -770,20 +738,21 @@ groups.forEach((group) => {
         card.className = "card";
 
 
-        // FEEDBACK TITLE AND LANGUAGE
+        // FEEDBACK TITLE
 
         const title = document.createElement("h3");
 
-        const language =
-            currentNumber <= 6 ? "English" : "Hinglish";
+        title.textContent = "Feedback " + currentNumber;
 
-        title.textContent =
-            "Feedback " +
-            currentNumber +
-            " — " +
-            language +
-            " | " +
-            feedbackTitles[currentNumber - 1];
+
+        // LANGUAGE LABEL
+
+        const language = document.createElement("div");
+
+        language.className = "language-label";
+
+        language.textContent =
+            currentNumber <= 6 ? "English" : "Hinglish";
 
 
         // EDITABLE FEEDBACK TEXTAREA
@@ -800,27 +769,13 @@ groups.forEach((group) => {
         );
 
 
-        // CHARACTER COUNTER ROW
-
-        const counterRow = document.createElement("div");
-
-        counterRow.className = "counter-row";
-
-
-        // LIVE CHARACTER COUNTER
+        // CHARACTER COUNTER
 
         const counter = document.createElement("small");
 
         counter.className = "character-counter";
 
-
-        // REMAINING CHARACTERS
-
-        const remaining = document.createElement("small");
-
-        remaining.className = "character-limit";
-
-        counterRow.append(counter, remaining);
+        counter.setAttribute("aria-live", "polite");
 
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
@@ -855,8 +810,7 @@ groups.forEach((group) => {
 
         button.type = "button";
 
-        button.textContent =
-            "Copy Feedback & Open Play Store";
+        button.textContent = "Copy Feedback & Open Play Store";
 
 
         // STATUS MESSAGE
@@ -869,72 +823,52 @@ groups.forEach((group) => {
 
 
         /* =================================
-           UPDATE CHARACTER COUNTER
-           AND BUTTON STATUS
+           UPDATE CHARACTER COUNT
+           WORD COUNT AND COPY BUTTON
         ================================= */
 
         function update() {
 
-            const value = area.value;
+            const value = area.value.trim();
 
-            const characters = value.length;
+            const characters = area.value.length;
 
-            const remainingCharacters =
-                MAX_CHARACTERS - characters;
-
+            const words = value
+                ? value.split(/\s+/).length
+                : 0;
 
             counter.textContent =
                 characters +
                 " / " +
                 MAX_CHARACTERS +
-                " characters";
+                " Characters | " +
+                words +
+                " Words";
 
+            counter.classList.remove(
+                "limit-warning",
+                "limit-exceeded"
+            );
 
-            remaining.textContent =
-                Math.max(0, remainingCharacters) +
-                " characters remaining";
+            if (characters > MAX_CHARACTERS) {
 
+                counter.classList.add("limit-exceeded");
 
-            // GREEN: SAFE CHARACTER LIMIT
+            } else if (characters >= 450) {
 
-            if (characters < 450) {
-
-                counter.style.color = "#34d399";
-
-            }
-
-
-            // YELLOW: CLOSE TO LIMIT
-
-            else if (characters < MAX_CHARACTERS) {
-
-                counter.style.color = "#fbbf24";
+                counter.classList.add("limit-warning");
 
             }
-
-
-            // RED: LIMIT REACHED
-
-            else {
-
-                counter.style.color = "#f87171";
-
-            }
-
-
-            // BUTTON ENABLES ONLY AFTER CONFIRMATION
 
             button.disabled =
-                !value.trim() ||
+                !value ||
                 !confirm.checked ||
                 characters > MAX_CHARACTERS;
 
         }
 
 
-        /* =================================
-           RESET CONFIRMATION AFTER EDITING
-        ================================= */
+        // REVIEW UPDATED FEEDBACK AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -985,7 +919,7 @@ groups.forEach((group) => {
                 status.style.color = "#f87171";
 
                 status.textContent =
-                    "Feedback must not exceed 500 characters.";
+                    "Feedback must contain fewer than 500 characters.";
 
                 return;
 
@@ -1043,8 +977,6 @@ groups.forEach((group) => {
 
             } else {
 
-                button.disabled = false;
-
                 button.textContent =
                     "Copy Feedback & Open Play Store";
 
@@ -1057,6 +989,8 @@ groups.forEach((group) => {
 
                 area.select();
 
+                update();
+
             }
 
         });
@@ -1068,9 +1002,11 @@ groups.forEach((group) => {
 
             title,
 
+            language,
+
             area,
 
-            counterRow,
+            counter,
 
             label,
 
@@ -1091,45 +1027,6 @@ groups.forEach((group) => {
         update();
 
     });
-
-});
-
-
-/* =========================================
-   RESET COPY BUTTON AFTER RETURNING
-   FROM GOOGLE PLAY STORE
-========================================= */
-
-window.addEventListener("pageshow", (event) => {
-
-    if (event.persisted) {
-
-        document.querySelectorAll(".card").forEach((card) => {
-
-            const checkbox =
-                card.querySelector('input[type="checkbox"]');
-
-            const button =
-                card.querySelector("button");
-
-            const status =
-                card.querySelector(".status");
-
-
-            checkbox.checked = false;
-
-            button.disabled = true;
-
-            button.textContent =
-                "Copy Feedback & Open Play Store";
-
-            button.style.background = "#6366f1";
-
-            status.textContent = "";
-
-        });
-
-    }
 
 });
 
