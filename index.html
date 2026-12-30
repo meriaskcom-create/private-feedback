@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Expense Tracker - Day 13 Final Overall Feedback</title>
+<title>Neinar Car Jam - Day 13 Final Overall Feedback</title>
 
 <style>
 
@@ -155,15 +154,33 @@ footer {
 
 
 /* =========================================
-   CHARACTER COUNTER
+   CHARACTER AND WORD COUNTER
 ========================================= */
 
-.character-counter {
-    display: block;
+.counter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
     margin-top: 8px;
-    font-size: 13px;
-    font-weight: bold;
+}
+
+.character-counter {
     color: #34d399;
+    font-weight: bold;
+}
+
+.word-counter {
+    color: #94a3b8;
+}
+
+.character-warning {
+    color: #fbbf24;
+}
+
+.character-error {
+    color: #f87171;
 }
 
 
@@ -234,7 +251,6 @@ footer {
 
 .back-to-top {
     position: fixed;
-    bottom: 22px;
     bottom: calc(22px + env(safe-area-inset-bottom, 0px));
     right: 22px;
     width: 56px;
@@ -307,7 +323,6 @@ footer {
     .back-to-top {
         width: 48px;
         height: 48px;
-        bottom: 16px;
         bottom: calc(16px + env(safe-area-inset-bottom, 0px));
         right: 16px;
         font-size: 26px;
@@ -340,19 +355,23 @@ footer {
 
 <header id="top">
 
-<h1>EXPENSE TRACKER</h1>
+<h1>NEINAR CAR JAM</h1>
 
-<p>Personal Finance &amp; Budget Manager</p>
+<p>Bus Escape</p>
+
+<p>V16 — Version 1.1.1 (4)</p>
 
 <p>Closed Testing — Day 13</p>
 
-<h2>Final Overall Experience &amp; Review</h2>
+<h2>Final Overall Feedback</h2>
 
-<p>Complete App Features &amp; User Experience</p>
+<h2>Gameplay, Graphics, Levels, Boosters &amp; Rewards</h2>
 
-<p>13 Feedback Drafts | 6 English + 7 Hinglish</p>
+<h2>Garage, Achievements, Performance &amp; Stability</h2>
 
-<p>Maximum 500 Characters Per Feedback</p>
+<p>13 Feedback Drafts — 6 English &amp; 7 Hinglish</p>
+
+<p>Character Limit: Under 500 Characters</p>
 
 </header>
 
@@ -365,19 +384,16 @@ experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback. Include any
 issues or suggestions you genuinely experienced.
 
-<br><br>
-
-<strong>Character Limit:</strong> Keep each feedback below
-500 characters, including spaces and punctuation.
+Each feedback must contain fewer than 500 characters.
 
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.meriask.expensetracker"
+href="https://play.google.com/store/apps/details?id=com.neinar.carjam"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Expense Tracker on Google Play
+Open Neinar Car Jam on Google Play
 
 </a>
 
@@ -453,9 +469,10 @@ Open Expense Tracker on Google Play
 
 <footer>
 
-Expense Tracker | Personal Finance &amp; Budget Manager
-<br>
-Closed Testing Day 13 | Final Overall Feedback | MeriAsk
+Neinar Car Jam – Bus Escape |
+V16 (1.1.1) |
+Closed Testing Day 13 |
+Final Overall Feedback
 
 </footer>
 
@@ -479,14 +496,13 @@ Closed Testing Day 13 | Final Overall Feedback | MeriAsk
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.meriask.expensetracker";
+"https://play.google.com/store/apps/details?id=com.neinar.carjam";
 
-const characterLimit = 500;
+const CHARACTER_LIMIT = 500;
 
 
 /* =========================================
    ALL 13 FEEDBACKS - SIX GROUPS
-   6 ENGLISH + 7 HINGLISH
 ========================================= */
 
 const groups = [
@@ -502,11 +518,11 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`Expense Tracker offers a clean and user-friendly interface for managing daily finances. The income and expense tracking features are easy to understand, while the monthly budget and financial reports provide useful spending insights. I particularly like the transaction history, category selection, and remaining budget display. Overall, it is a practical app for everyday money management.`,
+`Neinar Car Jam offers an enjoyable combination of colorful graphics, strategic parking puzzles, and simple controls. The 1000 levels, passenger matching system, useful boosters, and daily challenges make the game interesting. I also appreciate the premium garage, vehicle skins, and achievement system. The Emerald Fresh theme gives the game a refreshing and attractive appearance.`,
 
-`The app provides a convenient way to record income, expenses, and monthly budgets in one place. The dashboard is well organised, and the search and filter options make reviewing transactions easier. I appreciate the category-wise spending reports, balance summary, and automatic local saving feature. The overall design is simple and suitable for regular use.`,
+`The game has an attractive home screen, detailed vehicle graphics, and an interesting passenger color matching concept. Managing parking slots and choosing the correct vehicles encourages strategic thinking. The Hint, Undo, and Slot+ boosters are helpful additions. Daily rewards, unlockable skins, and level progression provide additional motivation to continue playing.`,
 
-`I like the thoughtful design of Expense Tracker. Adding transactions, selecting payment methods, and organising expenses into categories feels straightforward. The monthly budget progress bar and financial summaries are particularly helpful. The readable interface and offline accessibility make it a useful application for maintaining personal financial records.`
+`Neinar Car Jam combines entertaining puzzle mechanics with a premium visual design. The variety of cars, vans, buses, and vehicle colors makes the parking board appealing. Different difficulty levels encourage better planning, while the coin system and achievements make progression rewarding. The sound effects, animations, and customization options complement the overall gameplay experience.`
 
 ]
 
@@ -523,9 +539,9 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Expense Tracker combines useful budgeting and financial tracking features with an attractive interface. The transaction entry process is simple, and the history section makes reviewing previous records convenient. I also appreciate the monthly income, expense, balance, and savings summaries. The app provides a practical approach to developing better money management habits.`,
+`I appreciate the variety of features available in Neinar Car Jam. The parking puzzles require thoughtful decisions, and the eight boosters provide interesting ways to handle challenging situations. The premium garage and Classic, Gold, Neon, and Chrome skins add personality to the game. Daily challenges, rewards, and automatic progress saving are valuable additions to the overall experience.`,
 
-`The monthly budget management feature is particularly useful for monitoring spending limits. I like the clear presentation of total expenses, remaining budget, and category-wise reports. The transaction search, organised dashboard, and local data saving approach add convenience. Overall, Expense Tracker is a thoughtfully designed personal finance application.`
+`Neinar Car Jam has a creative gameplay concept that combines traffic management, passenger matching, and parking challenges. The colorful interface, shiny buttons, and vehicle animations make the presentation attractive. Level completion rewards and achievement milestones provide enjoyable goals. The settings for sound, vibration, and color symbols also make the game more convenient and accessible.`
 
 ]
 
@@ -542,9 +558,9 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`Expense Tracker brings together essential personal finance features in a simple application. The dashboard, income and expense forms, transaction history, budget progress indicator, and financial reports complement each other nicely. The clear navigation and offline functionality add practical value. It is a useful tool for organising everyday financial activities.`,
+`The combination of strategic puzzles, colorful vehicles, premium graphics, and rewarding progression makes Neinar Car Jam an appealing casual game. The level unlocking system, booster collection, daily rewards, and garage customization provide plenty of variety. I particularly appreciate the organized interface, straightforward controls, progress saving feature, and attention given to gameplay improvements.`,
 
-`Expense Tracker ka overall design mujhe kaafi achha laga. Income aur expense add karna simple hai aur dashboard par financial information clearly dikhai deti hai. Monthly budget, remaining amount aur spending reports kaafi useful features hain. Transaction history aur search option bhi daily financial records manage karne mein helpful hain.`
+`Neinar Car Jam ka gameplay concept mujhe kaafi interesting laga. Passenger color matching aur parking slots manage karna game ko challenging banata hai. Emerald Fresh theme, colorful vehicles aur shiny buttons ka design attractive hai. 1000 levels, useful boosters, daily rewards aur garage skins ka combination game ko aur entertaining banata hai.`
 
 ]
 
@@ -561,9 +577,9 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Is app mein daily expenses aur income manage karne ke liye kaafi useful features hain. Category selection, payment method aur transaction notes ka option achha laga. Monthly budget progress bar se spending samajhna easy ho jata hai. Financial reports aur automatic data saving ka concept bhi daily use ke liye kaafi practical hai.`,
+`Game mein cars, vans aur buses ke colorful designs kaafi attractive hain. Different levels mein vehicles ko sahi order mein nikalna aur passengers ko match karna interesting challenge hai. Hint, Undo, Rescue aur Slot+ boosters ka concept bhi achha hai. Daily Challenge, coin rewards aur achievements game khelne ki motivation badhate hain.`,
 
-`Mujhe Expense Tracker ka clean interface aur simple navigation kaafi pasand aaya. Income, expenses, total balance aur monthly savings ki information organised tarike se milti hai. Transaction history mein search aur filters useful hain. Budget management aur category-wise reports personal finance ko better manage karne mein help karte hain.`
+`Mujhe Neinar Car Jam ka premium interface aur parking puzzle concept kaafi pasand aaya. Vehicle movement, passenger graphics aur color matching system game ko interesting banate hain. Garage mein Classic, Gold, Neon aur Chrome skins achhe customization options hain. Level unlocking, daily rewards aur achievement progress jaise features bhi kaafi useful lagte hain.`
 
 ]
 
@@ -580,9 +596,9 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Expense Tracker daily money management ke liye ek useful app lagti hai. Monthly budget set aur update karne ka option kaafi achha hai. Total spending aur remaining budget clearly dekh sakte hain. Income aur expense reports, transaction details aur local data saving jaise features app ko aur practical banate hain.`,
+`Neinar Car Jam mein simple tap controls ke saath strategic puzzles ka combination kaafi achha hai. Har level mein parking spaces aur passenger queue ko dhyan mein rakhkar decision lena interesting lagta hai. Boosters, coin earning, daily gifts aur vehicle collection game mein variety add karte hain. Sound, vibration aur progress saving ke options bhi useful hain.`,
 
-`App ka dashboard attractive aur samajhne mein easy hai. Income aur expense add karne ka step-by-step process kaafi convenient laga. Monthly financial reports aur category-wise spending details useful hain. Offline functionality, budget tracking aur transaction history ka combination daily financial planning ke liye kaafi achha hai.`
+`Is game ka Emerald Fresh theme aur colorful parking board kaafi impressive lagta hai. 12 vehicle colors, passenger animations aur premium buttons gameplay ko attractive banate hain. Levels ki difficulty, useful boosters aur reward system ka combination interesting hai. Daily Challenge aur achievements ki wajah se regular levels ke alawa bhi explore karne ke liye achhe options milte hain.`
 
 ]
 
@@ -599,9 +615,9 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Mujhe is app mein budgeting aur financial reports ka combination kaafi pasand aaya. Expenses ko alag categories mein organise karna easy hai aur payment method selection bhi useful hai. Budget progress bar aur remaining amount spending control karne mein help karte hain. Simple UI aur data saving ka feature overall experience ko better banata hai.`,
+`Neinar Car Jam ek creative aur entertaining parking puzzle game hai. Vehicles ko correct direction mein move karna, passengers match karna aur limited slots manage karna kaafi interesting hai. Queue, Reorder, Swap aur Restart boosters achhe strategic options dete hain. Premium garage, unlockable skins, daily rewards aur automatic progress saving game ke valuable features hain.`,
 
-`Expense Tracker mein personal finance manage karne ke liye zaroori features ek hi jagah milte hain. Dashboard, income-expense tracking, transaction history, monthly budget aur financial reports kaafi useful hain. App ka design clean hai aur navigation simple lagta hai. Offline access aur automatic local saving daily use ke liye achhe additions hain.`
+`Overall Neinar Car Jam ka concept, graphics aur feature collection kaafi achha hai. 1000 puzzle levels, eight boosters, passenger matching, premium garage, daily challenges aur achievements game ko entertaining banate hain. Attractive animations, sound effects, easy navigation aur settings options bhi pasand aaye. Gameplay stability aur performance improve karne par diya gaya attention bhi achhi baat hai.`
 
 ]
 
@@ -714,15 +730,13 @@ groups.forEach((group) => {
         card.className = "card";
 
 
-        // FEEDBACK LANGUAGE
-
-        const language =
-            feedbackNumber <= 6 ? "English" : "Hinglish";
-
-
-        // FEEDBACK TITLE
+        // FEEDBACK TITLE AND LANGUAGE
 
         const title = document.createElement("h3");
+
+        const language = feedbackNumber <= 6
+            ? "English"
+            : "Hinglish";
 
         title.textContent =
             "Feedback " + feedbackNumber + " — " + language;
@@ -734,9 +748,7 @@ groups.forEach((group) => {
 
         area.value = draft.trim();
 
-        // Strictly below 500 characters
-
-        area.maxLength = characterLimit - 1;
+        area.maxLength = CHARACTER_LIMIT - 1;
 
         area.setAttribute(
             "aria-label",
@@ -744,13 +756,38 @@ groups.forEach((group) => {
         );
 
 
-        // LIVE CHARACTER COUNTER
+        /* =================================
+           WORD AND CHARACTER COUNTERS
+        ================================= */
 
-        const counter = document.createElement("small");
+        const counterContainer =
+            document.createElement("div");
 
-        counter.className = "character-counter";
+        counterContainer.className =
+            "counter-container";
 
-        counter.setAttribute("aria-live", "polite");
+
+        const wordCounter =
+            document.createElement("small");
+
+        wordCounter.className =
+            "word-counter";
+
+
+        const characterCounter =
+            document.createElement("small");
+
+        characterCounter.className =
+            "character-counter";
+
+
+        counterContainer.append(
+
+            wordCounter,
+
+            characterCounter
+
+        );
 
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
@@ -799,14 +836,15 @@ groups.forEach((group) => {
 
 
         /* =================================
-           UPDATE CHARACTER AND WORD COUNT
+           UPDATE WORD AND CHARACTER COUNT
         ================================= */
 
         function update() {
 
             const value = area.value.trim();
 
-            const characters = area.value.length;
+
+            // COUNT WORDS
 
             const words = value
 
@@ -815,29 +853,48 @@ groups.forEach((group) => {
                 : 0;
 
 
-            counter.textContent =
+            // COUNT CHARACTERS INCLUDING SPACES
 
-                characters + " / " + characterLimit +
-
-                " Characters | " + words + " Words";
+            const characters = area.value.length;
 
 
-            if (characters >= characterLimit) {
+            // UPDATE WORD COUNTER
 
-                counter.style.color = "#f87171";
+            wordCounter.textContent =
+                words + " words";
 
-                counter.textContent += " — Limit exceeded";
+
+            // UPDATE CHARACTER COUNTER
+
+            characterCounter.textContent =
+                characters + " / " +
+                CHARACTER_LIMIT + " characters";
+
+
+            // RESET COUNTER COLOR
+
+            characterCounter.className =
+                "character-counter";
+
+
+            // CHARACTER LIMIT COLOR
+
+            if (characters >= CHARACTER_LIMIT) {
+
+                characterCounter.classList.add(
+                    "character-error"
+                );
 
             } else if (characters >= 450) {
 
-                counter.style.color = "#fbbf24";
-
-            } else {
-
-                counter.style.color = "#34d399";
+                characterCounter.classList.add(
+                    "character-warning"
+                );
 
             }
 
+
+            // ENABLE BUTTON ONLY FOR VALID FEEDBACK
 
             button.disabled =
 
@@ -845,7 +902,7 @@ groups.forEach((group) => {
 
                 !confirm.checked ||
 
-                characters >= characterLimit;
+                characters >= CHARACTER_LIMIT;
 
         }
 
@@ -896,19 +953,19 @@ groups.forEach((group) => {
 
             // CHECK CHARACTER LIMIT
 
-            if (area.value.length >= characterLimit) {
+            if (area.value.length >= CHARACTER_LIMIT) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-                    "Please keep feedback below 500 characters.";
+                    "Feedback must contain fewer than 500 characters.";
 
                 return;
 
             }
 
 
-            // CHECK ACTUAL EXPERIENCE CONFIRMATION
+            // CHECK ACTUAL TESTING CONFIRMATION
 
             if (!confirm.checked) {
 
@@ -987,7 +1044,7 @@ groups.forEach((group) => {
 
             area,
 
-            counter,
+            counterContainer,
 
             label,
 
