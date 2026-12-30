@@ -1,12 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Parking Escape - Day 13 Final Feedback</title>
+<title>Neinar Ball Sort - Day 13 Final Feedback</title>
 
 <style>
 
@@ -71,6 +69,11 @@ textarea {
     border-radius: 10px;
     font: inherit;
     resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #818cf8;
+    outline-offset: 2px;
 }
 
 button {
@@ -159,23 +162,18 @@ footer {
    CHARACTER AND WORD COUNTER
 ========================================= */
 
-.counter-container {
+.feedback-counter {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 8px;
-}
-
-.word-counter {
-    color: #94a3b8;
     font-size: 13px;
 }
 
 .character-counter {
     color: #34d399;
-    font-size: 13px;
     font-weight: bold;
 }
 
@@ -183,7 +181,7 @@ footer {
     color: #fbbf24;
 }
 
-.character-counter.danger {
+.character-counter.error {
     color: #f87171;
 }
 
@@ -359,19 +357,19 @@ footer {
 
 <header id="top">
 
-<h1>NEINAR PARKING ESCAPE</h1>
+<h1>NEINAR BALL SORT – COLOR PUZZLE</h1>
 
-<p>Car Out</p>
+<p>Neinar Games</p>
 
 <p>Closed Testing — Day 13</p>
 
-<h2>Overall Game Experience &amp; Final Review</h2>
+<h2>Final Overall Experience &amp; Suggestions</h2>
 
-<p>13 Final Feedback Drafts</p>
+<p>13 Feedback Drafts</p>
 
-<p>6 English • 7 Hinglish</p>
+<p>6 English | 7 Hinglish</p>
 
-<p>Maximum 500 Characters Per Feedback</p>
+<p>Under 500 Characters Each</p>
 
 </header>
 
@@ -386,8 +384,8 @@ issues or suggestions you genuinely experienced.
 
 <br><br>
 
-Each feedback must be within the 500-character limit.
-The character counter includes spaces and punctuation.
+Keep your feedback under 500 characters, including spaces
+and punctuation.
 
 </div>
 
@@ -397,11 +395,11 @@ The character counter includes spaces and punctuation.
 ====================================== -->
 
 <a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.parkingescape"
+   href="https://play.google.com/store/apps/details?id=com.neinar.ballsort"
    target="_blank"
    rel="noopener noreferrer">
 
-Open Neinar Parking Escape on Google Play
+Open Neinar Ball Sort on Google Play
 
 </a>
 
@@ -477,9 +475,11 @@ Open Neinar Parking Escape on Google Play
 
 <footer>
 
-Neinar Parking Escape – Car Out |
-Closed Testing Day 13 |
-Overall Game Experience &amp; Final Review
+Neinar Ball Sort – Color Puzzle | Closed Testing Day 13
+
+<br>
+
+Final Overall Experience &amp; Suggestions
 
 </footer>
 
@@ -507,15 +507,21 @@ Overall Game Experience &amp; Final Review
 ========================================= */
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.parkingescape";
-
-const MAX_CHARACTERS = 500;
+"https://play.google.com/store/apps/details?id=com.neinar.ballsort";
 
 
 /* =========================================
-   ALL 13 FINAL FEEDBACKS - SIX GROUPS
-   DAY 13 - OVERALL GAME EXPERIENCE
-   ENGLISH: 6 | HINGLISH: 7
+   CHARACTER LIMIT
+
+   499 CHARACTERS MAXIMUM
+   TO KEEP FEEDBACK BELOW 500
+========================================= */
+
+const MAX_CHARACTERS = 499;
+
+
+/* =========================================
+   ALL 13 FEEDBACKS - SIX GROUPS
 ========================================= */
 
 const groups = [
@@ -531,11 +537,11 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`Neinar Parking Escape offers an enjoyable combination of strategic parking puzzles, colorful graphics and simple swipe controls. The collection of 1200 levels, helpful boosters, daily rewards and different gameplay modes makes the game interesting. I particularly appreciate the organized interface, vehicle direction arrows and automatic progress saving feature. Overall, it is an appealing casual puzzle game.`,
+`Neinar Ball Sort is an enjoyable puzzle game with colorful graphics, smooth ball animations, and easy controls. The gradual increase in level difficulty keeps the gameplay interesting. Helpful boosters, daily rewards, and the coin system add variety. Automatic progress saving and the organized interface make the overall gaming experience convenient and entertaining.`,
 
-`I really like the variety of parking challenges and the level progression system in Neinar Parking Escape. The increasing difficulty encourages logical thinking, while Undo, Hint, Rescue and Shuffle boosters provide helpful options. The star rating system, coin rewards and daily puzzles add motivation to continue playing. The overall game design is engaging and entertaining.`,
+`I really like the combination of logical thinking and relaxing gameplay in Neinar Ball Sort. The different puzzles encourage strategic planning, while Hint, Undo, and Extra Tube boosters provide useful assistance. The attractive graphics, daily challenges, level progression, and responsive controls make it an interesting game for regular entertainment.`,
 
-`The colorful vehicles, attractive parking board and clear movement indicators make Neinar Parking Escape visually appealing. Day and Night themes, unlockable skins and color-blind labels provide thoughtful customization options. The level completion animations and reward system complement the gameplay nicely. I appreciate the combination of attractive graphics and accessible puzzle mechanics.`
+`Neinar Ball Sort offers a pleasant gaming experience with attractive ball designs, glass tubes, and colorful themes. The compact booster icons provide more space for gameplay. Level unlocking, coin rewards, and daily challenges add motivation to keep playing. The simple navigation and progress saving features make the game convenient to enjoy.`
 
 ]
 
@@ -552,9 +558,9 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`Neinar Parking Escape provides interesting gameplay variety through Timed Mode, Limited Moves Mode and regular parking challenges. The settings are thoughtfully organized, while the restart option and automatic progress saving add convenience. Helpful boosters, daily gifts and the extensive level collection make the overall puzzle concept enjoyable and suitable for regular entertainment.`,
+`The game provides an interesting balance between simple controls and challenging puzzles. Completing levels and unlocking new challenges feels rewarding. I appreciate the Replay, Restart, and Next Level options, along with helpful boosters. The sound and vibration settings, colorful interface, and smooth animations contribute to an enjoyable puzzle experience.`,
 
-`The combination of 1200 parking levels, daily puzzles, coin rewards and unlockable skins makes Neinar Parking Escape an interesting game for long-term entertainment. I appreciate the straightforward controls, attractive graphics and useful booster options. Completing levels and earning stars provides a satisfying sense of progression. The overall gameplay concept is creative and enjoyable.`
+`Neinar Ball Sort combines entertaining puzzles with a clean and attractive interface. The increasing difficulty encourages players to improve their sorting strategies. Daily rewards, coins, and useful boosters make the gameplay more engaging. The convenient navigation, responsive controls, and automatic progress saving are valuable features for casual gaming.`
 
 ]
 
@@ -571,9 +577,9 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`Neinar Parking Escape brings together challenging puzzles, simple controls, attractive visuals and rewarding progression. The different game modes, six boosters, daily gifts and customization options provide plenty of variety. Features such as color-blind labels, restart and automatic progress saving demonstrate thoughtful design. Overall, the game offers an appealing balance of entertainment and logical thinking.`,
+`The overall design of Neinar Ball Sort is impressive, with colorful balls, attractive tubes, and organized gameplay controls. The variety of levels and daily challenges provides good replay value. Helpful boosters and reward features complement the puzzle mechanics. I would enjoy seeing more creative themes and challenging puzzles in future updates.`,
 
-`Neinar Parking Escape ka overall gameplay kaafi interesting hai. Simple swipe controls, colorful cars aur direction arrows se puzzles samajhna easy ho jata hai. 1200 levels, different boosters, daily gifts aur coin rewards game ko enjoyable banate hain. Day aur Night themes ke saath automatic progress saving ka feature bhi kaafi useful hai. Overall game ka concept bahut achha hai.`
+`Neinar Ball Sort ka overall gameplay kaafi interesting aur enjoyable hai. Colorful balls, glass tubes aur smooth animations game ko attractive banate hain. Levels ki difficulty gradually increase hoti hai. Hint, Undo aur Extra Tube boosters helpful hain. Daily Rewards, coins aur automatic progress saving jaise features gaming experience ko aur better banate hain.`
 
 ]
 
@@ -590,9 +596,9 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Mujhe Neinar Parking Escape ka level progression aur reward system kaafi achha laga. Different parking challenges logical thinking ko encourage karte hain. Stars collect karna, coins earn karna aur naye levels unlock karna interesting hai. Undo, Hint aur Rescue boosters difficult puzzles ke liye useful options hain. Graphics aur level selection screen bhi kaafi attractive hain.`,
+`Is game mein ball sorting puzzles solve karna kaafi entertaining hai. Starting levels easy hain aur advanced levels logical thinking ko challenge karte hain. Graphics, touch controls aur compact booster icons ka design achha hai. Daily Challenge, coin rewards aur level unlocking system game ko regularly play karne ke liye motivation dete hain.`,
 
-`Is game ka colorful design, car graphics aur parking board kaafi attractive hain. Vehicle direction arrows aur simple swipe controls gameplay ko samajhna easy banate hain. Day aur Night themes, unlockable skins aur reward animations achhi visual variety provide karte hain. Different levels aur helpful boosters ke saath overall gaming experience kaafi enjoyable lagta hai.`
+`Neinar Ball Sort ka home screen aur gameplay interface kaafi clean aur attractive lagta hai. Next Level aur Replay functionality convenient hai. Different puzzles, useful boosters aur daily rewards gameplay ko interesting banate hain. Sound aur vibration settings bhi useful hain. Overall game casual entertainment aur logical thinking ke liye achha option hai.`
 
 ]
 
@@ -609,9 +615,9 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Neinar Parking Escape mein Undo, Hint, Rescue, Freeze, Extra aur Shuffle boosters ki variety kaafi impressive hai. Daily Gift, Daily Puzzle aur coin rewards game mein additional excitement add karte hain. Different parking challenges solve karna interesting hai aur star rating system bhi motivating hai. Attractive graphics aur simple controls game ko aur appealing banate hain.`,
+`Game mein colorful graphics, smooth ball movement aur simple controls ka combination kaafi achha hai. Difficult levels solve karne mein Hint aur Extra Tube boosters useful hain. Coins system aur Daily Challenge additional excitement provide karte hain. Automatic progress saving ki wajah se game ko baad mein continue karna convenient hai.`,
 
-`Mujhe game ke Timed Mode aur Limited Moves Mode ka concept kaafi interesting laga. Color-blind labels, Day aur Night themes aur customization options thoughtful features hain. Automatic progress saving aur Restart functionality bhi useful hain. 1200 levels aur different boosters ki wajah se parking puzzles mein achhi variety milti hai. Overall game ka design user friendly hai.`
+`Neinar Ball Sort ka latest update gameplay experience ko aur convenient banata hai. Compact booster buttons aur organized game screen ka design achha lagta hai. Level progression, Replay, Restart aur Next Level options useful hain. Daily Rewards aur coins system game ko engaging banate hain. Overall puzzle solving experience kaafi satisfying hai.`
 
 ]
 
@@ -628,9 +634,9 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Neinar Parking Escape ka clean interface, colorful graphics aur simple gameplay design kaafi appealing hai. Settings, level selection aur rewards ka combination achha hai. Automatic progress saving long term gaming ke liye useful feature hai. Smooth performance aur responsive controls par focus is game ko casual players ke liye aur enjoyable bana sakta hai.`,
+`Mujhe Neinar Ball Sort ka colorful design aur logical puzzle concept kaafi pasand hai. Different difficulty levels game ko interesting banaye rakhte hain. Boosters, daily challenges aur reward system achhe features hain. Settings aur automatic progress saving gaming experience ko convenient banate hain. Future mein aur creative themes dekhna achha lagega.`,
 
-`Overall Neinar Parking Escape ek interesting parking puzzle game hai. 1200 levels, swipe controls, six boosters, daily puzzles, coins aur rewards gameplay mein achhi variety add karte hain. Car graphics, Day aur Night themes, skins aur animations attractive hain. Timed Mode, Limited Moves Mode aur automatic progress saving jaise features complete gaming experience ko aur enjoyable banate hain.`
+`Neinar Ball Sort ek enjoyable color puzzle game hai jisme graphics, animations, controls aur level progression ka achha combination hai. Hint, Undo, Restart aur Extra Tube jaise options useful hain. Daily Rewards, coins aur saved progress game ko aur engaging banate hain. Overall game relaxing entertainment aur challenging puzzle solving ke liye kaafi interesting hai.`
 
 ]
 
@@ -741,17 +747,13 @@ groups.forEach((group) => {
 
         card.className = "card";
 
-        card.id = "feedback-" + feedbackNumber;
-
 
         // FEEDBACK TITLE AND LANGUAGE
 
         const title = document.createElement("h3");
 
         const language =
-            feedbackNumber <= 6
-                ? "English"
-                : "Hinglish";
+            feedbackNumber <= 6 ? "English" : "Hinglish";
 
         title.textContent =
             "Feedback " + feedbackNumber + " — " + language;
@@ -771,30 +773,33 @@ groups.forEach((group) => {
         );
 
 
-        /* =================================
-           WORD AND CHARACTER COUNTERS
-        ================================= */
+        // CHARACTER AND WORD COUNTER CONTAINER
 
         const counterContainer =
             document.createElement("div");
 
-        counterContainer.className =
-            "counter-container";
+        counterContainer.className = "feedback-counter";
 
 
-        const wordCounter =
-            document.createElement("small");
+        // WORD COUNTER
 
-        wordCounter.className =
-            "word-counter";
+        const wordCounter = document.createElement("small");
 
+
+        // CHARACTER COUNTER
 
         const characterCounter =
             document.createElement("small");
 
-        characterCounter.className =
-            "character-counter";
+        characterCounter.className = "character-counter";
 
+        characterCounter.setAttribute(
+            "aria-live",
+            "polite"
+        );
+
+
+        // ADD COUNTERS TO CONTAINER
 
         counterContainer.append(
             wordCounter,
@@ -848,7 +853,7 @@ groups.forEach((group) => {
 
 
         /* =================================
-           UPDATE WORD AND CHARACTER COUNT
+           UPDATE WORD AND CHARACTER COUNTER
         ================================= */
 
         function update() {
@@ -861,38 +866,42 @@ groups.forEach((group) => {
 
             const characters = area.value.length;
 
+
+            // UPDATE WORD COUNTER
+
             wordCounter.textContent =
                 words + " words";
+
+
+            // UPDATE CHARACTER COUNTER
 
             characterCounter.textContent =
                 characters + " / " +
                 MAX_CHARACTERS + " characters";
 
 
+            // RESET COUNTER COLORS
+
             characterCounter.classList.remove(
                 "warning",
-                "danger"
+                "error"
             );
 
 
-            // CHARACTER COUNTER COLOR
+            // WARNING WHEN NEAR CHARACTER LIMIT
 
-            if (characters >= MAX_CHARACTERS) {
+            if (characters > MAX_CHARACTERS) {
 
-                characterCounter.classList.add(
-                    "danger"
-                );
+                characterCounter.classList.add("error");
 
             } else if (characters >= 450) {
 
-                characterCounter.classList.add(
-                    "warning"
-                );
+                characterCounter.classList.add("warning");
 
             }
 
 
-            // DISABLE BUTTON IF INVALID
+            // ENABLE BUTTON ONLY FOR VALID FEEDBACK
 
             button.disabled =
                 !value ||
@@ -902,9 +911,7 @@ groups.forEach((group) => {
         }
 
 
-        /* =================================
-           REVIEW FEEDBACK AFTER EDITING
-        ================================= */
+        // REVIEW UPDATED FEEDBACK AFTER EDITING
 
         area.addEventListener("input", () => {
 
@@ -948,14 +955,14 @@ groups.forEach((group) => {
             }
 
 
-            // CHECK 500 CHARACTER LIMIT
+            // CHECK CHARACTER LIMIT
 
-            if (value.length > MAX_CHARACTERS) {
+            if (area.value.length > MAX_CHARACTERS) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-                    "Feedback must not exceed 500 characters.";
+                    "Feedback must be under 500 characters.";
 
                 return;
 
@@ -976,13 +983,14 @@ groups.forEach((group) => {
             }
 
 
+            // START COPYING
+
             button.disabled = true;
 
             button.textContent = "Copying...";
 
 
             let copied = false;
-
 
             try {
 
@@ -994,6 +1002,8 @@ groups.forEach((group) => {
 
             }
 
+
+            // COPY SUCCESS
 
             if (copied) {
 
@@ -1008,11 +1018,16 @@ groups.forEach((group) => {
                     "Feedback copied. Opening Google Play...";
 
 
-                // OPEN GOOGLE PLAY AUTOMATICALLY
+                // OPEN CORRECT GOOGLE PLAY LINK
 
                 window.location.assign(playUrl);
 
             } else {
+
+
+                // COPY FAILED
+
+                button.disabled = false;
 
                 button.textContent =
                     "Copy Feedback & Open Play Store";
@@ -1025,8 +1040,6 @@ groups.forEach((group) => {
                 area.focus();
 
                 area.select();
-
-                update();
 
             }
 
@@ -1062,41 +1075,6 @@ groups.forEach((group) => {
         update();
 
     });
-
-});
-
-
-// RESTORE BUTTON STATE WHEN RETURNING TO PAGE
-
-window.addEventListener("pageshow", (event) => {
-
-    if (event.persisted) {
-
-        root.querySelectorAll(".card").forEach((card) => {
-
-            const area = card.querySelector("textarea");
-
-            const confirm =
-                card.querySelector('input[type="checkbox"]');
-
-            const button = card.querySelector("button");
-
-            const status = card.querySelector(".status");
-
-            confirm.checked = false;
-
-            button.textContent =
-                "Copy Feedback & Open Play Store";
-
-            button.style.background = "#6366f1";
-
-            status.textContent = "";
-
-            area.dispatchEvent(new Event("input"));
-
-        });
-
-    }
 
 });
 
