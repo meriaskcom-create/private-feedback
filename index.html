@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar HabitFlow - Day 13 Final Feedback</title>
+<title>Neinar Water Reminder - Final Overall Feedback</title>
 
 <style>
 
@@ -18,7 +19,7 @@ html {
 
 body {
     margin: 0;
-    background: #0b1026;
+    background: #071426;
     color: #f8fafc;
     font-family: Arial, sans-serif;
     line-height: 1.7;
@@ -27,12 +28,17 @@ body {
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
+    background: linear-gradient(135deg,#1e40af,#0ea5e9);
 }
 
 header h1 {
     margin: 0;
-    color: #fbbf24;
+    color: #ffffff;
+}
+
+header h2 {
+    color: #fef08a;
+    margin-top: 15px;
 }
 
 main {
@@ -42,20 +48,20 @@ main {
 }
 
 h2 {
-    color: #22d3ee;
+    color: #38bdf8;
     margin-top: 35px;
 }
 
 .card {
-    background: #1b2545;
-    border: 1px solid #38466b;
+    background: #142943;
+    border: 1px solid #31577d;
     padding: 22px;
     border-radius: 16px;
     margin-bottom: 20px;
 }
 
 h3 {
-    color: #fbbf24;
+    color: #7dd3fc;
     margin-top: 0;
 }
 
@@ -63,12 +69,17 @@ textarea {
     width: 100%;
     min-height: 220px;
     padding: 16px;
-    background: #101831;
+    background: #0b1d33;
     color: #f8fafc;
-    border: 1px solid #64748b;
+    border: 1px solid #476b91;
     border-radius: 10px;
     font: inherit;
     resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #38bdf8;
+    border-color: #38bdf8;
 }
 
 button {
@@ -76,7 +87,7 @@ button {
     border: 0;
     border-radius: 10px;
     padding: 15px;
-    background: #6366f1;
+    background: #2563eb;
     color: white;
     font-size: 16px;
     font-weight: bold;
@@ -86,7 +97,7 @@ button {
 }
 
 button:hover {
-    background: #4f46e5;
+    background: #1d4ed8;
 }
 
 button:active {
@@ -108,11 +119,11 @@ small {
 }
 
 a {
-    color: #22d3ee;
+    color: #38bdf8;
 }
 
 .notice {
-    background: #182442;
+    background: #142943;
     border-left: 4px solid #fbbf24;
     padding: 16px;
     border-radius: 8px;
@@ -145,38 +156,16 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+.play-link:hover {
+    background: #047857;
+}
+
 footer {
     text-align: center;
     padding: 25px;
+    padding-bottom: 85px;
     color: #94a3b8;
-    background: #080d1c;
-}
-
-
-/* =========================================
-   CHARACTER COUNTER
-========================================= */
-
-.character-counter {
-    display: block;
-    margin-top: 8px;
-    font-size: 13px;
-    font-weight: bold;
-    color: #34d399;
-}
-
-.character-counter.limit-warning {
-    color: #fbbf24;
-}
-
-.character-counter.limit-exceeded {
-    color: #f87171;
-}
-
-.language-label {
-    color: #22d3ee;
-    font-size: 13px;
-    margin-bottom: 10px;
+    background: #050e1c;
 }
 
 
@@ -185,8 +174,8 @@ footer {
 ========================================= */
 
 .quick-navigation {
-    background: #182442;
-    border: 1px solid #38466b;
+    background: #142943;
+    border: 1px solid #31577d;
     padding: 20px;
     border-radius: 16px;
     margin: 20px 0;
@@ -194,7 +183,7 @@ footer {
 
 .quick-navigation h3 {
     text-align: center;
-    color: #fbbf24;
+    color: #7dd3fc;
     margin: 0 0 15px;
     font-size: 20px;
 }
@@ -207,10 +196,10 @@ footer {
 
 .navigation-button {
     display: block;
-    background: linear-gradient(135deg,#4f46e5,#7c3aed);
+    background: linear-gradient(135deg,#2563eb,#0284c7);
     color: white;
     padding: 16px 10px;
-    border: 1px solid #818cf8;
+    border: 1px solid #38bdf8;
     border-radius: 12px;
     text-align: center;
     text-decoration: none;
@@ -223,12 +212,12 @@ footer {
     display: block;
     font-size: 12px;
     font-weight: normal;
-    color: #e0e7ff;
+    color: #e0f2fe;
     margin-top: 4px;
 }
 
 .navigation-button:hover {
-    background: linear-gradient(135deg,#4338ca,#6d28d9);
+    background: linear-gradient(135deg,#1d4ed8,#0369a1);
     transform: translateY(-2px);
 }
 
@@ -242,6 +231,56 @@ footer {
 
 
 /* =========================================
+   LANGUAGE LABELS
+========================================= */
+
+.language-label {
+    display: inline-block;
+    padding: 4px 12px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.language-english {
+    background: #1e3a8a;
+    color: #bfdbfe;
+    border: 1px solid #60a5fa;
+}
+
+.language-hinglish {
+    background: #064e3b;
+    color: #a7f3d0;
+    border: 1px solid #34d399;
+}
+
+
+/* =========================================
+   CHARACTER COUNTER
+========================================= */
+
+.character-counter {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.counter-valid {
+    color: #34d399;
+}
+
+.counter-warning {
+    color: #fbbf24;
+}
+
+.counter-invalid {
+    color: #f87171;
+}
+
+
+/* =========================================
    FLOATING BACK TO TOP BUTTON
 ========================================= */
 
@@ -249,29 +288,39 @@ footer {
     position: fixed;
     bottom: calc(22px + env(safe-area-inset-bottom, 0px));
     right: 22px;
+
     width: 56px;
     height: 56px;
+
     margin: 0;
     padding: 0;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,#6366f1,#7c3aed);
+
+    background: linear-gradient(135deg,#2563eb,#0ea5e9);
     color: #ffffff;
-    border: 2px solid #a5b4fc;
+
+    border: 2px solid #7dd3fc;
     border-radius: 50%;
+
     font-size: 30px;
     font-weight: bold;
     text-decoration: none;
     line-height: 1;
+
     cursor: pointer;
+
     box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+
     z-index: 9999;
+
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#4f46e5,#6d28d9);
+    background: linear-gradient(135deg,#1d4ed8,#0284c7);
     transform: translateY(-4px);
 }
 
@@ -301,6 +350,10 @@ footer {
 
     header h1 {
         font-size: 26px;
+    }
+
+    header h2 {
+        font-size: 20px;
     }
 
     .navigation-grid {
@@ -351,19 +404,17 @@ footer {
 
 <header id="top">
 
-<h1>NEINAR HABITFLOW</h1>
+    <h1>NEINAR WATER REMINDER</h1>
 
-<p>Small Habits. Big Changes.</p>
+    <p>Hydration Tracker</p>
 
-<p>Closed Testing — Day 13</p>
+    <p>Closed Testing — Day 13</p>
 
-<h2>Overall Experience &amp; Final Review</h2>
+    <h2>Final Overall App Experience</h2>
 
-<p>13 Final Feedback Drafts</p>
+    <p>13 Feedback Drafts | 6 English + 7 Hinglish</p>
 
-<p>6 English | 7 Hinglish</p>
-
-<p>Under 500 Characters Each</p>
+    <p>Each Feedback Must Be Under 500 Characters</p>
 
 </header>
 
@@ -371,12 +422,19 @@ footer {
 
 <div class="notice">
 
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-issues or suggestions you genuinely experienced.
+    <strong>Important Testing Reminder</strong>
 
-Each feedback must contain fewer than 500 characters.
+    <p>
+        These are suggested writing drafts, not verified tester
+        experiences. Edit each draft to reflect your actual testing
+        results before submitting private feedback. Include any
+        issues or suggestions you genuinely experienced.
+    </p>
+
+    <p>
+        Feedback must contain fewer than 500 characters,
+        including spaces and punctuation.
+    </p>
 
 </div>
 
@@ -386,11 +444,11 @@ Each feedback must contain fewer than 500 characters.
 ====================================== -->
 
 <a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.habitflow"
+   href="https://play.google.com/store/apps/details?id=com.neinar.waterreminder"
    target="_blank"
    rel="noopener noreferrer">
 
-Open Neinar HabitFlow on Google Play
+    Open Neinar Water Reminder on Google Play
 
 </a>
 
@@ -466,8 +524,23 @@ Open Neinar HabitFlow on Google Play
 
 <footer>
 
-Neinar HabitFlow – Small Habits. Big Changes. |
-Closed Testing Day 13 | Overall Experience &amp; Final Review
+    Neinar Water Reminder — Hydration Tracker
+
+    <br>
+
+    Closed Testing Day 13
+
+    <br>
+
+    Final Overall App Experience
+
+    <br>
+
+    13 Feedback Drafts | 6 English + 7 Hinglish
+
+    <br>
+
+    Maximum 499 Characters Per Feedback
 
 </footer>
 
@@ -490,26 +563,30 @@ Closed Testing Day 13 | Overall Experience &amp; Final Review
 
 <script>
 
+"use strict";
+
+
 /* =========================================
    GOOGLE PLAY STORE URL
 ========================================= */
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.habitflow";
+"https://play.google.com/store/apps/details?id=com.neinar.waterreminder";
 
 
 /* =========================================
    CHARACTER LIMIT
-   STRICTLY UNDER 500 CHARACTERS
+   STRICTLY BELOW 500 CHARACTERS
 ========================================= */
 
 const MAX_CHARACTERS = 499;
 
 
 /* =========================================
-   ALL 13 FINAL FEEDBACKS - SIX GROUPS
-   ENGLISH: 6
-   HINGLISH: 7
+   ALL 13 FEEDBACKS - SIX GROUPS
+
+   ENGLISH: FEEDBACK 1 TO 6
+   HINGLISH: FEEDBACK 7 TO 13
 ========================================= */
 
 const groups = [
@@ -525,11 +602,23 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`Neinar HabitFlow offers a wonderful combination of habit tracking, daily routines, goal management, and wellness tools. The attractive dashboard, colorful graphics, and organized navigation make the app appealing. I particularly like the challenges, achievement badges, and progress reports. It is a thoughtful application for building positive habits and maintaining a productive lifestyle.`,
+{
+language: "English",
 
-`The combination of morning and night routines, customizable habits, and daily goals makes Neinar HabitFlow a useful productivity application. The XP system, ranks, and Virtual Growth Garden add an enjoyable motivational element. I also appreciate the attractive interface, calendar, heatmap, and wellness features. Everything is presented in a well organized manner.`,
+text: `The Neinar Water Reminder app has an attractive interface and a useful collection of hydration tracking features. Personalized water goals, smart reminders, different water containers, and detailed reports make daily tracking convenient. I also appreciate the beautiful themes, home screen widgets, and hydration challenges. Overall, it is a thoughtfully designed and user friendly hydration tracker.`
+},
 
-`Neinar HabitFlow has an impressive collection of personal development features. The 21, 30, 60, and 90 day challenges encourage consistency, while progress reports provide a structured way to review achievements. The water tracker, focus timer, mood tracker, and journal complement the habit management system beautifully. The overall design is creative and engaging.`
+{
+language: "English",
+
+text: `I really like the combination of water intake tracking, customizable reminders, and personalized hydration goals. The bottle progress indicator makes daily progress easy to understand, while the calendar and reports provide useful insights. The Theme Studio, achievements, and reward system add variety to the experience. The organized interface makes this app appealing for everyday use.`
+},
+
+{
+language: "English",
+
+text: `Neinar Water Reminder offers a comprehensive hydration management experience with an attractive dashboard and convenient navigation. The custom bottle sizes, beverage tracking, reminder schedules, and daily goals are particularly useful. I appreciate the detailed history, weekly reports, and customization options. The challenges and hydration streaks add an enjoyable motivational element.`
+}
 
 ]
 
@@ -546,9 +635,17 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`I really like the concept of combining productivity and personal wellness in one application. Neinar HabitFlow includes useful habit tracking options, goal milestones, routine planning, and motivational rewards. The premium graphics, light and dark themes, and organized settings make the application visually appealing. Automatic data saving is another valuable feature for everyday use.`,
+{
+language: "English",
 
-`The habit library and customizable daily targets are particularly useful features of Neinar HabitFlow. The achievement system, streak tracking, and virtual garden make personal progress more interesting. Having a focus timer, hydration tracker, and daily journal within the same application adds considerable convenience. The interface and overall feature selection are thoughtfully designed.`
+text: `The application combines practical hydration features with a modern and visually appealing design. I particularly like the water progress indicator, flexible reminder settings, hydration calendar, and customizable themes. The home screen widgets and detailed analytics provide additional convenience. Achievements and daily challenges make the overall hydration tracking experience more engaging.`
+},
+
+{
+language: "English",
+
+text: `I appreciate the variety of features available in Neinar Water Reminder. Recording water and beverages, setting daily targets, reviewing previous records, and customizing notifications are useful everyday options. The attractive bottle collection, different themes, and rewards make the application more interesting. Its clean layout and organized settings contribute to a pleasant overall experience.`
+}
 
 ]
 
@@ -565,9 +662,17 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`Neinar HabitFlow presents a comprehensive approach to daily productivity and personal growth. The combination of habit management, challenges, routines, progress analytics, and wellness tools is impressive. Attractive animations, colorful illustrations, and convenient navigation enhance its appeal. The data saving and backup options are also valuable additions for regular users.`,
+{
+language: "English",
 
-`Neinar HabitFlow ka overall design mujhe kaafi attractive lagta hai. Habit tracking, morning aur night routines, daily goals aur challenges ek hi app mein milna bahut useful hai. XP, achievements aur Virtual Growth Garden ka concept kaafi motivating hai. Water tracker aur focus timer bhi daily productivity ke liye achhe features hain.`
+text: `Neinar Water Reminder is a well designed hydration tracker with useful goals, reminders, progress indicators, and detailed reports. The six color themes, nine water containers, customizable widgets, and achievement system provide excellent variety. I appreciate the attention given to readability, navigation, and personalization. Overall, the application offers a balanced and engaging hydration tracking experience.`
+},
+
+{
+language: "Hinglish",
+
+text: `Neinar Water Reminder ka overall design mujhe kaafi achha laga. Water tracking, daily hydration goals aur smart reminders ka combination bahut useful hai. Bottle progress indicator aur detailed reports se hydration progress samajhna easy ho jata hai. Different themes, widgets aur daily challenges app ko aur interesting banate hain. Overall ek attractive aur useful hydration tracker hai.`
+}
 
 ]
 
@@ -584,9 +689,17 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Is app mein habit create karne se lekar daily progress track karne tak ka concept kaafi achha hai. Colorful graphics, premium dashboard aur organized navigation app ko attractive banate hain. Challenges, streaks, ranks aur rewards motivation badhane ke liye useful hain. Mood tracker aur daily journal bhi kaafi thoughtful additions hain.`,
+{
+language: "Hinglish",
 
-`Neinar HabitFlow mein daily routine manage karne ke liye kaafi useful features hain. Custom habits, daily targets, goal milestones aur progress reports ka combination mujhe achha lagta hai. Calendar aur heatmap se progress review karne ka concept bhi useful hai. Light aur dark themes app ke overall design ko aur attractive banati hain.`
+text: `Is app mein water intake track karne ke saath custom reminders aur daily goals set karne ke options kaafi achhe hain. Bottle Studio aur Theme Studio ka design premium lagta hai. History, calendar aur weekly reports hydration habits samajhne mein helpful hain. Achievements aur rewards ka concept bhi interesting hai. Overall app ka interface kaafi user friendly hai.`
+},
+
+{
+language: "Hinglish",
+
+text: `Neinar Water Reminder mein kaafi useful features ek hi jagah milte hain. Water aur beverage tracking, personalized goals, reminder schedules aur progress indicator ka combination mujhe pasand aaya. Home screen widgets aur different color themes customization ko interesting banate hain. Daily challenges aur hydration streaks bhi app ke achhe motivational features hain.`
+}
 
 ]
 
@@ -603,9 +716,17 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Mujhe Neinar HabitFlow ka rewards aur achievement system kaafi interesting lagta hai. Habits complete karne ke saath XP, levels aur garden growth ka concept personal development ko engaging banata hai. Water intake tracker, focus timer aur habit coach jaise features bhi useful hain. App ka overall interface kaafi professional lagta hai.`,
+{
+language: "Hinglish",
 
-`Neinar HabitFlow ek comprehensive productivity app lagta hai. Ismein habits, routines, goals, challenges aur wellness tools ka achha combination hai. Automatic data saving aur backup restore jaise options daily users ke liye valuable hain. Attractive graphics, clear buttons aur organized settings app ki overall usability ko enhance karte hain.`
+text: `App ka Ocean Blue design aur dashboard ka layout kaafi attractive hai. Daily water goals, remaining water calculation aur bottle progress indicator useful features hain. History aur detailed reports se purane hydration records review karna convenient hai. Sound settings, different themes aur bottle customization ke options overall app experience ko aur behtar banate hain.`
+},
+
+{
+language: "Hinglish",
+
+text: `Neinar Water Reminder ka customization system mujhe kaafi impressive laga. Six color themes, nine water containers aur home screen widgets app ko personalized banate hain. Water reminders, hydration goals aur beverage tracking daily routine ke liye useful features hain. Weekly aur monthly challenges ke saath rewards aur achievements app ko aur engaging banate hain.`
+}
 
 ]
 
@@ -622,9 +743,17 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`App ka habit library, custom challenges aur daily routine planning system kaafi appealing hai. Weekly, monthly aur yearly reports personal progress samajhne ke liye useful hain. Mood tracking, journaling aur hydration management bhi achhe additions hain. Neinar HabitFlow ka design aur feature variety mujhe kaafi impressive lagti hai.`,
+{
+language: "Hinglish",
 
-`Neinar HabitFlow ka complete concept bahut achha hai. Premium graphics, habit tracking, daily routines, goal management, rewards aur personal wellness features ek hi jagah available hain. Virtual Growth Garden aur achievements app ko interesting banate hain. Organized navigation aur data saving options ke saath yeh daily productivity ke liye ek promising application hai.`
+text: `App mein water tracking aur reminders ke saath detailed hydration analytics ka combination kaafi achha hai. Calendar, daily reports aur history filters useful options provide karte hain. App ka clean interface, readable text aur organized settings mujhe pasand aaye. Bottle Studio, Theme Studio aur hydration streaks overall experience ko interesting aur rewarding banate hain.`
+},
+
+{
+language: "Hinglish",
+
+text: `Neinar Water Reminder ek kaafi interesting aur feature rich hydration tracker hai. Daily water goals, custom reminders, water containers, progress tracking aur reports ka combination achha laga. Themes, widgets, challenges aur achievements app ko basic water tracker se alag banate hain. Overall design, navigation aur personalization options kaafi attractive aur user friendly hain.`
+}
 
 ]
 
@@ -656,6 +785,7 @@ async function copyFeedback(value) {
         }
 
     }
+
 
     // Fallback clipboard method
 
@@ -728,8 +858,6 @@ groups.forEach((group) => {
 
         feedbackNumber++;
 
-        const currentNumber = feedbackNumber;
-
 
         // CREATE FEEDBACK CARD
 
@@ -742,34 +870,39 @@ groups.forEach((group) => {
 
         const title = document.createElement("h3");
 
-        title.textContent = "Feedback " + currentNumber;
+        title.textContent = "Feedback " + feedbackNumber;
 
 
         // LANGUAGE LABEL
 
-        const language = document.createElement("div");
+        const languageLabel = document.createElement("span");
 
-        language.className = "language-label";
+        languageLabel.className =
+            "language-label " +
+            (
+                draft.language === "English"
+                ? "language-english"
+                : "language-hinglish"
+            );
 
-        language.textContent =
-            currentNumber <= 6 ? "English" : "Hinglish";
+        languageLabel.textContent = draft.language;
 
 
         // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
-        area.value = draft.trim();
+        area.value = draft.text.trim();
 
         area.maxLength = MAX_CHARACTERS;
 
         area.setAttribute(
             "aria-label",
-            "Edit Feedback " + currentNumber
+            "Edit Feedback " + feedbackNumber
         );
 
 
-        // CHARACTER COUNTER
+        // LIVE CHARACTER COUNTER
 
         const counter = document.createElement("small");
 
@@ -810,7 +943,8 @@ groups.forEach((group) => {
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
 
         // STATUS MESSAGE
@@ -824,7 +958,6 @@ groups.forEach((group) => {
 
         /* =================================
            UPDATE CHARACTER COUNT
-           WORD COUNT AND COPY BUTTON
         ================================= */
 
         function update() {
@@ -833,32 +966,48 @@ groups.forEach((group) => {
 
             const characters = area.value.length;
 
-            const words = value
-                ? value.split(/\s+/).length
-                : 0;
+            const remaining =
+                MAX_CHARACTERS - characters;
+
 
             counter.textContent =
                 characters +
-                " / " +
-                MAX_CHARACTERS +
-                " Characters | " +
-                words +
-                " Words";
+                " / 499 Characters";
 
-            counter.classList.remove(
-                "limit-warning",
-                "limit-exceeded"
-            );
+
+            counter.className =
+                "character-counter";
+
 
             if (characters > MAX_CHARACTERS) {
 
-                counter.classList.add("limit-exceeded");
+                counter.classList.add(
+                    "counter-invalid"
+                );
 
-            } else if (characters >= 450) {
+                counter.textContent +=
+                    " — Character limit exceeded";
 
-                counter.classList.add("limit-warning");
+            } else if (remaining <= 30) {
+
+                counter.classList.add(
+                    "counter-warning"
+                );
+
+                counter.textContent +=
+                    " — " + remaining + " remaining";
+
+            } else {
+
+                counter.classList.add(
+                    "counter-valid"
+                );
+
+                counter.textContent +=
+                    " — Within limit";
 
             }
+
 
             button.disabled =
                 !value ||
@@ -868,25 +1017,40 @@ groups.forEach((group) => {
         }
 
 
-        // REVIEW UPDATED FEEDBACK AFTER EDITING
+        /* =================================
+           RESET FEEDBACK CONFIRMATION
+        ================================= */
 
-        area.addEventListener("input", () => {
+        function resetFeedback() {
 
             confirm.checked = false;
 
             button.textContent =
                 "Copy Feedback & Open Play Store";
 
-            button.style.background = "#6366f1";
+            button.style.background = "#2563eb";
 
             status.textContent = "";
 
             update();
 
-        });
+        }
+
+
+        // REVIEW UPDATED FEEDBACK AFTER EDITING
+
+        area.addEventListener("input", resetFeedback);
 
 
         confirm.addEventListener("change", update);
+
+
+        // RESET WHEN RETURNING FROM GOOGLE PLAY
+
+        window.addEventListener(
+            "pageshow",
+            resetFeedback
+        );
 
 
         /* =================================
@@ -926,7 +1090,7 @@ groups.forEach((group) => {
             }
 
 
-            // ACTUAL TESTING CONFIRMATION
+            // ACTUAL EXPERIENCE CONFIRMATION
 
             if (!confirm.checked) {
 
@@ -1002,7 +1166,7 @@ groups.forEach((group) => {
 
             title,
 
-            language,
+            languageLabel,
 
             area,
 
@@ -1029,6 +1193,53 @@ groups.forEach((group) => {
     });
 
 });
+
+
+/* =========================================
+   INITIAL FEEDBACK VALIDATION
+========================================= */
+
+const allDrafts = groups.flatMap(
+    group => group.drafts
+);
+
+const englishCount = allDrafts.filter(
+    draft => draft.language === "English"
+).length;
+
+const hinglishCount = allDrafts.filter(
+    draft => draft.language === "Hinglish"
+).length;
+
+const invalidDrafts = allDrafts.filter(
+    draft => draft.text.length > MAX_CHARACTERS
+);
+
+if (
+    allDrafts.length !== 13 ||
+    englishCount !== 6 ||
+    hinglishCount !== 7 ||
+    invalidDrafts.length > 0
+) {
+
+    console.error(
+        "Feedback validation failed.",
+        {
+            total: allDrafts.length,
+            english: englishCount,
+            hinglish: hinglishCount,
+            invalidDrafts: invalidDrafts.length
+        }
+    );
+
+} else {
+
+    console.log(
+        "Feedback validation passed: 13 drafts, " +
+        "6 English, 7 Hinglish, all under 500 characters."
+    );
+
+}
 
 </script>
 
