@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Heart Shooter - Day 7 Final Feedback</title>
+<title>Neinar Tile Match - Day 13 Final Feedback</title>
 
 <style>
 
@@ -155,26 +155,27 @@ footer {
 
 
 /* =========================================
-   CHARACTER AND WORD COUNTER
+   CHARACTER COUNTER
 ========================================= */
 
-.counter {
-    display: block;
+.counter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
     margin-top: 8px;
-    font-size: 13px;
-    font-weight: bold;
 }
 
-.counter-valid {
+.character-counter {
+    font-size: 14px;
+    font-weight: bold;
     color: #34d399;
 }
 
-.counter-warning {
-    color: #fbbf24;
-}
-
-.counter-invalid {
-    color: #f87171;
+.character-limit {
+    font-size: 12px;
+    color: #94a3b8;
 }
 
 
@@ -349,19 +350,17 @@ footer {
 
 <header id="top">
 
-<h1>NEINAR HEART SHOOTER</h1>
+    <h1>NEINAR TILE MATCH</h1>
 
-<p>Love Puzzle</p>
+    <p>Triple Puzzle</p>
 
-<p>Closed Testing — Day 7</p>
+    <p>Closed Testing — Day 13</p>
 
-<h2>Final Review &amp; Overall Game Experience</h2>
+    <h2>Final Review &amp; Overall Game Experience</h2>
 
-<p>13 Final Feedback Drafts</p>
+    <p>13 Feedback Drafts | 6 English + 7 Hinglish</p>
 
-<p>6 English • 7 Hinglish</p>
-
-<p>Maximum 500 Characters Per Feedback</p>
+    <p>Maximum 500 Characters Per Feedback</p>
 
 </header>
 
@@ -369,15 +368,14 @@ footer {
 
 <div class="notice">
 
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback. Include any
-issues or suggestions you genuinely experienced.
+    These are suggested writing drafts, not verified tester
+    experiences. Edit each draft to reflect your actual testing
+    results before submitting private feedback.
 
-<br><br>
+    Include any issues or suggestions you genuinely experienced.
 
-<strong>Character Limit:</strong>
-Keep each feedback within 500 characters, including spaces.
+    Each feedback must remain within the maximum limit
+    of 500 characters, including spaces and punctuation.
 
 </div>
 
@@ -387,11 +385,11 @@ Keep each feedback within 500 characters, including spaces.
 ====================================== -->
 
 <a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.heartshooter"
+   href="https://play.google.com/store/apps/details?id=com.neinar.tilematch"
    target="_blank"
    rel="noopener noreferrer">
 
-Open Neinar Heart Shooter on Google Play
+    Open Neinar Tile Match on Google Play
 
 </a>
 
@@ -411,6 +409,7 @@ Open Neinar Heart Shooter on Google Play
             FIRST ↓
 
             <span>Feedback 1 - 3</span>
+            <span>English</span>
 
         </a>
 
@@ -419,6 +418,7 @@ Open Neinar Heart Shooter on Google Play
             SECOND ↓
 
             <span>Feedback 4 - 5</span>
+            <span>English</span>
 
         </a>
 
@@ -427,6 +427,7 @@ Open Neinar Heart Shooter on Google Play
             THIRD ↓
 
             <span>Feedback 6 - 7</span>
+            <span>English &amp; Hinglish</span>
 
         </a>
 
@@ -435,6 +436,7 @@ Open Neinar Heart Shooter on Google Play
             FOURTH ↓
 
             <span>Feedback 8 - 9</span>
+            <span>Hinglish</span>
 
         </a>
 
@@ -443,6 +445,7 @@ Open Neinar Heart Shooter on Google Play
             FIFTH ↓
 
             <span>Feedback 10 - 11</span>
+            <span>Hinglish</span>
 
         </a>
 
@@ -451,6 +454,7 @@ Open Neinar Heart Shooter on Google Play
             SIXTH ↓
 
             <span>Feedback 12 - 13</span>
+            <span>Hinglish</span>
 
         </a>
 
@@ -467,11 +471,8 @@ Open Neinar Heart Shooter on Google Play
 
 <footer>
 
-Neinar Heart Shooter – Love Puzzle
-
-<br>
-
-Closed Testing Day 7 | Final Overall Review
+    Neinar Tile Match – Triple Puzzle |
+    Closed Testing Day 13 – Final Review &amp; Overall Game Experience
 
 </footer>
 
@@ -486,22 +487,25 @@ Closed Testing Day 7 | Final Overall Review
     title="Back to Top"
     aria-label="Back to Top"
 >
-
     ↑
-
 </a>
 
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.heartshooter";
+"https://play.google.com/store/apps/details?id=com.neinar.tilematch";
 
 const MAX_CHARACTERS = 500;
 
 
 /* =========================================
-   ALL 13 FINAL FEEDBACKS - SIX GROUPS
+   ALL 13 FEEDBACKS - SIX GROUPS
+
+   ENGLISH: FEEDBACK 1 TO 6
+   HINGLISH: FEEDBACK 7 TO 13
+
+   MAXIMUM LIMIT: 500 CHARACTERS
 ========================================= */
 
 const groups = [
@@ -517,11 +521,11 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-`Neinar Heart Shooter is an enjoyable puzzle game with beautiful heart graphics, interesting shooting mechanics, and colorful magical worlds. The combination of 600 adventure levels, different game modes, boosters, and daily rewards makes it engaging. I also like the heart collection, attractive animations, and customization options. The overall game design is creative and entertaining.`,
+`Neinar Tile Match offers an enjoyable combination of beautiful graphics, strategic puzzles, and responsive controls. The 500 levels and 10 different worlds provide plenty of variety. Helpful boosters, daily challenges, achievements, and customization options make the experience more engaging. I particularly appreciate the organized interface and rewarding progression system.`,
 
-`The heart shooting and matching mechanics are interesting and easy to understand. I like the aiming system, wall bounce feature, and different puzzle objectives. The gradual difficulty progression across six magical worlds makes the adventure enjoyable. Boosters and limited shots add strategic challenges, while the star rating system encourages players to improve their performance.`,
+`The colorful tile designs, attractive backgrounds, and matching animations make Neinar Tile Match visually appealing. The triple matching mechanics and seven slot tray create an interesting strategic challenge. I like the straightforward controls, helpful boosters, and different puzzle arrangements. The overall presentation makes this game suitable for relaxing and entertaining puzzle sessions.`,
 
-`The colorful heart designs and Royal Purple theme give Neinar Heart Shooter a premium appearance. The magical backgrounds, shooting animations, matching effects, and victory celebrations make the gameplay visually appealing. Background music and sound effects complement the puzzle experience nicely. I also appreciate the options for customizing hearts, launchers, and themes.`
+`I appreciate the variety of content available in Neinar Tile Match. The 500 puzzle levels, 10 worlds, and six game modes provide different challenges to explore. The level unlocking system and star ratings create a satisfying sense of progression. Daily challenges, special tiles, and helpful boosters add further variety to the overall puzzle experience.`
 
 ]
 
@@ -538,9 +542,9 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-`The booster and reward systems add an interesting strategic element to Neinar Heart Shooter. Heart Bomb, Super Aim, Rainbow Shot, and Undo Shot provide useful gameplay options. Daily rewards, missions, achievements, and coin collection offer additional goals. Unlocking new hearts and launchers makes the progression system more enjoyable and rewarding.`,
+`Neinar Tile Match combines interesting puzzle mechanics with a rewarding progression system. Undo, Hint, Shuffle, Auto Match, Extra Slot, and Revive provide useful strategic options. Coin rewards, treasure chests, daily missions, and achievements offer additional goals. I enjoy the connection between completing puzzles, collecting rewards, and unlocking new customization options.`,
 
-`I appreciate the variety of gameplay modes, including Adventure, Classic, Time Attack, Survival, and Daily Challenge. Each mode offers a different type of puzzle experience. Automatic progress saving, pause and resume options, and personal settings are valuable features. The organized interface and straightforward controls make the overall game design appealing.`
+`The collection of 150 tile designs and different themes makes Neinar Tile Match visually interesting. I appreciate the customization options, player profile, rank progression, and organized shop. Sound effects, background music, and adjustable settings complement the gameplay nicely. These features add personality and variety to an already enjoyable puzzle concept.`
 
 ]
 
@@ -557,9 +561,9 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-`Neinar Heart Shooter combines creative graphics, strategic puzzles, attractive animations, and rewarding progression. The collection of 600 levels, 60 heart designs, 15 launchers, and eight boosters provides plenty of content to explore. Daily challenges, achievements, player ranks, and customization features add replay value. Overall, it is a charming and entertaining puzzle game.`,
+`Neinar Tile Match brings together attractive graphics, enjoyable matching mechanics, multiple game modes, and meaningful rewards. The direct Play and Continue options make navigation convenient, while saved level progress supports regular gaming sessions. I appreciate the responsive interface, colorful animations, and variety of challenges available throughout the game.`,
 
-`Neinar Heart Shooter ka overall gaming concept mujhe kaafi interesting laga. Colorful hearts, magical worlds aur Royal Purple theme game ko premium look dete hain. Shooting controls, heart matching aur different boosters gameplay ko entertaining banate hain. Daily rewards, achievements aur heart collection jaise features game ko aur engaging banate hain.`
+`Mujhe Neinar Tile Match ka overall gaming experience kaafi achha laga. Colorful tiles, beautiful backgrounds aur triple matching gameplay game ko interesting banate hain. 500 levels, 10 worlds aur different game modes mein kaafi variety hai. Boosters, daily rewards aur achievements jaise features puzzle experience ko aur enjoyable banate hain.`
 
 ]
 
@@ -576,9 +580,9 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-`Game mein 600 adventure levels aur six magical worlds ka combination kaafi attractive hai. Starting levels se gameplay samajhna easy hai aur difficult puzzles strategic thinking ko encourage karte hain. Limited shots, wall bounce, star collection aur boosters gameplay mein excitement add karte hain. Naye levels aur worlds unlock karne ka concept bhi kaafi rewarding hai.`,
+`Neinar Tile Match ka premium design aur colorful graphics mujhe kaafi pasand aaye. Tile matching animations, attractive buttons aur beautiful backgrounds game ko appealing banate hain. Home screen se directly level start karna convenient hai. Simple controls, sound effects aur different customization options overall gaming experience ko aur interesting banate hain.`,
 
-`Neinar Heart Shooter ka interface colorful aur well organized hai. Easy navigation, clear buttons aur simple shooting controls game ko user friendly banate hain. Automatic progress saving, pause resume aur sound settings jaise features kaafi useful hain. Smooth animations, responsive controls aur reliable performance is type ke puzzle game ke experience ko aur enjoyable banate hain.`
+`Is game mein different puzzle arrangements aur increasing difficulty ka concept kaafi interesting hai. Triple matching aur seven slot tray ko manage karne mein strategy lagti hai. Undo, Hint aur Shuffle jaise boosters difficult puzzles mein useful hain. Level unlocking, star ratings aur different worlds game ko aur engaging banate hain.`
 
 ]
 
@@ -595,9 +599,9 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-`Game mein 60 heart designs, 15 launchers aur magical themes ka customization system mujhe kaafi attractive laga. Coins collect karke naye items unlock karne ka concept interesting hai. Daily rewards, booster shop aur achievements additional motivation provide karte hain. Beautiful graphics aur different customization options game ko ek unique identity dete hain.`,
+`Neinar Tile Match ka reward system mujhe kaafi interesting laga. Daily login rewards, coin collection, treasure chests aur achievements additional motivation dete hain. Daily aur weekly missions se gameplay mein variety aati hai. Earned coins se boosters aur customization items unlock karne ka concept bhi kaafi enjoyable hai.`,
 
-`Neinar Heart Shooter mein different boosters gameplay ko kaafi strategic banate hain. Heart Bomb, Super Aim, Undo Shot aur Extra Shots jaise options challenging puzzles ke liye useful hain. Daily Challenge, daily missions aur weekly missions game mein variety add karte hain. Coins, rewards aur player ranks ka combination progression ko aur interesting banata hai.`
+`Mujhe Neinar Tile Match mein multiple game modes ka feature bahut achha laga. Classic, Relax, Daily Challenge, Time Challenge, Expert aur Endless modes different experiences provide karte hain. Colorful tile collections, challenging levels aur rewarding progression game ko entertaining banate hain. Apne mood ke according mode select karna useful hai.`
 
 ]
 
@@ -614,9 +618,9 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-`Game ke glossy heart graphics, colorful backgrounds aur matching animations ka combination kaafi beautiful hai. Background music, shooting sounds aur combo effects gameplay ko entertaining banate hain. Adventure aur Classic Mode ke saath Time Attack aur Survival jaise modes bhi interesting hain. Sound, music aur vibration settings customization ke liye useful features hain.`,
+`Neinar Tile Match ka organized interface aur responsive controls mujhe kaafi achhe lage. Direct Continue option aur completed level progress saving regular gameplay ke liye useful hain. Sound, music, vibration aur visual settings customize karna convenient hai. Attractive graphics aur matching animations ke saath game ka overall presentation kaafi enjoyable lagta hai.`,
 
-`Neinar Heart Shooter ek interesting aur creative puzzle game hai. Ismein colorful graphics, 600 levels, different game modes, eight boosters, daily rewards aur beautiful heart collection ka achha combination hai. Achievements, player ranks, launcher customization aur automatic progress saving additional value dete hain. Overall game ka design aur gameplay concept kaafi enjoyable aur attractive hai.`
+`Overall Neinar Tile Match ek interesting aur entertaining puzzle game laga. Ismein 500 levels, 10 worlds, 150 tile designs, six game modes aur helpful boosters ka achha combination hai. Daily challenges, missions, achievements, ranks aur themes game mein variety add karte hain. Premium graphics aur simple controls iske overall experience ko attractive banate hain.`
 
 ]
 
@@ -631,19 +635,31 @@ drafts: [
 
 const feedbackTitles = [
 
-    "Overall Gaming Experience",
-    "Gameplay, Controls & Levels",
-    "Graphics, Sound & Animations",
-    "Boosters, Coins & Rewards",
-    "Game Modes & Progress Saving",
-    "Final Game Review",
-    "Complete Game Experience",
-    "Adventure Levels & Difficulty",
-    "Performance, Settings & Interface",
-    "Collection & Customization",
-    "Boosters & Daily Challenges",
-    "Graphics, Music & Gameplay",
-    "Final Overall Feedback"
+    "Overall Game Experience",
+
+    "Graphics, Gameplay & Controls",
+
+    "Levels, Worlds & Game Modes",
+
+    "Boosters, Rewards & Achievements",
+
+    "Customization, Collections & Settings",
+
+    "Performance & Complete Experience",
+
+    "Complete Gaming Experience",
+
+    "Graphics & Premium Interface",
+
+    "Puzzle Levels & Strategic Gameplay",
+
+    "Rewards & Daily Activities",
+
+    "Game Modes & Replay Value",
+
+    "Performance, Settings & Progress Saving",
+
+    "Final Overall Game Review"
 
 ];
 
@@ -754,21 +770,20 @@ groups.forEach((group) => {
         card.className = "card";
 
 
-        // FEEDBACK LANGUAGE
-
-        const language = currentNumber <= 6
-            ? "English"
-            : "Hinglish";
-
-
-        // FEEDBACK TITLE
+        // FEEDBACK TITLE AND LANGUAGE
 
         const title = document.createElement("h3");
 
+        const language =
+            currentNumber <= 6 ? "English" : "Hinglish";
+
         title.textContent =
-            "Feedback " + currentNumber +
-            " — " + feedbackTitles[currentNumber - 1] +
-            " (" + language + ")";
+            "Feedback " +
+            currentNumber +
+            " — " +
+            language +
+            " | " +
+            feedbackTitles[currentNumber - 1];
 
 
         // EDITABLE FEEDBACK TEXTAREA
@@ -785,13 +800,27 @@ groups.forEach((group) => {
         );
 
 
-        // WORD AND CHARACTER COUNTER
+        // CHARACTER COUNTER ROW
+
+        const counterRow = document.createElement("div");
+
+        counterRow.className = "counter-row";
+
+
+        // LIVE CHARACTER COUNTER
 
         const counter = document.createElement("small");
 
-        counter.className = "counter";
+        counter.className = "character-counter";
 
-        counter.setAttribute("aria-live", "polite");
+
+        // REMAINING CHARACTERS
+
+        const remaining = document.createElement("small");
+
+        remaining.className = "character-limit";
+
+        counterRow.append(counter, remaining);
 
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
@@ -839,53 +868,64 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
-        // COPY IN PROGRESS FLAG
-
-        let copying = false;
-
-
         /* =================================
-           UPDATE WORD AND CHARACTER COUNT
+           UPDATE CHARACTER COUNTER
+           AND BUTTON STATUS
         ================================= */
 
         function update() {
 
-            const value = area.value.trim();
+            const value = area.value;
 
-            const characters = area.value.length;
+            const characters = value.length;
 
-            const words = value
-                ? value.split(/\s+/).length
-                : 0;
+            const remainingCharacters =
+                MAX_CHARACTERS - characters;
 
 
             counter.textContent =
-                words + " words | " +
-                characters + " / " +
-                MAX_CHARACTERS + " characters";
+                characters +
+                " / " +
+                MAX_CHARACTERS +
+                " characters";
 
 
-            counter.className = "counter";
+            remaining.textContent =
+                Math.max(0, remainingCharacters) +
+                " characters remaining";
 
 
-            if (characters > MAX_CHARACTERS) {
+            // GREEN: SAFE CHARACTER LIMIT
 
-                counter.classList.add("counter-invalid");
+            if (characters < 450) {
 
-            } else if (characters >= 450) {
-
-                counter.classList.add("counter-warning");
-
-            } else {
-
-                counter.classList.add("counter-valid");
+                counter.style.color = "#34d399";
 
             }
 
 
+            // YELLOW: CLOSE TO LIMIT
+
+            else if (characters < MAX_CHARACTERS) {
+
+                counter.style.color = "#fbbf24";
+
+            }
+
+
+            // RED: LIMIT REACHED
+
+            else {
+
+                counter.style.color = "#f87171";
+
+            }
+
+
+            // BUTTON ENABLES ONLY AFTER CONFIRMATION
+
             button.disabled =
-                copying ||
-                !value ||
+                !value.trim() ||
                 !confirm.checked ||
                 characters > MAX_CHARACTERS;
 
@@ -893,7 +933,7 @@ groups.forEach((group) => {
 
 
         /* =================================
-           REVIEW FEEDBACK AFTER EDITING
+           RESET CONFIRMATION AFTER EDITING
         ================================= */
 
         area.addEventListener("input", () => {
@@ -922,13 +962,6 @@ groups.forEach((group) => {
         button.addEventListener("click", async () => {
 
             const value = area.value.trim();
-
-
-            if (copying) {
-
-                return;
-
-            }
 
 
             // EMPTY FEEDBACK VALIDATION
@@ -973,19 +1006,12 @@ groups.forEach((group) => {
             }
 
 
-            copying = true;
-
             button.disabled = true;
-
-            area.readOnly = true;
-
-            confirm.disabled = true;
 
             button.textContent = "Copying...";
 
 
             let copied = false;
-
 
             try {
 
@@ -1011,28 +1037,13 @@ groups.forEach((group) => {
                     "Feedback copied. Opening Google Play...";
 
 
-                // RESET COPY STATE
-
-                copying = false;
-
-                area.readOnly = false;
-
-                confirm.disabled = false;
-
-                update();
-
-
                 // OPEN GOOGLE PLAY AUTOMATICALLY
 
                 window.location.assign(playUrl);
 
             } else {
 
-                copying = false;
-
-                area.readOnly = false;
-
-                confirm.disabled = false;
+                button.disabled = false;
 
                 button.textContent =
                     "Copy Feedback & Open Play Store";
@@ -1045,8 +1056,6 @@ groups.forEach((group) => {
                 area.focus();
 
                 area.select();
-
-                update();
 
             }
 
@@ -1061,7 +1070,7 @@ groups.forEach((group) => {
 
             area,
 
-            counter,
+            counterRow,
 
             label,
 
@@ -1087,74 +1096,38 @@ groups.forEach((group) => {
 
 
 /* =========================================
-   RESET BUTTONS WHEN RETURNING TO PAGE
+   RESET COPY BUTTON AFTER RETURNING
+   FROM GOOGLE PLAY STORE
 ========================================= */
 
-window.addEventListener("pageshow", () => {
+window.addEventListener("pageshow", (event) => {
 
-    document.querySelectorAll(".card").forEach((card) => {
+    if (event.persisted) {
 
-        const area = card.querySelector("textarea");
+        document.querySelectorAll(".card").forEach((card) => {
 
-        const confirm = card.querySelector(
-            'input[type="checkbox"]'
-        );
+            const checkbox =
+                card.querySelector('input[type="checkbox"]');
 
-        const button = card.querySelector("button");
+            const button =
+                card.querySelector("button");
 
-        const status = card.querySelector(".status");
-
-        if (!area || !confirm || !button || !status) {
-
-            return;
-
-        }
-
-        area.readOnly = false;
-
-        confirm.disabled = false;
-
-        confirm.checked = false;
-
-        button.textContent =
-            "Copy Feedback & Open Play Store";
-
-        button.style.background = "#6366f1";
-
-        status.textContent = "";
-
-        confirm.dispatchEvent(new Event("change"));
-
-    });
-
-});
+            const status =
+                card.querySelector(".status");
 
 
-/* =========================================
-   CHECK ALL DEFAULT FEEDBACKS
-========================================= */
+            checkbox.checked = false;
 
-const allDrafts = groups.flatMap(
-    (group) => group.drafts
-);
+            button.disabled = true;
 
-if (allDrafts.length !== 13) {
+            button.textContent =
+                "Copy Feedback & Open Play Store";
 
-    console.error(
-        "Incorrect feedback count:",
-        allDrafts.length
-    );
+            button.style.background = "#6366f1";
 
-}
+            status.textContent = "";
 
-allDrafts.forEach((draft, index) => {
-
-    if (draft.length > MAX_CHARACTERS) {
-
-        console.error(
-            "Feedback " + (index + 1) +
-            " exceeds the character limit."
-        );
+        });
 
     }
 
