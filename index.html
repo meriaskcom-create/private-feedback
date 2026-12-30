@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar Water Reminder - Final Overall Feedback</title>
+<title>Neinar PetVerse - Final Overall Feedback</title>
 
 <style>
 
@@ -19,7 +19,7 @@ html {
 
 body {
     margin: 0;
-    background: #071426;
+    background: #0b1026;
     color: #f8fafc;
     font-family: Arial, sans-serif;
     line-height: 1.7;
@@ -28,17 +28,12 @@ body {
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg,#1e40af,#0ea5e9);
+    background: linear-gradient(135deg,#312e81,#7c3aed);
 }
 
 header h1 {
     margin: 0;
-    color: #ffffff;
-}
-
-header h2 {
-    color: #fef08a;
-    margin-top: 15px;
+    color: #fbbf24;
 }
 
 main {
@@ -48,20 +43,20 @@ main {
 }
 
 h2 {
-    color: #38bdf8;
+    color: #22d3ee;
     margin-top: 35px;
 }
 
 .card {
-    background: #142943;
-    border: 1px solid #31577d;
+    background: #1b2545;
+    border: 1px solid #38466b;
     padding: 22px;
     border-radius: 16px;
     margin-bottom: 20px;
 }
 
 h3 {
-    color: #7dd3fc;
+    color: #fbbf24;
     margin-top: 0;
 }
 
@@ -69,17 +64,12 @@ textarea {
     width: 100%;
     min-height: 220px;
     padding: 16px;
-    background: #0b1d33;
+    background: #101831;
     color: #f8fafc;
-    border: 1px solid #476b91;
+    border: 1px solid #64748b;
     border-radius: 10px;
     font: inherit;
     resize: vertical;
-}
-
-textarea:focus {
-    outline: 2px solid #38bdf8;
-    border-color: #38bdf8;
 }
 
 button {
@@ -87,7 +77,7 @@ button {
     border: 0;
     border-radius: 10px;
     padding: 15px;
-    background: #2563eb;
+    background: #6366f1;
     color: white;
     font-size: 16px;
     font-weight: bold;
@@ -97,7 +87,7 @@ button {
 }
 
 button:hover {
-    background: #1d4ed8;
+    background: #4f46e5;
 }
 
 button:active {
@@ -119,11 +109,11 @@ small {
 }
 
 a {
-    color: #38bdf8;
+    color: #22d3ee;
 }
 
 .notice {
-    background: #142943;
+    background: #182442;
     border-left: 4px solid #fbbf24;
     padding: 16px;
     border-radius: 8px;
@@ -163,9 +153,83 @@ input[type="checkbox"] {
 footer {
     text-align: center;
     padding: 25px;
-    padding-bottom: 85px;
     color: #94a3b8;
-    background: #050e1c;
+    background: #080d1c;
+}
+
+
+/* =========================================
+   LANGUAGE LABEL
+========================================= */
+
+.language-label {
+    display: inline-block;
+    background: #312e81;
+    color: #e0e7ff;
+    border: 1px solid #6366f1;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   CHARACTER COUNTER
+========================================= */
+
+.counter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.character-counter {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.word-counter {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.character-valid {
+    color: #34d399;
+}
+
+.character-warning {
+    color: #fbbf24;
+}
+
+.character-invalid {
+    color: #f87171;
+}
+
+.limit-message {
+    font-size: 13px;
+    color: #f87171;
+    margin-top: 5px;
+}
+
+.limit-progress {
+    height: 6px;
+    background: #101831;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.limit-progress-fill {
+    height: 100%;
+    width: 0;
+    background: #22c55e;
+    border-radius: 10px;
+    transition: width 0.2s, background 0.2s;
 }
 
 
@@ -174,8 +238,8 @@ footer {
 ========================================= */
 
 .quick-navigation {
-    background: #142943;
-    border: 1px solid #31577d;
+    background: #182442;
+    border: 1px solid #38466b;
     padding: 20px;
     border-radius: 16px;
     margin: 20px 0;
@@ -183,7 +247,7 @@ footer {
 
 .quick-navigation h3 {
     text-align: center;
-    color: #7dd3fc;
+    color: #fbbf24;
     margin: 0 0 15px;
     font-size: 20px;
 }
@@ -196,10 +260,10 @@ footer {
 
 .navigation-button {
     display: block;
-    background: linear-gradient(135deg,#2563eb,#0284c7);
+    background: linear-gradient(135deg,#4f46e5,#7c3aed);
     color: white;
     padding: 16px 10px;
-    border: 1px solid #38bdf8;
+    border: 1px solid #818cf8;
     border-radius: 12px;
     text-align: center;
     text-decoration: none;
@@ -212,12 +276,12 @@ footer {
     display: block;
     font-size: 12px;
     font-weight: normal;
-    color: #e0f2fe;
+    color: #e0e7ff;
     margin-top: 4px;
 }
 
 .navigation-button:hover {
-    background: linear-gradient(135deg,#1d4ed8,#0369a1);
+    background: linear-gradient(135deg,#4338ca,#6d28d9);
     transform: translateY(-2px);
 }
 
@@ -231,56 +295,6 @@ footer {
 
 
 /* =========================================
-   LANGUAGE LABELS
-========================================= */
-
-.language-label {
-    display: inline-block;
-    padding: 4px 12px;
-    margin-bottom: 12px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.language-english {
-    background: #1e3a8a;
-    color: #bfdbfe;
-    border: 1px solid #60a5fa;
-}
-
-.language-hinglish {
-    background: #064e3b;
-    color: #a7f3d0;
-    border: 1px solid #34d399;
-}
-
-
-/* =========================================
-   CHARACTER COUNTER
-========================================= */
-
-.character-counter {
-    display: block;
-    margin-top: 8px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.counter-valid {
-    color: #34d399;
-}
-
-.counter-warning {
-    color: #fbbf24;
-}
-
-.counter-invalid {
-    color: #f87171;
-}
-
-
-/* =========================================
    FLOATING BACK TO TOP BUTTON
 ========================================= */
 
@@ -288,39 +302,29 @@ footer {
     position: fixed;
     bottom: calc(22px + env(safe-area-inset-bottom, 0px));
     right: 22px;
-
     width: 56px;
     height: 56px;
-
     margin: 0;
     padding: 0;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background: linear-gradient(135deg,#2563eb,#0ea5e9);
+    background: linear-gradient(135deg,#6366f1,#7c3aed);
     color: #ffffff;
-
-    border: 2px solid #7dd3fc;
+    border: 2px solid #a5b4fc;
     border-radius: 50%;
-
     font-size: 30px;
     font-weight: bold;
     text-decoration: none;
     line-height: 1;
-
     cursor: pointer;
-
     box-shadow: 0 6px 22px rgba(0,0,0,0.45);
-
     z-index: 9999;
-
     transition: 0.2s;
 }
 
 .back-to-top:hover {
-    background: linear-gradient(135deg,#1d4ed8,#0284c7);
+    background: linear-gradient(135deg,#4f46e5,#6d28d9);
     transform: translateY(-4px);
 }
 
@@ -350,10 +354,6 @@ footer {
 
     header h1 {
         font-size: 26px;
-    }
-
-    header h2 {
-        font-size: 20px;
     }
 
     .navigation-grid {
@@ -391,7 +391,8 @@ footer {
 
     button,
     .navigation-button,
-    .back-to-top {
+    .back-to-top,
+    .limit-progress-fill {
         transition: none;
     }
 
@@ -404,17 +405,19 @@ footer {
 
 <header id="top">
 
-    <h1>NEINAR WATER REMINDER</h1>
+<h1>🐾 NEINAR PETVERSE</h1>
 
-    <p>Hydration Tracker</p>
+<p>Virtual Pet Simulation Game</p>
 
-    <p>Closed Testing — Day 13</p>
+<p>Adopt • Care • Play • Customize • Grow</p>
 
-    <h2>Final Overall App Experience</h2>
+<p>Closed Testing — Day 13</p>
 
-    <p>13 Feedback Drafts | 6 English + 7 Hinglish</p>
+<h2>Final Overall Game Experience</h2>
 
-    <p>Each Feedback Must Be Under 500 Characters</p>
+<p>13 Feedback Drafts — 6 English &amp; 7 Hinglish</p>
+
+<p>Each Feedback Below 500 Characters</p>
 
 </header>
 
@@ -422,19 +425,15 @@ footer {
 
 <div class="notice">
 
-    <strong>Important Testing Reminder</strong>
+These are suggested writing drafts, not verified tester
+experiences. Edit each draft to reflect your actual testing
+results before submitting private feedback. Include any
+issues or suggestions you genuinely experienced.
 
-    <p>
-        These are suggested writing drafts, not verified tester
-        experiences. Edit each draft to reflect your actual testing
-        results before submitting private feedback. Include any
-        issues or suggestions you genuinely experienced.
-    </p>
+<br><br>
 
-    <p>
-        Feedback must contain fewer than 500 characters,
-        including spaces and punctuation.
-    </p>
+<strong>Character Limit:</strong> Keep your feedback below
+500 characters, including spaces and punctuation.
 
 </div>
 
@@ -444,11 +443,11 @@ footer {
 ====================================== -->
 
 <a class="play-link"
-   href="https://play.google.com/store/apps/details?id=com.neinar.waterreminder"
+   href="https://play.google.com/store/apps/details?id=com.neinar.petverse"
    target="_blank"
    rel="noopener noreferrer">
 
-    Open Neinar Water Reminder on Google Play
+Open Neinar PetVerse on Google Play
 
 </a>
 
@@ -524,23 +523,19 @@ footer {
 
 <footer>
 
-    Neinar Water Reminder — Hydration Tracker
+Neinar PetVerse – Virtual Pet Simulation Game
 
-    <br>
+<br>
 
-    Closed Testing Day 13
+Closed Testing Day 13 — Final Overall Feedback
 
-    <br>
+<br>
 
-    Final Overall App Experience
+13 Feedback Drafts | English &amp; Hinglish
 
-    <br>
+<br>
 
-    13 Feedback Drafts | 6 English + 7 Hinglish
-
-    <br>
-
-    Maximum 499 Characters Per Feedback
+Developed by MERIASK
 
 </footer>
 
@@ -563,20 +558,19 @@ footer {
 
 <script>
 
-"use strict";
-
-
 /* =========================================
-   GOOGLE PLAY STORE URL
+   GOOGLE PLAY STORE LINK
 ========================================= */
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.waterreminder";
+"https://play.google.com/store/apps/details?id=com.neinar.petverse";
 
 
 /* =========================================
    CHARACTER LIMIT
-   STRICTLY BELOW 500 CHARACTERS
+
+   Feedback must be below 500 characters.
+   Maximum permitted length: 499.
 ========================================= */
 
 const MAX_CHARACTERS = 499;
@@ -585,8 +579,8 @@ const MAX_CHARACTERS = 499;
 /* =========================================
    ALL 13 FEEDBACKS - SIX GROUPS
 
-   ENGLISH: FEEDBACK 1 TO 6
-   HINGLISH: FEEDBACK 7 TO 13
+   ENGLISH: 1 TO 6
+   HINGLISH: 7 TO 13
 ========================================= */
 
 const groups = [
@@ -602,23 +596,11 @@ name: "FIRST — Feedback 1 to 3",
 
 drafts: [
 
-{
-language: "English",
+`Neinar PetVerse is a charming virtual pet game with adorable characters, colorful graphics, and enjoyable activities. Feeding, grooming, dressing, and playing with pets make the experience entertaining. I particularly like the room customization, mini games, and achievement system. The combination of pet care and creative activities makes this game appealing.`,
 
-text: `The Neinar Water Reminder app has an attractive interface and a useful collection of hydration tracking features. Personalized water goals, smart reminders, different water containers, and detailed reports make daily tracking convenient. I also appreciate the beautiful themes, home screen widgets, and hydration challenges. Overall, it is a thoughtfully designed and user friendly hydration tracker.`
-},
+`I like the variety of features available in Neinar PetVerse. Choosing different pets, decorating rooms, collecting accessories, and completing daily missions provide plenty of entertainment. The mini games and coin rewards add excitement, while the pet growth and level progression systems offer interesting long term goals.`,
 
-{
-language: "English",
-
-text: `I really like the combination of water intake tracking, customizable reminders, and personalized hydration goals. The bottle progress indicator makes daily progress easy to understand, while the calendar and reports provide useful insights. The Theme Studio, achievements, and reward system add variety to the experience. The organized interface makes this app appealing for everyday use.`
-},
-
-{
-language: "English",
-
-text: `Neinar Water Reminder offers a comprehensive hydration management experience with an attractive dashboard and convenient navigation. The custom bottle sizes, beverage tracking, reminder schedules, and daily goals are particularly useful. I appreciate the detailed history, weekly reports, and customization options. The challenges and hydration streaks add an enjoyable motivational element.`
-}
+`The cute pet animations, attractive graphics, and pleasant sound effects give Neinar PetVerse a cheerful atmosphere. The photography studio, colorful frames, stickers, and birthday celebrations are creative additions. I also appreciate the pet wellness features, customization options, and organized interface.`
 
 ]
 
@@ -635,17 +617,9 @@ name: "SECOND — Feedback 4 to 5",
 
 drafts: [
 
-{
-language: "English",
+`Neinar PetVerse offers an interesting combination of virtual pet care, entertainment, and customization. The feeding, sleeping, grooming, and training activities make caring for a pet enjoyable. Daily rewards, weekly challenges, mastery ranks, and achievements provide additional motivation to explore the game regularly.`,
 
-text: `The application combines practical hydration features with a modern and visually appealing design. I particularly like the water progress indicator, flexible reminder settings, hydration calendar, and customizable themes. The home screen widgets and detailed analytics provide additional convenience. Achievements and daily challenges make the overall hydration tracking experience more engaging.`
-},
-
-{
-language: "English",
-
-text: `I appreciate the variety of features available in Neinar Water Reminder. Recording water and beverages, setting daily targets, reviewing previous records, and customizing notifications are useful everyday options. The attractive bottle collection, different themes, and rewards make the application more interesting. Its clean layout and organized settings contribute to a pleasant overall experience.`
-}
+`The PetVerse Market, fashion accessories, furniture collection, and room themes make customization particularly interesting. I appreciate the variety of mini games and opportunities to earn coins. Automatic progress saving and adjustable sound settings are valuable features that complement the overall virtual pet experience.`
 
 ]
 
@@ -662,17 +636,9 @@ name: "THIRD — Feedback 6 to 7",
 
 drafts: [
 
-{
-language: "English",
+`Neinar PetVerse combines adorable pets, creative customization, entertaining mini games, and rewarding progression. The photography studio, wellness activities, reminders, and home screen widgets add useful variety. Its colorful design and straightforward navigation make the overall game concept attractive and enjoyable.`,
 
-text: `Neinar Water Reminder is a well designed hydration tracker with useful goals, reminders, progress indicators, and detailed reports. The six color themes, nine water containers, customizable widgets, and achievement system provide excellent variety. I appreciate the attention given to readability, navigation, and personalization. Overall, the application offers a balanced and engaging hydration tracking experience.`
-},
-
-{
-language: "Hinglish",
-
-text: `Neinar Water Reminder ka overall design mujhe kaafi achha laga. Water tracking, daily hydration goals aur smart reminders ka combination bahut useful hai. Bottle progress indicator aur detailed reports se hydration progress samajhna easy ho jata hai. Different themes, widgets aur daily challenges app ko aur interesting banate hain. Overall ek attractive aur useful hydration tracker hai.`
-}
+`Mujhe Neinar PetVerse ka virtual pet concept kaafi pasand aaya. Cute pets, feeding, grooming, sleeping aur pet ke saath different activities karna enjoyable hai. Graphics aur animations attractive hain. Mini games, daily rewards aur achievements ka combination game ko aur interesting banata hai.`
 
 ]
 
@@ -689,17 +655,9 @@ name: "FOURTH — Feedback 8 to 9",
 
 drafts: [
 
-{
-language: "Hinglish",
+`Neinar PetVerse mein pet dress-up, fashion accessories, room themes aur furniture customization ka concept bahut accha laga. Apne pet ko unique look dena aur uska room decorate karna creative experience hai. Coins earn karne aur market se items purchase karne ka system bhi interesting hai.`,
 
-text: `Is app mein water intake track karne ke saath custom reminders aur daily goals set karne ke options kaafi achhe hain. Bottle Studio aur Theme Studio ka design premium lagta hai. History, calendar aur weekly reports hydration habits samajhne mein helpful hain. Achievements aur rewards ka concept bhi interesting hai. Overall app ka interface kaafi user friendly hai.`
-},
-
-{
-language: "Hinglish",
-
-text: `Neinar Water Reminder mein kaafi useful features ek hi jagah milte hain. Water aur beverage tracking, personalized goals, reminder schedules aur progress indicator ka combination mujhe pasand aaya. Home screen widgets aur different color themes customization ko interesting banate hain. Daily challenges aur hydration streaks bhi app ke achhe motivational features hain.`
-}
+`Mujhe game ke mini games, pet toys aur training activities kaafi interesting lage. Daily missions, weekly challenges aur login rewards se game mein naye objectives milte hain. XP, level progression aur mastery ranks ka system bhi motivating hai. Overall game ka entertainment concept bahut accha hai.`
 
 ]
 
@@ -716,17 +674,9 @@ name: "FIFTH — Feedback 10 to 11",
 
 drafts: [
 
-{
-language: "Hinglish",
+`Neinar PetVerse ka Photography Studio mujhe kaafi creative laga. Different photo frames, stickers aur pet birthday celebrations game ko special banate hain. Cute animations, background music aur sound effects se gaming experience aur enjoyable lagta hai. Photo saving aur sharing bhi useful features hain.`,
 
-text: `App ka Ocean Blue design aur dashboard ka layout kaafi attractive hai. Daily water goals, remaining water calculation aur bottle progress indicator useful features hain. History aur detailed reports se purane hydration records review karna convenient hai. Sound settings, different themes aur bottle customization ke options overall app experience ko aur behtar banate hain.`
-},
-
-{
-language: "Hinglish",
-
-text: `Neinar Water Reminder ka customization system mujhe kaafi impressive laga. Six color themes, nine water containers aur home screen widgets app ko personalized banate hain. Water reminders, hydration goals aur beverage tracking daily routine ke liye useful features hain. Weekly aur monthly challenges ke saath rewards aur achievements app ko aur engaging banate hain.`
-}
+`Mujhe Neinar PetVerse mein pet mood, emotional bonding, growth aur evolution ka concept bahut pasand aaya. Regular pet care ke saath wellness activities bhi interesting hain. Reminders, notifications aur home screen widgets useful additions hain. Game mein entertainment aur pet care ka accha combination hai.`
 
 ]
 
@@ -743,17 +693,9 @@ name: "SIXTH — Feedback 12 to 13",
 
 drafts: [
 
-{
-language: "Hinglish",
+`Neinar PetVerse ka colorful interface, cute characters aur organized navigation kaafi attractive hai. Pet care, mini games, shopping aur room customization mein acchi variety milti hai. Automatic progress saving, sound settings aur vibration controls jaise features gaming experience ko convenient banate hain.`,
 
-text: `App mein water tracking aur reminders ke saath detailed hydration analytics ka combination kaafi achha hai. Calendar, daily reports aur history filters useful options provide karte hain. App ka clean interface, readable text aur organized settings mujhe pasand aaye. Bottle Studio, Theme Studio aur hydration streaks overall experience ko interesting aur rewarding banate hain.`
-},
-
-{
-language: "Hinglish",
-
-text: `Neinar Water Reminder ek kaafi interesting aur feature rich hydration tracker hai. Daily water goals, custom reminders, water containers, progress tracking aur reports ka combination achha laga. Themes, widgets, challenges aur achievements app ko basic water tracker se alag banate hain. Overall design, navigation aur personalization options kaafi attractive aur user friendly hain.`
-}
+`Overall Neinar PetVerse ka complete virtual pet experience mujhe kaafi interesting laga. Cute pets, premium graphics, fashion, room decoration, mini games, photography, daily missions aur rewards ka combination bahut accha hai. Pet growth, achievements aur advanced customization features game ko long term entertainment ke liye appealing banate hain.`
 
 ]
 
@@ -785,7 +727,6 @@ async function copyFeedback(value) {
         }
 
     }
-
 
     // Fallback clipboard method
 
@@ -875,26 +816,19 @@ groups.forEach((group) => {
 
         // LANGUAGE LABEL
 
-        const languageLabel = document.createElement("span");
+        const language = document.createElement("span");
 
-        languageLabel.className =
-            "language-label " +
-            (
-                draft.language === "English"
-                ? "language-english"
-                : "language-hinglish"
-            );
+        language.className = "language-label";
 
-        languageLabel.textContent = draft.language;
+        language.textContent =
+            feedbackNumber <= 6 ? "ENGLISH" : "HINGLISH";
 
 
         // EDITABLE FEEDBACK TEXTAREA
 
         const area = document.createElement("textarea");
 
-        area.value = draft.text.trim();
-
-        area.maxLength = MAX_CHARACTERS;
+        area.value = draft.trim();
 
         area.setAttribute(
             "aria-label",
@@ -902,13 +836,64 @@ groups.forEach((group) => {
         );
 
 
-        // LIVE CHARACTER COUNTER
+        /* =================================
+           CHARACTER AND WORD COUNTERS
+        ================================= */
 
-        const counter = document.createElement("small");
+        const counterRow = document.createElement("div");
 
-        counter.className = "character-counter";
+        counterRow.className = "counter-row";
 
-        counter.setAttribute("aria-live", "polite");
+
+        const characterCounter =
+            document.createElement("small");
+
+        characterCounter.className =
+            "character-counter";
+
+
+        const wordCounter =
+            document.createElement("small");
+
+        wordCounter.className = "word-counter";
+
+
+        counterRow.append(
+
+            characterCounter,
+
+            wordCounter
+
+        );
+
+
+        // CHARACTER LIMIT PROGRESS BAR
+
+        const limitProgress =
+            document.createElement("div");
+
+        limitProgress.className = "limit-progress";
+
+        limitProgress.setAttribute("aria-hidden", "true");
+
+
+        const limitProgressFill =
+            document.createElement("div");
+
+        limitProgressFill.className =
+            "limit-progress-fill";
+
+        limitProgress.appendChild(limitProgressFill);
+
+
+        // CHARACTER LIMIT WARNING MESSAGE
+
+        const limitMessage =
+            document.createElement("div");
+
+        limitMessage.className = "limit-message";
+
+        limitMessage.setAttribute("aria-live", "polite");
 
 
         // CHECKBOX REQUIRES ACTIVE CONFIRMATION
@@ -956,101 +941,174 @@ groups.forEach((group) => {
         status.setAttribute("aria-live", "polite");
 
 
+        // PREVENT DUPLICATE COPY ACTIONS
+
+        let copying = false;
+
+
         /* =================================
-           UPDATE CHARACTER COUNT
+           UPDATE CHARACTER COUNT,
+           WORD COUNT AND COPY BUTTON
         ================================= */
 
         function update() {
 
             const value = area.value.trim();
 
-            const characters = area.value.length;
+            const characters = value.length;
+
+            const words = value
+                ? value.split(/\s+/).length
+                : 0;
 
             const remaining =
                 MAX_CHARACTERS - characters;
 
 
-            counter.textContent =
-                characters +
-                " / 499 Characters";
+            // LIVE CHARACTER COUNT
+
+            characterCounter.textContent =
+                characters + " / " +
+                MAX_CHARACTERS + " characters";
 
 
-            counter.className =
+            // LIVE WORD COUNT
+
+            wordCounter.textContent =
+                words + " words";
+
+
+            // RESET COUNTER CLASS
+
+            characterCounter.className =
                 "character-counter";
 
 
-            if (characters > MAX_CHARACTERS) {
+            // UPDATE PROGRESS BAR
 
-                counter.classList.add(
-                    "counter-invalid"
+            const percentage = Math.min(
+
+                (characters / MAX_CHARACTERS) * 100,
+
+                100
+
+            );
+
+            limitProgressFill.style.width =
+                percentage + "%";
+
+
+            // EMPTY FEEDBACK
+
+            if (characters === 0) {
+
+                characterCounter.classList.add(
+                    "character-warning"
                 );
 
-                counter.textContent +=
-                    " — Character limit exceeded";
+                limitProgressFill.style.background =
+                    "#fbbf24";
 
-            } else if (remaining <= 30) {
-
-                counter.classList.add(
-                    "counter-warning"
-                );
-
-                counter.textContent +=
-                    " — " + remaining + " remaining";
-
-            } else {
-
-                counter.classList.add(
-                    "counter-valid"
-                );
-
-                counter.textContent +=
-                    " — Within limit";
+                limitMessage.textContent =
+                    "Please enter your feedback.";
 
             }
 
 
+            // VALID CHARACTER LIMIT
+
+            else if (characters <= MAX_CHARACTERS) {
+
+                characterCounter.classList.add(
+                    "character-valid"
+                );
+
+                limitProgressFill.style.background =
+                    "#22c55e";
+
+                limitMessage.textContent = "";
+
+                characterCounter.textContent +=
+                    " ✓";
+
+
+                // NEAR CHARACTER LIMIT
+
+                if (remaining <= 30) {
+
+                    characterCounter.className =
+                        "character-counter character-warning";
+
+                    limitProgressFill.style.background =
+                        "#fbbf24";
+
+                    characterCounter.textContent =
+                        characters + " / " +
+                        MAX_CHARACTERS +
+                        " characters — " +
+                        remaining + " remaining";
+
+                }
+
+            }
+
+
+            // CHARACTER LIMIT EXCEEDED
+
+            else {
+
+                characterCounter.classList.add(
+                    "character-invalid"
+                );
+
+                limitProgressFill.style.background =
+                    "#ef4444";
+
+                limitMessage.textContent =
+                    "Character limit exceeded. Remove " +
+                    (characters - MAX_CHARACTERS) +
+                    " character(s) before copying.";
+
+            }
+
+
+            // ENABLE BUTTON ONLY FOR VALID FEEDBACK
+
             button.disabled =
+
+                copying ||
+
                 !value ||
+
                 !confirm.checked ||
+
                 characters > MAX_CHARACTERS;
 
         }
 
 
         /* =================================
-           RESET FEEDBACK CONFIRMATION
+           REVIEW UPDATED FEEDBACK
+           AFTER EDITING
         ================================= */
 
-        function resetFeedback() {
+        area.addEventListener("input", () => {
 
             confirm.checked = false;
 
             button.textContent =
                 "Copy Feedback & Open Play Store";
 
-            button.style.background = "#2563eb";
+            button.style.background = "#6366f1";
 
             status.textContent = "";
 
             update();
 
-        }
-
-
-        // REVIEW UPDATED FEEDBACK AFTER EDITING
-
-        area.addEventListener("input", resetFeedback);
+        });
 
 
         confirm.addEventListener("change", update);
-
-
-        // RESET WHEN RETURNING FROM GOOGLE PLAY
-
-        window.addEventListener(
-            "pageshow",
-            resetFeedback
-        );
 
 
         /* =================================
@@ -1058,6 +1116,12 @@ groups.forEach((group) => {
         ================================= */
 
         button.addEventListener("click", async () => {
+
+            if (copying) {
+
+                return;
+
+            }
 
             const value = area.value.trim();
 
@@ -1078,19 +1142,19 @@ groups.forEach((group) => {
 
             // CHARACTER LIMIT VALIDATION
 
-            if (area.value.length > MAX_CHARACTERS) {
+            if (value.length > MAX_CHARACTERS) {
 
                 status.style.color = "#f87171";
 
                 status.textContent =
-                    "Feedback must contain fewer than 500 characters.";
+                    "Feedback must be below 500 characters.";
 
                 return;
 
             }
 
 
-            // ACTUAL EXPERIENCE CONFIRMATION
+            // ACTUAL TESTING CONFIRMATION
 
             if (!confirm.checked) {
 
@@ -1104,7 +1168,15 @@ groups.forEach((group) => {
             }
 
 
+            // START COPY PROCESS
+
+            copying = true;
+
             button.disabled = true;
+
+            area.readOnly = true;
+
+            confirm.disabled = true;
 
             button.textContent = "Copying...";
 
@@ -1122,6 +1194,8 @@ groups.forEach((group) => {
             }
 
 
+            // COPY SUCCESS
+
             if (copied) {
 
                 button.textContent =
@@ -1135,14 +1209,38 @@ groups.forEach((group) => {
                     "Feedback copied. Opening Google Play...";
 
 
+                // RESTORE CONTROLS
+
+                copying = false;
+
+                area.readOnly = false;
+
+                confirm.disabled = false;
+
+                update();
+
+
                 // OPEN GOOGLE PLAY AUTOMATICALLY
 
                 window.location.assign(playUrl);
 
-            } else {
+            }
+
+
+            // COPY FAILED
+
+            else {
+
+                copying = false;
+
+                area.readOnly = false;
+
+                confirm.disabled = false;
 
                 button.textContent =
                     "Copy Feedback & Open Play Store";
+
+                button.style.background = "#6366f1";
 
                 status.style.color = "#f87171";
 
@@ -1160,17 +1258,23 @@ groups.forEach((group) => {
         });
 
 
-        // ADD ALL ELEMENTS TO CARD
+        /* =================================
+           ADD ALL ELEMENTS TO CARD
+        ================================= */
 
         card.append(
 
             title,
 
-            languageLabel,
+            language,
 
             area,
 
-            counter,
+            counterRow,
+
+            limitProgress,
+
+            limitMessage,
 
             label,
 
@@ -1203,43 +1307,29 @@ const allDrafts = groups.flatMap(
     group => group.drafts
 );
 
-const englishCount = allDrafts.filter(
-    draft => draft.language === "English"
-).length;
-
-const hinglishCount = allDrafts.filter(
-    draft => draft.language === "Hinglish"
-).length;
-
-const invalidDrafts = allDrafts.filter(
-    draft => draft.text.length > MAX_CHARACTERS
-);
-
-if (
-    allDrafts.length !== 13 ||
-    englishCount !== 6 ||
-    hinglishCount !== 7 ||
-    invalidDrafts.length > 0
-) {
+if (allDrafts.length !== 13) {
 
     console.error(
-        "Feedback validation failed.",
-        {
-            total: allDrafts.length,
-            english: englishCount,
-            hinglish: hinglishCount,
-            invalidDrafts: invalidDrafts.length
-        }
-    );
-
-} else {
-
-    console.log(
-        "Feedback validation passed: 13 drafts, " +
-        "6 English, 7 Hinglish, all under 500 characters."
+        "Feedback count mismatch. Expected 13."
     );
 
 }
+
+allDrafts.forEach((draft, index) => {
+
+    const length = draft.trim().length;
+
+    if (length > MAX_CHARACTERS) {
+
+        console.warn(
+            "Feedback " +
+            (index + 1) +
+            " exceeds the character limit."
+        );
+
+    }
+
+});
 
 </script>
 
